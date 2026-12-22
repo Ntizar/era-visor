@@ -14,7 +14,10 @@
   "provincia": "Alicante",
   "pk": "54,100",
   "linea": "Xátiva-Alcoy",
-  "texto": "Plena vía, a la salida de una curva, término municipal de Muro de Alcoy, entre las estaciones de Agres y Cocentaina"
+  "texto": "Plena vía, a la salida de una curva, término municipal de Muro de Alcoy, entre las estaciones de Agres y Cocentaina",
+  "lat": 38.77854633,
+  "lng": -0.46480284,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

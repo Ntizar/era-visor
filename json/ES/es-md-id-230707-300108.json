@@ -14,7 +14,10 @@
   "provincia": "Lleida",
   "pk": "196,070",
   "linea": "Línea 220 Lleida-L´Hospitalet de Llobregat",
-  "texto": "Tramo recto de vía única entre dos pasos a nivel con semibarreras (pk 196,006 y 196,245), dentro del núcleo urbano de Bell-Lloc d'Urgell, flanqueado por setos"
+  "texto": "Tramo recto de vía única entre dos pasos a nivel con semibarreras (pk 196,006 y 196,245), dentro del núcleo urbano de Bell-Lloc d'Urgell, flanqueado por setos",
+  "lat": 41.6312483234375,
+  "lng": 0.7689072638750001,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

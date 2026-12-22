@@ -14,7 +14,10 @@
   "provincia": "Guipúzcoa",
   "pk": "566+856",
   "linea": "100 Madrid Chamartín - Hendaya",
-  "texto": "Vía 2, entre las señales de avanzada y de entrada de la estación de Zumárraga, lado Hendaya, tramo Tolosa-Zumárraga"
+  "texto": "Vía 2, entre las señales de avanzada y de entrada de la estación de Zumárraga, lado Hendaya, tramo Tolosa-Zumárraga",
+  "lat": 43.087513452971976,
+  "lng": -2.3123242835299367,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

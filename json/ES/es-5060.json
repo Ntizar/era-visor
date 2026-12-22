@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "22+554",
   "linea": "200 Madrid Chamartín a Barcelona Estación de Francia",
-  "texto": "Señal de salida S1/3 (PK 22+554), tramo Alcalá de Henares-Torrejón de Ardoz, municipio de Torrejón de Ardoz"
+  "texto": "Señal de salida S1/3 (PK 22+554), tramo Alcalá de Henares-Torrejón de Ardoz, municipio de Torrejón de Ardoz",
+  "lat": 40.45357587824681,
+  "lng": -3.484638113361702,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Acciona Rail Services",

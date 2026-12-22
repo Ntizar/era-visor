@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "13,171",
   "linea": "500 Madrid Puerta de Atocha - Valencia de Alcántara",
-  "texto": "Entrada de la estación de Leganés, entre las agujas 2 y 4, tramo Villaverde Alto - Leganés, lado Villaverde Alto"
+  "texto": "Entrada de la estación de Leganés, entre las agujas 2 y 4, tramo Villaverde Alto - Leganés, lado Villaverde Alto",
+  "lat": 40.329243949974995,
+  "lng": -3.771059764325,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

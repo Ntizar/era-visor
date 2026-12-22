@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "361+975",
   "linea": "Oviedo – Santander",
-  "texto": "P.K. 361+975, paso a nivel clase C nº 236, dentro de la estación de Infiesto, lado Santander, entre la señal de retroceso R2 y el desvío A2"
+  "texto": "P.K. 361+975, paso a nivel clase C nº 236, dentro de la estación de Infiesto, lado Santander, entre la señal de retroceso R2 y el desvío A2",
+  "lat": 43.35122946,
+  "lng": -5.36697933,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

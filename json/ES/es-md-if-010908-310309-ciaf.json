@@ -14,7 +14,10 @@
   "provincia": "Palencia",
   "pk": "279,000",
   "linea": "100 Hendaya Madrid-Chamartín",
-  "texto": "P.K. 279,000, vía I de la estación de Dueñas, tramo Corcos Aguilarejo – Venta de Baños"
+  "texto": "P.K. 279,000, vía I de la estación de Dueñas, tramo Corcos Aguilarejo – Venta de Baños",
+  "lat": 41.87618604234043,
+  "lng": -4.540363625957447,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

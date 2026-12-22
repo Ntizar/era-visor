@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "37,893",
   "linea": "100 Madrid-Hendaya",
-  "texto": "Andén de la vía 10, topera, a las 20:53"
+  "texto": "Andén de la vía 10, topera, a las 20:53",
+  "lat": 40.62622523,
+  "lng": -4.00813515,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

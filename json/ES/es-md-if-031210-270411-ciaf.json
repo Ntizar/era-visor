@@ -14,7 +14,10 @@
   "provincia": "Salamanca",
   "pk": "122+116",
   "linea": "120 Vilar Formoso – Medina del Campo",
-  "texto": "Paso a nivel clase A, P.K. 122+116, tramo Ciudad Rodrigo - Fuentes de Oñoro, entre las estaciones de Espeja y Fuentes de Oñoro"
+  "texto": "Paso a nivel clase A, P.K. 122+116, tramo Ciudad Rodrigo - Fuentes de Oñoro, entre las estaciones de Espeja y Fuentes de Oñoro",
+  "lat": 40.59437168727412,
+  "lng": -6.828483117785304,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

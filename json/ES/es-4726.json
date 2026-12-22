@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "364+859",
   "linea": "266 Bif. Glorias – Bif. Vilanova",
-  "texto": "Señal 3646, PK 364+859, línea 266 Bif. Glorias – Bif. Vilanova"
+  "texto": "Señal 3646, PK 364+859, línea 266 Bif. Glorias – Bif. Vilanova",
+  "lat": 41.39458704,
+  "lng": 2.18448644,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Viajeros",

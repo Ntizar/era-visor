@@ -14,7 +14,10 @@
   "provincia": "Valencia",
   "pk": "107+996",
   "linea": "300 Madrid (Chamartín)-Valencia (estación del Nord)",
-  "texto": "Paso a nivel clase C, P.K. 107+996, a la salida hacia Valencia desde la estación de Alfafar-Benetússer, vía 2, sentido Valencia"
+  "texto": "Paso a nivel clase C, P.K. 107+996, a la salida hacia Valencia desde la estación de Alfafar-Benetússer, vía 2, sentido Valencia",
+  "lat": 39.42453858435429,
+  "lng": -0.39193452693714287,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

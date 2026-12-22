@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "11+100",
   "linea": "Madrid-Puerta de Atocha a Sevilla-Santa Justa",
-  "texto": "PK 11+100, entrada túnel de Perales (lado Los Gavilanes), vía 1, sentido Madrid, trinchera"
+  "texto": "PK 11+100, entrada túnel de Perales (lado Los Gavilanes), vía 1, sentido Madrid, trinchera",
+  "lat": 40.78375285,
+  "lng": -4.00553489,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Pontevedra",
   "pk": "151+433",
   "linea": "810 Monforte de Lemos-Vigo",
-  "texto": "Paso a nivel clase C, intersección con Avenida de Buenos Aires, tramo Guillarei-Ag K 141,6-Redondela, vía única con B.A.U. y C.T.C."
+  "texto": "Paso a nivel clase C, intersección con Avenida de Buenos Aires, tramo Guillarei-Ag K 141,6-Redondela, vía única con B.A.U. y C.T.C.",
+  "lat": 42.16880137959921,
+  "lng": -8.621816170544047,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

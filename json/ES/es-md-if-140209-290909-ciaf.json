@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "340,807",
   "linea": "21 Oviedo-Santander, tramo Oviedo-Llanes",
-  "texto": "A la salida de la estación de Lieres, PK 340,807, trayecto Nava-Pola de Siero, señal S2/3"
+  "texto": "A la salida de la estación de Lieres, PK 340,807, trayecto Nava-Pola de Siero, señal S2/3",
+  "lat": 42.04594219,
+  "lng": -6.64444718,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

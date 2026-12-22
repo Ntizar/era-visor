@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "88,906",
   "linea": "240 Barcelona - San Vicente de Calders",
-  "texto": "Paso a Nivel clase C «Paseo de Villardaba», entre las señales de entrada y salida de la estación de Sant Feliú de Llobregat, trayecto Molins del Rey-Cornellá"
+  "texto": "Paso a Nivel clase C «Paseo de Villardaba», entre las señales de entrada y salida de la estación de Sant Feliú de Llobregat, trayecto Molins del Rey-Cornellá",
+  "lat": 41.38696604629091,
+  "lng": 2.043226305521212,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

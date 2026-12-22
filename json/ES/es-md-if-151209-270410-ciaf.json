@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "191+222",
   "linea": "L/ 11 Ferrol-Oviedo",
-  "texto": "P.K. 191+222, a la salida del túnel nº 42, en zona de trinchera de 80 metros lineales entre la estación de Navia y el apeadero de Piñera Villaoril"
+  "texto": "P.K. 191+222, a la salida del túnel nº 42, en zona de trinchera de 80 metros lineales entre la estación de Navia y el apeadero de Piñera Villaoril",
+  "lat": 43.52625938,
+  "lng": -6.7169445,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "FEVE"

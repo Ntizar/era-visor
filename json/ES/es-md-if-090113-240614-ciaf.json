@@ -14,7 +14,10 @@
   "provincia": "Córdoba",
   "pk": "415+648",
   "linea": "400 Alcázar de San Juan – Cádiz",
-  "texto": "Cambio nº 2 de la estación de Villafranca de Córdoba, lado Alcázar de San Juan, tramo Los Siles – Alcolea Ag. 431+900"
+  "texto": "Cambio nº 2 de la estación de Villafranca de Córdoba, lado Alcázar de San Juan, tramo Los Siles – Alcolea Ag. 431+900",
+  "lat": 37.949865723515536,
+  "lng": -4.511792119192032,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Huesca",
   "pk": "51+800",
   "linea": "200 Madrid Chamartín – Barcelona Estación de Francia",
-  "texto": "PK 51+800, tramo entre las estaciones de Almudévar y Tardienta, municipio de Almudévar"
+  "texto": "PK 51+800, tramo entre las estaciones de Almudévar y Tardienta, municipio de Almudévar",
+  "lat": 41.98127675076923,
+  "lng": -0.548532526923077,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

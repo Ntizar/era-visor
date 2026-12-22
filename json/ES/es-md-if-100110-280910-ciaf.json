@@ -14,7 +14,10 @@
   "provincia": "Sevilla",
   "pk": "568+250",
   "linea": "400 Alcázar de San Juan – Cádiz",
-  "texto": "P.K. 568+250, a la altura de la Bif. de San Bernardo, tramo Bif. San Bernardo – Sevilla Santa Justa, poco antes de la entrada a la estación de Sevilla Santa Justa (lado Córdoba), municipio de Majarabique"
+  "texto": "P.K. 568+250, a la altura de la Bif. de San Bernardo, tramo Bif. San Bernardo – Sevilla Santa Justa, poco antes de la entrada a la estación de Sevilla Santa Justa (lado Córdoba), municipio de Majarabique",
+  "lat": 37.41670486,
+  "lng": -5.9531407,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

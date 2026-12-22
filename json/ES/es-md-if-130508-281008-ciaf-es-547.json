@@ -14,7 +14,10 @@
   "provincia": "Guipúzcoa",
   "pk": "594,380",
   "linea": "100 Madrid-Hendaya",
-  "texto": "PK 594,380, entre el apeadero de Alegia y la estación de Tolosa, a la salida de un túnel en curva a la izquierda de radio 475 y pendiente ascendente de 9,4 milésimas, próximo a la Ctra. Nacional I"
+  "texto": "PK 594,380, entre el apeadero de Alegia y la estación de Tolosa, a la salida de un túnel en curva a la izquierda de radio 475 y pendiente ascendente de 9,4 milésimas, próximo a la Ctra. Nacional I",
+  "lat": 43.11297300043312,
+  "lng": -2.091853378076433,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

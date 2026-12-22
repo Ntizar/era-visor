@@ -14,7 +14,10 @@
   "provincia": "Granada",
   "pk": "88,612",
   "linea": "Línea 426 Granada – Fuente de Piedra",
-  "texto": "Paso entarimado entre andenes existente en el extremo de la estación de Tocón – Montefrío en el lado Fuente Piedra"
+  "texto": "Paso entarimado entre andenes existente en el extremo de la estación de Tocón – Montefrío en el lado Fuente Piedra",
+  "lat": 36.80405564,
+  "lng": -6.04269023,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

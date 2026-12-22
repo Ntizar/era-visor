@@ -14,7 +14,10 @@
   "provincia": "Soria",
   "pk": "161+300 a 161+500",
   "linea": "Línea 200 Madrid Chamartín - Barcelona França",
-  "texto": "Vía 2, entre las estaciones de Torralba y Medinaceli, en terraplén de unos 5 m de altura"
+  "texto": "Vía 2, entre las estaciones de Torralba y Medinaceli, en terraplén de unos 5 m de altura",
+  "lat": 41.133688453333335,
+  "lng": -2.449848542222222,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "LCR (Low Cost Rail)",

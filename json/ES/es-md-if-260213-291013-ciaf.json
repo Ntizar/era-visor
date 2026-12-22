@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "16+100",
   "linea": "930 Madrid-Atocha Cercanías a San Fernando de Henares",
-  "texto": "PK 16+100, entre las estaciones de San Fernando de Henares y Coslada, vía I, municipio de Coslada"
+  "texto": "PK 16+100, entre las estaciones de San Fernando de Henares y Coslada, vía I, municipio de Coslada",
+  "lat": 40.434533173333335,
+  "lng": -3.55253528,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

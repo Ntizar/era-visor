@@ -14,7 +14,10 @@
   "provincia": "Guipúzcoa",
   "pk": "622,516",
   "linea": "Madrid-Hendaya",
-  "texto": "Paso entre andenes de la estación de San Sebastián, vía 1, línea Madrid-Hendaya"
+  "texto": "Paso entre andenes de la estación de San Sebastián, vía 1, línea Madrid-Hendaya",
+  "lat": 43.314991,
+  "lng": -1.9771381,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

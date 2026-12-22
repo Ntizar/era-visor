@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "4+569",
   "linea": "110 Segovia a Villalba de Guadarrama, tramo Villalba de Guadarrama - Cercedilla",
-  "texto": "Paso entre andenes situado enfrente del edificio de viajeros, vía 1, sentido Madrid-Cercedilla"
+  "texto": "Paso entre andenes situado enfrente del edificio de viajeros, vía 1, sentido Madrid-Cercedilla",
+  "lat": 40.660724117177665,
+  "lng": -4.0408428792284266,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

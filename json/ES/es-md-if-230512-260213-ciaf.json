@@ -14,7 +14,10 @@
   "provincia": "Granada",
   "pk": "88+612",
   "linea": "426 Granada a Fuente de Piedra",
-  "texto": "Estación de Tocón-Montefrío, tramo Granada a Loja-San Francisco, vía única no electrificada, sentido Granada. Talonamiento de aguja de salida número 1."
+  "texto": "Estación de Tocón-Montefrío, tramo Granada a Loja-San Francisco, vía única no electrificada, sentido Granada. Talonamiento de aguja de salida número 1.",
+  "lat": 36.80405564,
+  "lng": -6.04269023,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "León",
   "pk": "263,566",
   "linea": "800 La Coruña-León",
-  "texto": "Paso a nivel clase F en el pk 263,566 junto al apeadero de Villadepalos, entre las estaciones de Dehesas y Toral de los Vados, trayecto Toral de los Vados-Ponferrada"
+  "texto": "Paso a nivel clase F en el pk 263,566 junto al apeadero de Villadepalos, entre las estaciones de Dehesas y Toral de los Vados, trayecto Toral de los Vados-Ponferrada",
+  "lat": 42.537904063400006,
+  "lng": -6.7583889436,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

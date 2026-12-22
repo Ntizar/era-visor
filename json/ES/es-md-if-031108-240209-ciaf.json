@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "143,105",
   "linea": "270 Portbou Cerbere-Barcelona Sant Andreu Comtal",
-  "texto": "P.K. 143,105, a la altura del edificio de viajeros, trayecto Barcelona Sant Andreu Comtal a Sant Celoni"
+  "texto": "P.K. 143,105, a la altura del edificio de viajeros, trayecto Barcelona Sant Andreu Comtal a Sant Celoni",
+  "lat": 41.63329465716514,
+  "lng": 2.366371941004587,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

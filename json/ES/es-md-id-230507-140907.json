@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "30+000",
   "linea": "San Vicent de Calders – L'Hospitalet de Llobregat",
-  "texto": "Plena vía, recta, trayecto El Vendrell–L'Alborch, pk 30+000"
+  "texto": "Plena vía, recta, trayecto El Vendrell–L'Alborch, pk 30+000",
+  "lat": 40.25425555,
+  "lng": -3.73770097,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

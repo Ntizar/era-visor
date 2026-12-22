@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "89+150",
   "linea": "Sant Vicent de Calders – L'Hospitalet de Llobregat, tramo Molins de Rei – L'Hospitalet",
-  "texto": "Paso entarimado entre andenes, lado Barcelona, vía 1"
+  "texto": "Paso entarimado entre andenes, lado Barcelona, vía 1",
+  "lat": 36.80405564,
+  "lng": -6.04269023,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

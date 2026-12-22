@@ -14,7 +14,10 @@
   "provincia": "Huelva",
   "pk": "130+742",
   "linea": "512 Zafra – Huelva Cargas",
-  "texto": "Paso a nivel clase A entre el apeadero de Los Milanos y la estación de Calañas, tramo Calañas – Gibraleón, municipio de Calañas"
+  "texto": "Paso a nivel clase A entre el apeadero de Los Milanos y la estación de Calañas, tramo Calañas – Gibraleón, municipio de Calañas",
+  "lat": 37.64546225760649,
+  "lng": -6.877609507779459,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

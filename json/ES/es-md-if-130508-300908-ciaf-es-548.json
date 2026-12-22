@@ -14,7 +14,10 @@
   "provincia": "Guipúzcoa",
   "pk": "615,049",
   "linea": "100 Madrid-Hendaya",
-  "texto": "Paso entarimado del apeadero de Hernani Centro, vía I, trayecto Andoaín–Hernani, curva a derecha en sentido de kilometración"
+  "texto": "Paso entarimado del apeadero de Hernani Centro, vía I, trayecto Andoaín–Hernani, curva a derecha en sentido de kilometración",
+  "lat": 43.26670625115544,
+  "lng": -1.9725681128860104,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

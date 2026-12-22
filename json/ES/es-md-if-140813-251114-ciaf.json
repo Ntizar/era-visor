@@ -14,7 +14,10 @@
   "provincia": "Soria",
   "pk": "157+520",
   "linea": "200 Madrid Chamartín – Barcelona Estació de França",
-  "texto": "Señal de salida S1/1, PK 157+520, tramo Torralba – Arcos de Jalón, municipio de Medinaceli"
+  "texto": "Señal de salida S1/1, PK 157+520, tramo Torralba – Arcos de Jalón, municipio de Medinaceli",
+  "lat": 41.13594656,
+  "lng": -2.4929322,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

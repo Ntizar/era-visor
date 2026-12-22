@@ -14,7 +14,10 @@
   "provincia": "Valencia",
   "pk": "146+805",
   "linea": "600 Valencia Nord – San Viçenc de Calders",
-  "texto": "Vía 2 de la estación de Vinaroz, sentido Valencia"
+  "texto": "Vía 2 de la estación de Vinaroz, sentido Valencia",
+  "lat": 40.47171918,
+  "lng": 0.45551574,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "663,700",
   "linea": "200 Barcelona Sants - Madrid Chamartín",
-  "texto": "A la salida de la estación de Gavá, a un kilómetro del Edificio de Viajeros, tramo Castelldefels – El Prat de Llobregat, vía II, sentido ascendente de la kilometración"
+  "texto": "A la salida de la estación de Gavá, a un kilómetro del Edificio de Viajeros, tramo Castelldefels – El Prat de Llobregat, vía II, sentido ascendente de la kilometración",
+  "lat": 41.30538099081081,
+  "lng": 2.0161290627027033,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

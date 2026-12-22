@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "134+961",
   "linea": "Gijón Cercanías – Venta de Baños, tramo Soto del Rey - Llamaquique",
-  "texto": "P.K. 134+961, a la entrada de la estación de El Caleyo, lado Oviedo, vía II"
+  "texto": "P.K. 134+961, a la entrada de la estación de El Caleyo, lado Oviedo, vía II",
+  "lat": 38.98658552,
+  "lng": -6.39231001,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe-Operadora",

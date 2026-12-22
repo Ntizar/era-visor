@@ -14,7 +14,10 @@
   "provincia": "Córdoba",
   "pk": "000+490",
   "linea": "408, Alcolea Ag. 434,9 – Cambiador de Alcolea",
-  "texto": "Cambiador de ancho de Alcolea, término municipal de Córdoba, durante la maniobra de paso de la línea convencional a alta velocidad"
+  "texto": "Cambiador de ancho de Alcolea, término municipal de Córdoba, durante la maniobra de paso de la línea convencional a alta velocidad",
+  "lat": 37.92467369,
+  "lng": -4.69199066,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

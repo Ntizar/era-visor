@@ -14,7 +14,10 @@
   "provincia": "Zamora",
   "pk": "113+475",
   "linea": "822 Zamora - A Coruña",
-  "texto": "Estación de Pedralba, señal de entrada 2N, pk 113+475"
+  "texto": "Estación de Pedralba, señal de entrada 2N, pk 113+475",
+  "lat": 42.030511437987805,
+  "lng": -6.698691120402439,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "RENFE VIAJEROS",

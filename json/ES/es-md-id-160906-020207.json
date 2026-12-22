@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "353,200",
   "linea": "Línea 220 Lérida-Barcelona",
-  "texto": "Entrada del apeadero de Montcada i Reixach-Santa María, vía II, tramo Montcada Bifurcación-Cerdanyola del Vallés"
+  "texto": "Entrada del apeadero de Montcada i Reixach-Santa María, vía II, tramo Montcada Bifurcación-Cerdanyola del Vallés",
+  "lat": 41.48131768181818,
+  "lng": 2.167568249090909,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

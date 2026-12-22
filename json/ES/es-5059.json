@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "247+490",
   "linea": "600 Valencia Nord – Sant Vicenç de Calders",
-  "texto": "Plena vía entre las estaciones de Mont-Roig del Camp y L'Hospitalet de L'Infant, p.k. 247+490, en curva hacia la izquierda discurre en trinchera por ambos lados"
+  "texto": "Plena vía entre las estaciones de Mont-Roig del Camp y L'Hospitalet de L'Infant, p.k. 247+490, en curva hacia la izquierda discurre en trinchera por ambos lados",
+  "lat": 41.1072446742439,
+  "lng": 1.104869535292683,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

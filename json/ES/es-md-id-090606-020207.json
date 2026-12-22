@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "9,550",
   "linea": "Línea 300 Madrid Atocha-Valencia Nord",
-  "texto": "Plena vía, entre el apeadero de San Cristóbal de los Ángeles y la estación de San Cristóbal Industrial, a escasos metros de la señal de entrada E2, en curva"
+  "texto": "Plena vía, entre el apeadero de San Cristóbal de los Ángeles y la estación de San Cristóbal Industrial, a escasos metros de la señal de entrada E2, en curva",
+  "lat": 40.33279098275862,
+  "lng": -3.692452827586207,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

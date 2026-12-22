@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "20+655",
   "linea": "920 Móstoles - El Soto - Parla",
-  "texto": "Señal de salida 1721, vía 2, tramo Móstoles - El Soto – Cuatro Vientos, municipio de Móstoles"
+  "texto": "Señal de salida 1721, vía 2, tramo Móstoles - El Soto – Cuatro Vientos, municipio de Móstoles",
+  "lat": 40.252760258978256,
+  "lng": -3.7413625401521737,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

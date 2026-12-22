@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "18+055",
   "linea": "140 Bif. Tudela Veguín – El Entrego",
-  "texto": "Paso a nivel clase C en la calle Fray Luís de León, sentido El Entrego–Oviedo, tramo Bif. Peñarrubia – El Entrego"
+  "texto": "Paso a nivel clase C en la calle Fray Luís de León, sentido El Entrego–Oviedo, tramo Bif. Peñarrubia – El Entrego",
+  "lat": 43.30095721006198,
+  "lng": -5.689778543363636,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

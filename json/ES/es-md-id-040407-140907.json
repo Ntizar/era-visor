@@ -14,7 +14,10 @@
   "provincia": "Oviedo",
   "pk": "134+410",
   "linea": "Línea 130 Gijón Cercanías – Venta de Baños",
-  "texto": "Paso de servicio entre andenes, vía recta al final de curva de radio 400, zona semiurbana"
+  "texto": "Paso de servicio entre andenes, vía recta al final de curva de radio 400, zona semiurbana",
+  "lat": 43.3275969444,
+  "lng": -5.8749741988,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Sevilla",
   "pk": "570+580",
   "linea": "400 Alcázar de San Juan - Cádiz",
-  "texto": "Aguja nº 18, tramo Sevilla CTT – Sevilla Santa Justa, vía II"
+  "texto": "Aguja nº 18, tramo Sevilla CTT – Sevilla Santa Justa, vía II",
+  "lat": 37.39926831967742,
+  "lng": -5.9659553570967745,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

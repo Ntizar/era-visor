@@ -14,7 +14,10 @@
   "provincia": "Toledo",
   "pk": "66+480",
   "linea": "500 Bif. Planetario (Madrid) a Valencia Alcántara",
-  "texto": "PK 66+480, tablero del puente sobre el río Guadarrama, entre las estaciones de Villaluenga-Yuncler y Villamiel de Toledo, término municipal de Bargas"
+  "texto": "PK 66+480, tablero del puente sobre el río Guadarrama, entre las estaciones de Villaluenga-Yuncler y Villamiel de Toledo, término municipal de Bargas",
+  "lat": 39.95964291815126,
+  "lng": -4.089643018302521,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

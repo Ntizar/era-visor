@@ -14,7 +14,10 @@
   "provincia": "Castellón",
   "pk": "61/700",
   "linea": "Línea 600 Valencia Nord – San Vicente Calders",
-  "texto": "Plena vía, entre las estaciones de Vila-Real y Burriana, vía impar, tramo recto con buena visibilidad"
+  "texto": "Plena vía, entre las estaciones de Vila-Real y Burriana, vía impar, tramo recto con buena visibilidad",
+  "lat": 39.89753496525424,
+  "lng": -0.10322594940677964,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

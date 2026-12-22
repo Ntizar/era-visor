@@ -875,6 +875,17 @@ def vincular_md():
 
 
 # ---------------------------------------------------------------- 4. publicar
+def coords_desde_informe(j):
+    """Los JSON de España (geocodificar_via) guardan el punto en ubicacion.lat/lng; el resto en la raíz."""
+    if not j.get("lat") and (j.get("ubicacion") or {}).get("lat"):
+        u = j["ubicacion"]
+        j["lat"], j["lng"] = u["lat"], u["lng"]
+        j["metodo_geo"] = u.get("metodo_geo") or "via_pk"
+        j["geo_confianza"] = u.get("geo_confianza")
+        j["geo_nota"] = u.get("geo_nota")
+    return j
+
+
 def publicar():
     regs = json.loads((DIR / "europa-investigaciones.json").read_text(encoding="utf-8"))
     lug = json.loads((DIR / "_lugares.json").read_text(encoding="utf-8")) if (DIR / "_lugares.json").exists() else {}
@@ -951,12 +962,13 @@ def publicar():
         # informe estructurado desde el md-es (scripts/md_a_json.py): lo que solo está en el texto
         fj = DB.parent.parent / "json" / r["pais"] / f"{r['id'].lower()}.json"
         if fj.exists():
-            j = json.loads(fj.read_text(encoding="utf-8"))
+            j = coords_desde_informe(json.loads(fj.read_text(encoding="utf-8")))
             if j.get("lat"):
                 # Mejorar ubicacion: los JSON del localizador (via_pk_osm, via_pk_aprox) sustituyen
                 # la gacetilla original cuando tienen geo_confianza o son metodo_pk; los informes
                 # que no fueron tocados por el localizador se quedan con el metodo original.
-                if j.get("geo_confianza") or "pk" in j.get("metodo_geo", ""):
+                if (j.get("geo_confianza") or "pk" in j.get("metodo_geo", "")) and not (
+                        r.get("lat") and r.get("geo_veredicto") == "ok"):
                     r["lat"], r["lng"] = j["lat"], j["lng"]
                     r["metodo_geo"] = j["metodo_geo"]
                     r["geo_confianza"] = j.get("geo_confianza")
@@ -982,7 +994,7 @@ def publicar():
     # informes en castellano sin registro eRAIL (informes antiguos o no notificados): entran como registros propios
     extra = 0
     for fj in sorted((RAIZ / "json").glob("*/*-md-*.json")):
-        j = json.loads(fj.read_text(encoding="utf-8"))
+        j = coords_desde_informe(json.loads(fj.read_text(encoding="utf-8")))
         ident = j["id"]
         if ident in detalle:
             continue

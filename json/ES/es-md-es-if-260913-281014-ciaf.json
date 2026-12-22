@@ -14,7 +14,10 @@
   "provincia": "Valladolid",
   "pk": "167+867",
   "linea": "AV 080 Madrid Chamartín – Valladolid Campo Grande",
-  "texto": "Señal de entrada E1 del puesto de bloqueo de Río Duero, tramo bifurcación Cambiador Valdestillas – Valladolid Campo Grande"
+  "texto": "Señal de entrada E1 del puesto de bloqueo de Río Duero, tramo bifurcación Cambiador Valdestillas – Valladolid Campo Grande",
+  "lat": 41.51819759333608,
+  "lng": -4.768677122470104,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

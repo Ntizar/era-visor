@@ -14,7 +14,10 @@
   "provincia": "Alicante",
   "pk": "424+690",
   "linea": "330 (La Encina – Alacant Terminal)",
-  "texto": "Paso a nivel tipo A3 a la salida de la estación de Novelda-Aspe, sentido norte"
+  "texto": "Paso a nivel tipo A3 a la salida de la estación de Novelda-Aspe, sentido norte",
+  "lat": 38.40956808718713,
+  "lng": -0.7814343020233918,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

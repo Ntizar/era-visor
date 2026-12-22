@@ -14,7 +14,10 @@
   "provincia": "Alicante",
   "pk": "394,075",
   "linea": "La Encina–Alicante",
-  "texto": "Plena vía, a 1 km aprox. de la estación de Villena, junto a un paso superior que une la A-31 con la CV-809"
+  "texto": "Plena vía, a 1 km aprox. de la estación de Villena, junto a un paso superior que une la A-31 con la CV-809",
+  "lat": 42.97608984,
+  "lng": -5.78447795,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

@@ -14,7 +14,10 @@
   "provincia": "Álava",
   "pk": "492+400",
   "linea": "100 Madrid Chamartín – Hendaya",
-  "texto": "Estación de Vitoria-Gasteiz, vía 1, andén, tramo Jundiz-Vitoria Gasteiz, sentido Hendaya"
+  "texto": "Estación de Vitoria-Gasteiz, vía 1, andén, tramo Jundiz-Vitoria Gasteiz, sentido Hendaya",
+  "lat": 42.84130481,
+  "lng": -2.67268418,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Lleida",
   "pk": "183+728",
   "linea": "200 Madrid Chamartín - Barcelona Estació de França",
-  "texto": "Señal S2/4A, vía 4, tramo Lleida Pirineus – Puigverd Artesa"
+  "texto": "Señal S2/4A, vía 4, tramo Lleida Pirineus – Puigverd Artesa",
+  "lat": 41.62108393,
+  "lng": 0.63310054,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

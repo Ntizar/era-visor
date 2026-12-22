@@ -14,7 +14,10 @@
   "provincia": "Sevilla",
   "pk": "8+579",
   "linea": "422 Bif. Utrera a Fuente de Piedra",
-  "texto": "Paso a nivel clase B, P.K. 8+579, tramo Bif. Utrera – El Sorbito, término municipal de Utrera"
+  "texto": "Paso a nivel clase B, P.K. 8+579, tramo Bif. Utrera – El Sorbito, término municipal de Utrera",
+  "lat": 37.20371507380784,
+  "lng": -5.726908902066667,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

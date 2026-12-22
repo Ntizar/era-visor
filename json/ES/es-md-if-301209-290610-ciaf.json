@@ -14,7 +14,10 @@
   "provincia": "La Rioja",
   "pk": "92+020",
   "linea": "700 Intermodal Abando Indalecio Prieto – Casetas",
-  "texto": "Tramo Logroño–Haro, a la entrada de la estación de Fuenmayor, en alineación en curva de radio 450 m, vía única electrificada"
+  "texto": "Tramo Logroño–Haro, a la entrada de la estación de Fuenmayor, en alineación en curva de radio 450 m, vía única electrificada",
+  "lat": 42.479740495617015,
+  "lng": -2.5868551547659573,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

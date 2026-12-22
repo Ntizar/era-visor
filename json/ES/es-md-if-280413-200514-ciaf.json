@@ -14,7 +14,10 @@
   "provincia": "León",
   "pk": "26+700",
   "linea": "790 RAM Aranguren – Asunción Universidad",
-  "texto": "Plena vía PK 26+700, entre los apeaderos de Otero y La Mata de la Riba, municipio de Vegaquemada, tramo Matallana – Balmaseda Empalme, pendiente del 20‰ en curva a derecha"
+  "texto": "Plena vía PK 26+700, entre los apeaderos de Otero y La Mata de la Riba, municipio de Vegaquemada, tramo Matallana – Balmaseda Empalme, pendiente del 20‰ en curva a derecha",
+  "lat": 42.836244912727274,
+  "lng": -5.524716658181818,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

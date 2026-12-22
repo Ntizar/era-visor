@@ -14,7 +14,10 @@
   "provincia": "Valencia",
   "pk": "28,363",
   "linea": "Silla-Gandía",
-  "texto": "Paso a nivel de clase C entre las estaciones de Cullera y Tavernes, pk 28,363, camino de Barranquet, municipio de Cullera"
+  "texto": "Paso a nivel de clase C entre las estaciones de Cullera y Tavernes, pk 28,363, camino de Barranquet, municipio de Cullera",
+  "lat": 39.85740252,
+  "lng": -6.31170273,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

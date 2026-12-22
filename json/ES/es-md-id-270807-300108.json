@@ -14,7 +14,10 @@
   "provincia": "Murcia",
   "pk": "467,110",
   "linea": "320 Chinchilla a Cartagena",
-  "texto": "Paso a Nivel Clase C (S.B.A.) denominado Camino a Torreagüera, entre las estaciones de Murcia del Carmen y Los Ramos-Alquerías, tramo de vía doble con Bloqueo Telefónico"
+  "texto": "Paso a Nivel Clase C (S.B.A.) denominado Camino a Torreagüera, entre las estaciones de Murcia del Carmen y Los Ramos-Alquerías, tramo de vía doble con Bloqueo Telefónico",
+  "lat": 37.97295234,
+  "lng": -1.161018,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

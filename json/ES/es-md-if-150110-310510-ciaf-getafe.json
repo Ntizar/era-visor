@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "13+860",
   "linea": "300 Madrid – Valencia",
-  "texto": "P.K. 13+860, final del andén de la vía 2 (lado Valencia), tramo San Cristóbal Industrial-Pinto"
+  "texto": "P.K. 13+860, final del andén de la vía 2 (lado Valencia), tramo San Cristóbal Industrial-Pinto",
+  "lat": 40.31235153945794,
+  "lng": -3.7086026837943926,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

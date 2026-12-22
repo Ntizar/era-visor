@@ -14,7 +14,10 @@
   "provincia": "Valencia",
   "pk": "22+600",
   "linea": "310 Aranjuez/Valencia - Estación del Nord, tramo Utiel-Buñol",
-  "texto": "PK 22+600, entrada a la estación de El Rebollar, lado Utiel, vía 2 (desviada), aguja nº 2"
+  "texto": "PK 22+600, entrada a la estación de El Rebollar, lado Utiel, vía 2 (desviada), aguja nº 2",
+  "lat": 39.468301483913045,
+  "lng": -0.9959805450434782,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

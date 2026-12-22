@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "73,130",
   "linea": "240 San Vicente de Calders – L'Hospitalet de Llobregat",
-  "texto": "Paso enmaderado a la salida del túnel, vía II, sentido San Vicente de Calders"
+  "texto": "Paso enmaderado a la salida del túnel, vía II, sentido San Vicente de Calders",
+  "lat": 41.47886781466667,
+  "lng": 1.9259291026666667,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

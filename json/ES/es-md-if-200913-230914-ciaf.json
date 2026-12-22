@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "678+098",
   "linea": "220 Lleida Pirineus – L'Hospitalet de Llobregat",
-  "texto": "Vía 7, señal E9 (PK 678+098), tramo Bif. Vilanova–Barcelona Sants–L'Hospitalet de Llobregat"
+  "texto": "Vía 7, señal E9 (PK 678+098), tramo Bif. Vilanova–Barcelona Sants–L'Hospitalet de Llobregat",
+  "lat": 41.37834802,
+  "lng": 2.13930895,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

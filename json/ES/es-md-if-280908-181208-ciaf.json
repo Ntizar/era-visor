@@ -14,7 +14,10 @@
   "provincia": "Cádiz",
   "pk": "140,750",
   "linea": "400 Alcázar de San Juan – Cádiz",
-  "texto": "P.K. 140,750 entre los apeaderos de San Fernando de Cádiz y Puerto Real, trayecto Bahía Sur – Las Aletas, vía única electrificada con BAU con CTC"
+  "texto": "P.K. 140,750 entre los apeaderos de San Fernando de Cádiz y Puerto Real, trayecto Bahía Sur – Las Aletas, vía única electrificada con BAU con CTC",
+  "lat": 36.48509452540124,
+  "lng": -6.169923726851851,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Málaga",
   "pk": "67+916",
   "linea": "420 Bif. Las Maravillas – Algeciras",
-  "texto": "Paso a nivel clase B automático, P.K. 67+916, tramo Bobadilla–Ronda, entre las estaciones de Ronda y Setenil, municipio de Ronda"
+  "texto": "Paso a nivel clase B automático, P.K. 67+916, tramo Bobadilla–Ronda, entre las estaciones de Ronda y Setenil, municipio de Ronda",
+  "lat": 36.755207085500004,
+  "lng": -5.1408323634999995,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

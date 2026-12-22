@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "378+049",
   "linea": "21 Oviedo – Santander",
-  "texto": "PK 378+049, entre las estaciones de Soto de Dueñas y Arriondas, municipio de Parres, en curva con radio de 120 m"
+  "texto": "PK 378+049, entre las estaciones de Soto de Dueñas y Arriondas, municipio de Parres, en curva con radio de 120 m",
+  "lat": 42.85552386,
+  "lng": -5.68130972,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

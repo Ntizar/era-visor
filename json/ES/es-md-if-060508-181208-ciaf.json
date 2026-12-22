@@ -14,7 +14,10 @@
   "provincia": "Zaragoza",
   "pk": "470+754",
   "linea": "210 de Miraflores a Tarragona",
-  "texto": "Estación de Fabara, andén principal, vía 2, PK 470+754, línea 210 de Miraflores a Tarragona"
+  "texto": "Estación de Fabara, andén principal, vía 2, PK 470+754, línea 210 de Miraflores a Tarragona",
+  "lat": 41.23339154995161,
+  "lng": 0.13730240008709693,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

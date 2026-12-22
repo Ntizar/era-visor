@@ -14,7 +14,10 @@
   "provincia": "León",
   "pk": "53,725",
   "linea": "31 León-Bilbao (tramo Matallana-Balmaseda)",
-  "texto": "Viaducto de sillería sobre el río Esla, entre Cistierna y el Apeadero de Yugueros, tramo recto y horizontal con entrada y salida en curva a la izquierda"
+  "texto": "Viaducto de sillería sobre el río Esla, entre Cistierna y el Apeadero de Yugueros, tramo recto y horizontal con entrada y salida en curva a la izquierda",
+  "lat": 42.80316897,
+  "lng": -5.13091423,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "FEVE"

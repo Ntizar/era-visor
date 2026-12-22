@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "495+043",
   "linea": "Santander - Palencia",
-  "texto": "Señal de salida S1/1, tramo Torrelavega – Renedo, municipio de Renedo de Piélagos"
+  "texto": "Señal de salida S1/1, tramo Torrelavega – Renedo, municipio de Renedo de Piélagos",
+  "lat": 38.15858014,
+  "lng": -0.84397865,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

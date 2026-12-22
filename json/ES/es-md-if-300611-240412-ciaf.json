@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "7+165",
   "linea": "116 Los Cotos a Cercedilla",
-  "texto": "PK 7+165, entre las estaciones de Siete Picos y Puerto de Navacerrada, en curva a izquierdas de radio 186 m y rampa de 57 milésimas, sentido de la marcha"
+  "texto": "PK 7+165, entre las estaciones de Siete Picos y Puerto de Navacerrada, en curva a izquierdas de radio 186 m y rampa de 57 milésimas, sentido de la marcha",
+  "lat": 40.75964684326126,
+  "lng": -4.032788418702703,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "7,755",
   "linea": "Tudela Veguín-Lugo de Llanera",
-  "texto": "Plena vía, entre las señales Avanzada 88 y de Entrada 2S de la estación de Viella, lado Lugo de Llanera, debajo del puente de la autovía Oviedo-Santander (A64) km 8+450"
+  "texto": "Plena vía, entre las señales Avanzada 88 y de Entrada 2S de la estación de Viella, lado Lugo de Llanera, debajo del puente de la autovía Oviedo-Santander (A64) km 8+450",
+  "lat": 43.3621837,
+  "lng": -5.94441549,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

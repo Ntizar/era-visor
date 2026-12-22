@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "558+049",
   "linea": "210 Miraflores - Tarragona",
-  "texto": "Interior del túnel nº 73 'L'Argentera', PK 558+049, sentido Mora La Nova - Reus, municipio de Falset"
+  "texto": "Interior del túnel nº 73 'L'Argentera', PK 558+049, sentido Mora La Nova - Reus, municipio de Falset",
+  "lat": 41.13310108106224,
+  "lng": 0.8554309627219917,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

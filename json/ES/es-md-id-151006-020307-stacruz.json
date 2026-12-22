@@ -14,7 +14,10 @@
   "provincia": "Ciudad Real",
   "pk": "239,544",
   "linea": "Alcázar de San Juan-Cádiz",
-  "texto": "Zona de desvíos de entrada a la estación, vía II, a 505 m del edificio de viajeros"
+  "texto": "Zona de desvíos de entrada a la estación, vía II, a 505 m del edificio de viajeros",
+  "lat": 38.89557245,
+  "lng": -3.7097237,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

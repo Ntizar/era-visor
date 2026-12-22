@@ -14,7 +14,10 @@
   "provincia": "Ávila",
   "pk": "73+885",
   "linea": "100 Madrid Chamartín - Hendaya",
-  "texto": "Plena vía, vía 1, entre las estaciones de Santa María de la Alameda (Madrid) y Las Navas del Marqués (Ávila), a la salida del túnel número 6"
+  "texto": "Plena vía, vía 1, entre las estaciones de Santa María de la Alameda (Madrid) y Las Navas del Marqués (Ávila), a la salida del túnel número 6",
+  "lat": 40.57143213675962,
+  "lng": -4.290260526461539,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

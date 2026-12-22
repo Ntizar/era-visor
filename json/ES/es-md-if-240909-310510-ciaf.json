@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "527+485",
   "linea": "Oviedo-Santander (L-21), tramo Santander-Llanes (T-23)",
-  "texto": "P.K. 527+485 del tramo Santander-Llanes, coincidente con el andén de la vía par del apeadero de Cazoña (Santander)"
+  "texto": "P.K. 527+485 del tramo Santander-Llanes, coincidente con el andén de la vía par del apeadero de Cazoña (Santander)",
+  "lat": 43.45516145,
+  "lng": -3.84134262,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "FEVE"

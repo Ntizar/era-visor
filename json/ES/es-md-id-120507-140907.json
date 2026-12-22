@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "508+180",
   "linea": "Línea 160 Santander-Palencia",
-  "texto": "Plena vía, entre los apeaderos de Maliaño y Muriedas-Bahía, trayecto Boo-Muriedas, paso vicioso junto al antiguo apeadero de Camargo"
+  "texto": "Plena vía, entre los apeaderos de Maliaño y Muriedas-Bahía, trayecto Boo-Muriedas, paso vicioso junto al antiguo apeadero de Camargo",
+  "lat": 43.41729212,
+  "lng": -3.8420821,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "ADIF",

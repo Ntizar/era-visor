@@ -14,7 +14,10 @@
   "provincia": "Ávila",
   "pk": "164+429",
   "linea": "100 Madrid – Hendaya",
-  "texto": "Paso a nivel tipo A (Cordel de Toledo), al final del andén lado Hendaya del apeadero de Orbita-Espinosa, tramo Ávila-Arévalo"
+  "texto": "Paso a nivel tipo A (Cordel de Toledo), al final del andén lado Hendaya del apeadero de Orbita-Espinosa, tramo Ávila-Arévalo",
+  "lat": 41.007327971811506,
+  "lng": -4.666131580242063,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

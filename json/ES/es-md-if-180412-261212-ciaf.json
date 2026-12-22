@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "545+009",
   "linea": "24 Santander - Bilbao",
-  "texto": "Estación de Heras, tramo 24 Santander – Basurto, señal de salida S2/2, sentido Bilbao"
+  "texto": "Estación de Heras, tramo 24 Santander – Basurto, señal de salida S2/2, sentido Bilbao",
+  "lat": 43.39973517,
+  "lng": -3.76985244,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

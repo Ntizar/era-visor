@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "156,9",
   "linea": "270 Portbou Cerbere-Barcelona Sant Andreu Comtal",
-  "texto": "P.K. 156,9 a la entrada sur (lado Barcelona) de la estación de Sant Celoni, tramo Granollers Centre-Sant Celoni"
+  "texto": "P.K. 156,9 a la entrada sur (lado Barcelona) de la estación de Sant Celoni, tramo Granollers Centre-Sant Celoni",
+  "lat": 41.68566442,
+  "lng": 2.49087141,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

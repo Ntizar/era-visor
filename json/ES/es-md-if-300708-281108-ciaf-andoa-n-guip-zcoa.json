@@ -14,7 +14,10 @@
   "provincia": "Guipúzcoa",
   "pk": "608+155",
   "linea": "100 Madrid-Hendaya",
-  "texto": "Paso enmaderado entre andenes del apeadero, a la salida de un túnel, en transición de curva a izquierda y con rampa del 0.75‰, trayecto Villabona-Andoaín"
+  "texto": "Paso enmaderado entre andenes del apeadero, a la salida de un túnel, en transición de curva a izquierda y con rampa del 0.75‰, trayecto Villabona-Andoaín",
+  "lat": 43.214792282344554,
+  "lng": -2.020395006826425,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

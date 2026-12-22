@@ -14,7 +14,10 @@
   "provincia": "Ciudad Real",
   "pk": "226,669",
   "linea": "522 Manzanares-Ciudad Real",
-  "texto": "Paso a nivel clase A entre Almagro y el apeadero de El Campillo, trayecto Manzanares-Almagro"
+  "texto": "Paso a nivel clase A entre Almagro y el apeadero de El Campillo, trayecto Manzanares-Almagro",
+  "lat": 38.99752289683037,
+  "lng": -3.6446067882495328,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

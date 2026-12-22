@@ -14,7 +14,10 @@
   "provincia": "Sevilla",
   "pk": "20+350",
   "linea": "422 Bif. Utrera a Fuente de la Piedra, trayecto El Sorbito-Arahal",
-  "texto": "Plena vía en el p.k. 20+350 del trayecto El Sorbito-Arahal, cerca del puente sobre el arroyo Alameda"
+  "texto": "Plena vía en el p.k. 20+350 del trayecto El Sorbito-Arahal, cerca del puente sobre el arroyo Alameda",
+  "lat": 37.225595938750004,
+  "lng": -5.601650283541667,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

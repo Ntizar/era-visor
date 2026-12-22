@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "537+005",
   "linea": "780 Bilbao Concordia – Santander",
-  "texto": "PK 537+005, vía 1A, tramo Santander–Orejo, curva a la derecha radio 305 m, rampa 4‰, sentido Santander"
+  "texto": "PK 537+005, vía 1A, tramo Santander–Orejo, curva a la derecha radio 305 m, rampa 4‰, sentido Santander",
+  "lat": 43.422718064499996,
+  "lng": -3.838129452,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

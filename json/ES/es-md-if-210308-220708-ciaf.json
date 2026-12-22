@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "3,286",
   "linea": "276 Barcelona-Massanes",
-  "texto": "Puente metálico sobre el río Besós, trayecto Badalona - Barcelona Sagrera, justo antes de la entrada al apeadero de Sant Adriá del Besós"
+  "texto": "Puente metálico sobre el río Besós, trayecto Badalona - Barcelona Sagrera, justo antes de la entrada al apeadero de Sant Adriá del Besós",
+  "lat": 41.49326614,
+  "lng": 2.14669677,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

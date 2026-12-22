@@ -14,7 +14,10 @@
   "provincia": "Orense",
   "pk": "310/412",
   "linea": "800 La Coruña-León",
-  "texto": "P.K. 310/412, entre las señales de entrada y avanzada de la estación de A Rúa Petín, trayecto Montefurado-A Rúa Petín, vía única"
+  "texto": "P.K. 310/412, entre las señales de entrada y avanzada de la estación de A Rúa Petín, trayecto Montefurado-A Rúa Petín, vía única",
+  "lat": 42.39154456388482,
+  "lng": -7.121087454789105,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Guipúzcoa",
   "pk": "551+790",
   "linea": "100 Madrid-Hendaya",
-  "texto": "Interior del túnel nº 13 (Osina), tramo Altsasua – Brinkola, entre las estaciones de Zegama Otzaurte y Brinkola, curva hacia la izquierda"
+  "texto": "Interior del túnel nº 13 (Osina), tramo Altsasua – Brinkola, entre las estaciones de Zegama Otzaurte y Brinkola, curva hacia la izquierda",
+  "lat": 42.956206659598365,
+  "lng": -2.304161344221311,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

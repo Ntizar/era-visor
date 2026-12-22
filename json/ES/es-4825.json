@@ -14,7 +14,10 @@
   "provincia": "Valladolid",
   "pk": "206+831",
   "linea": "100 Madrid – Hendaya",
-  "texto": "Escape 8/14 (desvíos 8 y 17 tipo A), tramo Medina del Campo – Valdestillas, sentido Valladolid"
+  "texto": "Escape 8/14 (desvíos 8 y 17 tipo A), tramo Medina del Campo – Valdestillas, sentido Valladolid",
+  "lat": 41.32042407206,
+  "lng": -4.90904766502,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Continental Rail",

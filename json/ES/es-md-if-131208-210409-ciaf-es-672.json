@@ -14,7 +14,10 @@
   "provincia": "Álava",
   "pk": "494,315",
   "linea": "100 Hendaya - Madrid",
-  "texto": "Plena vía, vía I, tramo recto entre las estaciones de Vitoria y Alegría de Álava, término municipal de Vitoria"
+  "texto": "Plena vía, vía I, tramo recto entre las estaciones de Vitoria y Alegría de Álava, término municipal de Vitoria",
+  "lat": 42.84119566794792,
+  "lng": -2.6567569552916668,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

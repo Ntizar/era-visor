@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "567+603",
   "linea": "Tramo Reus-Mora (entre Les Borges del Camp y Riudecanyes-Botarell)",
-  "texto": "Aproximación a la estación de Les Borges del Camp, itinerario dispuesto a vía 1, a la altura de la señal E1 de entrada"
+  "texto": "Aproximación a la estación de Les Borges del Camp, itinerario dispuesto a vía 1, a la altura de la señal E1 de entrada",
+  "lat": 41.14188574,
+  "lng": 0.98172185,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "RENFE Mercancías",

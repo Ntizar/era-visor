@@ -14,7 +14,10 @@
   "provincia": "Segovia",
   "pk": "172+050",
   "linea": "100 Madrid Chamartín – Hendaya",
-  "texto": "P.K. 172+050, vía 2, entre la señal avanzada 1734 y la señal de entrada E2 de la estación de Arévalo, tramo Arévalo – Palacios de Goda, término municipal de Martín Muñoz de la Dehesa"
+  "texto": "P.K. 172+050, vía 2, entre la señal avanzada 1734 y la señal de entrada E2 de la estación de Arévalo, tramo Arévalo – Palacios de Goda, término municipal de Martín Muñoz de la Dehesa",
+  "lat": 41.062653241348315,
+  "lng": -4.7076881214606745,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

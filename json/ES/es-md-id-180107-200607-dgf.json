@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "88,906",
   "linea": "240 Tarragona-Barcelona-Francia",
-  "texto": "Paso a nivel peatonal de clase C en la intersección con el Paseo de Vilardaba, vía I, sentido Martorell–L'Hospitalet de Llobregat"
+  "texto": "Paso a nivel peatonal de clase C en la intersección con el Paseo de Vilardaba, vía I, sentido Martorell–L'Hospitalet de Llobregat",
+  "lat": 41.38696604629091,
+  "lng": 2.043226305521212,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Sevilla",
   "pk": "27+019",
   "linea": "422 Bifurcación de Utrera a Fuente de Piedra",
-  "texto": "Estación de Arahal, pk 27+019, línea 422, entre las estaciones de Marchena y El Sorbito, acceso por vía desviada lado Fuente de Piedra"
+  "texto": "Estación de Arahal, pk 27+019, línea 422, entre las estaciones de Marchena y El Sorbito, acceso por vía desviada lado Fuente de Piedra",
+  "lat": 37.26823307,
+  "lng": -5.54850487,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "RENFE VIAJEROS",

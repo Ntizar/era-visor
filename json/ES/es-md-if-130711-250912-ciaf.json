@@ -14,7 +14,10 @@
   "provincia": "Teruel",
   "pk": "137+810",
   "linea": "610 Sagunto – Bif. Teruel",
-  "texto": "Plena vía entre las estaciones de Teruel y Caparrates, tramo en curva a la izquierda de 300 m de radio y rampa de 21,5 milésimas, sentido Caparrates"
+  "texto": "Plena vía entre las estaciones de Teruel y Caparrates, tramo en curva a la izquierda de 300 m de radio y rampa de 21,5 milésimas, sentido Caparrates",
+  "lat": 40.3235311923121,
+  "lng": -1.0707939325828024,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Logitren",

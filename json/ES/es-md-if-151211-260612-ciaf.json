@@ -14,7 +14,10 @@
   "provincia": "Valencia",
   "pk": "84+565",
   "linea": "310 Aranjuez – Valencia Estació del Nord",
-  "texto": "Plena vía, tramo Buñol – Valencia Sant Isidre, a la entrada de la estación de Valencia Sant Isidre, entre las señales E2 y R2"
+  "texto": "Plena vía, tramo Buñol – Valencia Sant Isidre, a la entrada de la estación de Valencia Sant Isidre, entre las señales E2 y R2",
+  "lat": 39.45729398066412,
+  "lng": -0.4094864320687023,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Bizkaia",
   "pk": "9+606",
   "linea": "720 Abando Indalecio Prieto - Santurtzi",
-  "texto": "Apartadero de Sestao, vía 2, tramo Desertu-Barakaldo–Santurtzi, municipio de Sestao"
+  "texto": "Apartadero de Sestao, vía 2, tramo Desertu-Barakaldo–Santurtzi, municipio de Sestao",
+  "lat": 43.30909310748077,
+  "lng": -2.994990582076923,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Tracción Rail",

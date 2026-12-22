@@ -14,7 +14,10 @@
   "provincia": "Córdoba",
   "pk": "429,825",
   "linea": "400 Alcázar de San Juan-Cádiz",
-  "texto": "Paso a nivel clase C con semibarreras enclavadas (SBE), señalización acústica y luminosa, en el trayecto Alcolea de Córdoba-Los Cansinos"
+  "texto": "Paso a nivel clase C con semibarreras enclavadas (SBE), señalización acústica y luminosa, en el trayecto Alcolea de Córdoba-Los Cansinos",
+  "lat": 37.9324672958765,
+  "lng": -4.663323791015936,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

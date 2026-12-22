@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "656,600",
   "linea": "200 Madrid Chamartín - Barcelona Sants",
-  "texto": "Vía II del apeadero de Platja de Castelldefels, tramo Sitges - Castelldefels, sentido norte (ascendente de la kilometración)"
+  "texto": "Vía II del apeadero de Platja de Castelldefels, tramo Sitges - Castelldefels, sentido norte (ascendente de la kilometración)",
+  "lat": 41.26779710192308,
+  "lng": 1.9628715021794876,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

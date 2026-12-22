@@ -14,7 +14,10 @@
   "provincia": "Zaragoza",
   "pk": "224+556",
   "linea": "50 Madrid Puerta de Atocha a Límite Adif-TP Ferro",
-  "texto": "PK 224+556, entrada a la estación de Calatayud, lado Zaragoza, en el desvío S1 CAL 2, tramo Calatayud – Bifurcación cambiador de Plasencia de Jalón"
+  "texto": "PK 224+556, entrada a la estación de Calatayud, lado Zaragoza, en el desvío S1 CAL 2, tramo Calatayud – Bifurcación cambiador de Plasencia de Jalón",
+  "lat": 41.36573675915969,
+  "lng": -1.606915392815504,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

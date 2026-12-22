@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "22+800",
   "linea": "500 Madrid Puerta de Atocha - Valencia de Alcántara, tramo Humanes – Fuenlabrada",
-  "texto": "Vía 1 de la estación de Humanes, PK 22+800"
+  "texto": "Vía 1 de la estación de Humanes, PK 22+800",
+  "lat": 40.25561844,
+  "lng": -3.82846006,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

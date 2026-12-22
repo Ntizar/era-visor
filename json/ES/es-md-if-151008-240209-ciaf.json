@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "134,396",
   "linea": "130 Venta de Baños - Gijón",
-  "texto": "Vía 1 del apartadero de El Caleyo, trayecto Soto del Rey - Oviedo, sentido de la marcha del tren"
+  "texto": "Vía 1 del apartadero de El Caleyo, trayecto Soto del Rey - Oviedo, sentido de la marcha del tren",
+  "lat": 43.327534150906665,
+  "lng": -5.8750298113333335,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

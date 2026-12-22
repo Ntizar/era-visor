@@ -14,7 +14,10 @@
   "provincia": "Vizcaya",
   "pk": "0+388",
   "linea": "1031 León – Bilbao",
-  "texto": "Paso a nivel nº 1, clase C, denominado \"La Papelera\", tramo Aranguren - Balmaseda, municipio de Zalla"
+  "texto": "Paso a nivel nº 1, clase C, denominado \"La Papelera\", tramo Aranguren - Balmaseda, municipio de Zalla",
+  "lat": 41.11130219,
+  "lng": 1.25341095,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

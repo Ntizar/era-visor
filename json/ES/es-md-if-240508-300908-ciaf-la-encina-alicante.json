@@ -14,7 +14,10 @@
   "provincia": "Alicante",
   "pk": "396,675",
   "linea": "330 La Encina-Alicante",
-  "texto": "Entre la señal avanzada y de entrada de la estación de Villena, trayecto Villena-Sax, zona descampada cercana al núcleo urbano"
+  "texto": "Entre la señal avanzada y de entrada de la estación de Villena, trayecto Villena-Sax, zona descampada cercana al núcleo urbano",
+  "lat": 38.62700784222222,
+  "lng": -0.865082698840156,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

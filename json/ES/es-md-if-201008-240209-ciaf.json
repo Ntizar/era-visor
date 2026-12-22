@@ -14,7 +14,10 @@
   "provincia": "Soria",
   "pk": "191,876",
   "linea": "200 Madrid Chamartín - Barcelona Sants",
-  "texto": "Paso a nivel tipo C en el trayecto Arcos de Jalón - Ariza, sentido Zaragoza"
+  "texto": "Paso a nivel tipo C en el trayecto Arcos de Jalón - Ariza, sentido Zaragoza",
+  "lat": 41.262355513996035,
+  "lng": -2.1796480465782175,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

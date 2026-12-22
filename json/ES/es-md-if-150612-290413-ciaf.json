@@ -14,7 +14,10 @@
   "provincia": "Ávila",
   "pk": "169+893",
   "linea": "100 Madrid - Hendaya",
-  "texto": "Plena vía, entre las estaciones de Arévalo y Sanchidrián, lado Sanchidrián, tramo Ávila - Arévalo"
+  "texto": "Plena vía, entre las estaciones de Arévalo y Sanchidrián, lado Sanchidrián, tramo Ávila - Arévalo",
+  "lat": 41.038126919678575,
+  "lng": -4.6963910779999996,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

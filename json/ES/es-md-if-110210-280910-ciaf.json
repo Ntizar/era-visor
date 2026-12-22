@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "20+658",
   "linea": "100 Madrid - Hendaya",
-  "texto": "PK 20+658, a la altura del cambio nº 6, lado Las Matas, tramo Pinar de Las Rozas – Las Matas"
+  "texto": "PK 20+658, a la altura del cambio nº 6, lado Las Matas, tramo Pinar de Las Rozas – Las Matas",
+  "lat": 40.51478497064,
+  "lng": -3.8778012144800003,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

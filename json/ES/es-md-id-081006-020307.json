@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "625,120",
   "linea": "Madrid-Barcelona",
-  "texto": "Plena vía, a unos 50 m del apeadero de Segur de Calafell, en el trayecto Cunit – Sant Vicent de Calders, sentido Tarragona, vía I"
+  "texto": "Plena vía, a unos 50 m del apeadero de Segur de Calafell, en el trayecto Cunit – Sant Vicent de Calders, sentido Tarragona, vía I",
+  "lat": 41.40307374,
+  "lng": 2.17486274,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

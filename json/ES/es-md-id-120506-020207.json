@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "494,403",
   "linea": "160 Santander-Palencia",
-  "texto": "Paso a nivel de clase C sito en P.K. 494,403, intersección con carretera CA 321 de Renedo a Puente Arce, municipio de Piélagos, vía única electrificada"
+  "texto": "Paso a nivel de clase C sito en P.K. 494,403, intersección con carretera CA 321 de Renedo a Puente Arce, municipio de Piélagos, vía única electrificada",
+  "lat": 43.35587309758421,
+  "lng": -3.9542160561855257,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "ADIF",

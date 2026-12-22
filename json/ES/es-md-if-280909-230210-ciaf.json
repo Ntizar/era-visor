@@ -14,7 +14,10 @@
   "provincia": "Murcia",
   "pk": "16+708",
   "linea": "Cartagena – Los Nietos",
-  "texto": "Paso a nivel nº35, clase B, PK 16+708, denominado \"Los Limoneros\", tramo Los Nietos – El Estrecho, municipio de Cartagena"
+  "texto": "Paso a nivel nº35, clase B, PK 16+708, denominado \"Los Limoneros\", tramo Los Nietos – El Estrecho, municipio de Cartagena",
+  "lat": 40.33599161,
+  "lng": -3.65506,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "FEVE"

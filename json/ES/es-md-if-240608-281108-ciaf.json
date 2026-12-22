@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "26,100",
   "linea": "276 Barcelona Sagrera a Maçanet-Massanes",
-  "texto": "P.K. 26,100, inicio del viaducto sobre la Riera d'Argentona, trayecto Vilassar de Mar–Mataró, Vía I (lado mar)"
+  "texto": "P.K. 26,100, inicio del viaducto sobre la Riera d'Argentona, trayecto Vilassar de Mar–Mataró, Vía I (lado mar)",
+  "lat": 40.27345881,
+  "lng": -3.71458761,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

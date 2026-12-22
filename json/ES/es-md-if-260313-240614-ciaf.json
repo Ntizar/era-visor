@@ -14,7 +14,10 @@
   "provincia": "Toledo",
   "pk": "122+450",
   "linea": "010 Madrid Puerta de Atocha – Sevilla Santa Justa",
-  "texto": "PK 122+450, vía II, entre las estaciones de Urda y Malagón, en rampa de 7,15‰"
+  "texto": "PK 122+450, vía II, entre las estaciones de Urda y Malagón, en rampa de 7,15‰",
+  "lat": 39.396019707499995,
+  "lng": -3.8323499473214286,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Vías y Construcciones",

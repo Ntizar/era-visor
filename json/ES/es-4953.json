@@ -14,7 +14,10 @@
   "provincia": "Zaragoza",
   "pk": "16+973",
   "linea": "214 La Cartuja a CIM de Zaragoza",
-  "texto": "Estación (apartadero) de Río Huerva, PK 16+973, tramo Bif. Teruel – Cartuja – Ag. 23.3, vía única"
+  "texto": "Estación (apartadero) de Río Huerva, PK 16+973, tramo Bif. Teruel – Cartuja – Ag. 23.3, vía única",
+  "lat": 41.6031049740354,
+  "lng": -0.8849042237539823,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Continental Rail",

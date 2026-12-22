@@ -14,7 +14,10 @@
   "provincia": "León",
   "pk": "5+037",
   "linea": "31 León – Bilbao",
-  "texto": "Paso a nivel nº 009, clase A, P.K. 5+037, denominado «El Ejido», entre los apeaderos de La Raya y Villaquilambre, tramo León - Matallana"
+  "texto": "Paso a nivel nº 009, clase A, P.K. 5+037, denominado «El Ejido», entre los apeaderos de La Raya y Villaquilambre, tramo León - Matallana",
+  "lat": 40.4292154,
+  "lng": -3.68710423,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "FEVE"

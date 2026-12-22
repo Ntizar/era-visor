@@ -14,7 +14,10 @@
   "provincia": "Palencia",
   "pk": "310,550",
   "linea": "Santander-Palencia",
-  "texto": "Final del andén del apeadero de El Carrión, en zona urbana de Monzón de Campos, trazo recto, vía única con bloqueo telefónico, junto a paso a nivel de clase C"
+  "texto": "Final del andén del apeadero de El Carrión, en zona urbana de Monzón de Campos, trazo recto, vía única con bloqueo telefónico, junto a paso a nivel de clase C",
+  "lat": 42.04454875,
+  "lng": -4.25399322,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

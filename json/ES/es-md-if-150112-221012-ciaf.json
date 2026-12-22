@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "298+108",
   "linea": "12 San Esteban de Pravia – Collanzo",
-  "texto": "PK 298+108, a la salida de la estación de Trubia (lado Collanzo), dos metros después de la aguja A4 y once metros antes del paso a nivel clase C «La Química», sentido Fuso"
+  "texto": "PK 298+108, a la salida de la estación de Trubia (lado Collanzo), dos metros después de la aguja A4 y once metros antes del paso a nivel clase C «La Química», sentido Fuso",
+  "lat": 42.36585703,
+  "lng": -3.73092276,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "15+600",
   "linea": "100 Hendaya – Madrid Chamartín",
-  "texto": "Plena vía, tramo Pitis - El Tejar, vía 1, entre las estaciones de Pitis y Pinar de las Rozas"
+  "texto": "Plena vía, tramo Pitis - El Tejar, vía 1, entre las estaciones de Pitis y Pinar de las Rozas",
+  "lat": 40.50678042953846,
+  "lng": -3.8229010276923074,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

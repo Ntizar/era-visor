@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "20,100",
   "linea": "100 Madrid-Hendaya",
-  "texto": "Túnel entre las estaciones de Pitis y Pinar de las Rozas, vía 1, sentido Pitis a Pinar de las Rozas"
+  "texto": "Túnel entre las estaciones de Pitis y Pinar de las Rozas, vía 1, sentido Pitis a Pinar de las Rozas",
+  "lat": 40.512458866,
+  "lng": -3.875652692,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

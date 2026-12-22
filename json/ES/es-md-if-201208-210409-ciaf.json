@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "263,208",
   "linea": "600 Valencia Nord - Sant Vicent de Calders",
-  "texto": "Paso a nivel clase C, P.K. 263,208, tramo Cambrils-Salou, sentido norte (Barcelona)"
+  "texto": "Paso a nivel clase C, P.K. 263,208, tramo Cambrils-Salou, sentido norte (Barcelona)",
+  "lat": 41.13896209,
+  "lng": 1.16108948,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Córdoba",
   "pk": "393+525",
   "linea": "400 Alcázar de San Juan - Cádiz",
-  "texto": "PK 393+525, entre las estaciones de Villa del Río y Montoro, tramo Los Siles - Alcolea Aguja 431+900, municipio de Montoro"
+  "texto": "PK 393+525, entre las estaciones de Villa del Río y Montoro, tramo Los Siles - Alcolea Aguja 431+900, municipio de Montoro",
+  "lat": 37.992676461115536,
+  "lng": -4.351333623486056,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

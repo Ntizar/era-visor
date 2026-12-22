@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "263,600",
   "linea": "600 Valencia-San Vicente Calders",
-  "texto": "Estación de Salou, vía 1, a la altura de un paso entarimado, por el lado izquierdo en sentido de la marcha del tren"
+  "texto": "Estación de Salou, vía 1, a la altura de un paso entarimado, por el lado izquierdo en sentido de la marcha del tren",
+  "lat": 41.14069575,
+  "lng": 1.169706,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

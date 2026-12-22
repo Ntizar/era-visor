@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "1+057",
   "linea": "61 Gijón - Laviana, tramo 62 El Berrón – Gijón",
-  "texto": "Señal S2/P de la estación de Gijón, PK 1+057, sentido Gijón-Sotiello"
+  "texto": "Señal S2/P de la estación de Gijón, PK 1+057, sentido Gijón-Sotiello",
+  "lat": 43.50706772,
+  "lng": -5.76996469,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

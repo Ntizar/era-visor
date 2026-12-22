@@ -14,7 +14,10 @@
   "provincia": "Ciudad Real",
   "pk": "245+885 a 247+555",
   "linea": "010 Madrid Puerta de Atocha - Sevilla Santa Justa",
-  "texto": "Interior del túnel de Venta La Inés, entre las estaciones de Venta La Inés y Conquista, tramo Puertollano - Conquista, municipio de Almodóvar del Campo"
+  "texto": "Interior del túnel de Venta La Inés, entre las estaciones de Venta La Inés y Conquista, tramo Puertollano - Conquista, municipio de Almodóvar del Campo",
+  "lat": 38.5672128452228,
+  "lng": -4.428460578863557,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

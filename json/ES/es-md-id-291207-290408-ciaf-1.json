@@ -14,7 +14,10 @@
   "provincia": "Vizcaya",
   "pk": "241,860",
   "linea": "700 Intermodal Abando Ind. Prieto-Casetas",
-  "texto": "Apeadero de Abaroa-San Miguel, vía 1, tramo Orduña-Bilbao, municipio de Bidebieta, en curva de radio 364"
+  "texto": "Apeadero de Abaroa-San Miguel, vía 1, tramo Orduña-Bilbao, municipio de Bidebieta, en curva de radio 364",
+  "lat": 43.225504003333334,
+  "lng": -2.88655127152381,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

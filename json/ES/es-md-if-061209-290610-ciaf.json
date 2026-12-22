@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "136+551",
   "linea": "270 Cerbère – Barcelona Sant Andreu Comtal",
-  "texto": "Señal de salida B1357 de la estación de Granollers Centre, tramo Granollers Centre – Sant Celoni"
+  "texto": "Señal de salida B1357 de la estación de Granollers Centre, tramo Granollers Centre – Sant Celoni",
+  "lat": 41.612131136262384,
+  "lng": 2.293611356495413,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

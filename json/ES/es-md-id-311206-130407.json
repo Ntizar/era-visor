@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "171,039",
   "linea": "270 Barcelona-Portbou",
-  "texto": "Paso enmaderado entre andenes del apeadero de Hostalric, vía par, traza recta"
+  "texto": "Paso enmaderado entre andenes del apeadero de Hostalric, vía par, traza recta",
+  "lat": 41.746749343044776,
+  "lng": 2.6272918071582088,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "94+316",
   "linea": "240 Sant Vicent de Calders - L'Hospitalet de Llobregat",
-  "texto": "P.K. 94+316, vía 1, tramo Molins de Rei-L'Hospitalet de Llobregat, próximo al apeadero de San Ildefonso, entre las estaciones de L'Hospitalet de Llobregat y Cornellá, municipio de Cornellá de Llobregat"
+  "texto": "P.K. 94+316, vía 1, tramo Molins de Rei-L'Hospitalet de Llobregat, próximo al apeadero de San Ildefonso, entre las estaciones de L'Hospitalet de Llobregat y Cornellá, municipio de Cornellá de Llobregat",
+  "lat": 41.36085728237576,
+  "lng": 2.088278415438384,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

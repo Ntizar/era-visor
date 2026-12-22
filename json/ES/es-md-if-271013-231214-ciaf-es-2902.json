@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "361+098",
   "linea": "220 Lleida Pirineus – L'Hospitalet de Llobregat",
-  "texto": "Aguja número 12, tramo Bifurcación Montcada – Bifurcación Vilanova, municipio de Barcelona"
+  "texto": "Aguja número 12, tramo Bifurcación Montcada – Bifurcación Vilanova, municipio de Barcelona",
+  "lat": 41.45638945313104,
+  "lng": 2.186970649944828,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

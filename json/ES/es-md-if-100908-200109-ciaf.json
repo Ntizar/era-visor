@@ -14,7 +14,10 @@
   "provincia": "Castellón",
   "pk": "62,095",
   "linea": "600 Valencia-San Vicente de Calders",
-  "texto": "P.K. 62,095, a la altura del desvío nº 6, entre las vías 2 y 4, al final del cerramiento de la estación junto a una calle colindante"
+  "texto": "P.K. 62,095, a la altura del desvío nº 6, entre las vías 2 y 4, al final del cerramiento de la estación junto a una calle colindante",
+  "lat": 39.90031161194068,
+  "lng": -0.10217351268855931,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Comsa Rail Transport",

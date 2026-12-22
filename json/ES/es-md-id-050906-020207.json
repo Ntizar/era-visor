@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "459/200",
   "linea": "Santander-Palencia (Línea 160)",
-  "texto": "Plena vía, trayecto Barcena Pie de Concha-Cobejo, tramo curvo de radio 353 m y rampa de 9,2 milésimas, vía única electrificada"
+  "texto": "Plena vía, trayecto Barcena Pie de Concha-Cobejo, tramo curvo de radio 353 m y rampa de 9,2 milésimas, vía única electrificada",
+  "lat": 43.128788025714286,
+  "lng": -4.057899598095238,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

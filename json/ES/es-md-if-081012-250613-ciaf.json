@@ -14,7 +14,10 @@
   "provincia": "Huesca",
   "pk": "25+100",
   "linea": "200 Madrid Chamartín – Barcelona Estación de Francia",
-  "texto": "Plena vía PK 25+100, tramo San Juan de Mozarrifar - Zuera, entre las estaciones de Villanueva de Gállego y Zuera, sentido Zuera"
+  "texto": "Plena vía PK 25+100, tramo San Juan de Mozarrifar - Zuera, entre las estaciones de Villanueva de Gállego y Zuera, sentido Zuera",
+  "lat": 41.87716656,
+  "lng": -0.76384959,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Albacete",
   "pk": "368+925",
   "linea": "042 Bif. Albacete a Alicante",
-  "texto": "Plena vía, vía I, PK 368+925 entre Chinchilla AV y Bonete, tramo Chinchilla AV – Bonete"
+  "texto": "Plena vía, vía I, PK 368+925 entre Chinchilla AV y Bonete, tramo Chinchilla AV – Bonete",
+  "lat": 38.91245941152624,
+  "lng": -1.4109164996063535,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

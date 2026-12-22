@@ -14,7 +14,10 @@
   "provincia": "Vizcaya",
   "pk": "284,050",
   "linea": "31 León-Bilbao",
-  "texto": "Topera de hormigón armado al final de la vía 29M de la estación de Balmaseda Mercancías, trayecto Guardo–Balmaseda"
+  "texto": "Topera de hormigón armado al final de la vía 29M de la estación de Balmaseda Mercancías, trayecto Guardo–Balmaseda",
+  "lat": 42.29087912,
+  "lng": -3.86273222,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve",

@@ -14,7 +14,10 @@
   "provincia": "Palencia",
   "pk": "305+197",
   "linea": "160 Santander a Palencia",
-  "texto": "Entre las estaciones de Palencia y Monzón de Campos, PK 305+197, tramo Palencia-Osorno, municipio de Monzón de Campos"
+  "texto": "Entre las estaciones de Palencia y Monzón de Campos, PK 305+197, tramo Palencia-Osorno, municipio de Monzón de Campos",
+  "lat": 42.050229581721396,
+  "lng": -4.5543797490328,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Mercancías",

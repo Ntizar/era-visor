@@ -14,7 +14,10 @@
   "provincia": "Álava",
   "pk": "218,654",
   "linea": "700 Casetas-Intermodal Abando Indalecio Prieto",
-  "texto": "Apeadero de Salbio, P.K. 218,654, entre las estaciones de Amurrio y Llodio, trayecto Orduña-Bilbao Abando, vía I"
+  "texto": "Apeadero de Salbio, P.K. 218,654, entre las estaciones de Amurrio y Llodio, trayecto Orduña-Bilbao Abando, vía I",
+  "lat": 43.07149508672941,
+  "lng": -2.9995139348363637,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

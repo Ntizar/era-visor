@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "0+00",
   "linea": "Hendaya – Madrid Chamartín",
-  "texto": "Vía 10 de la estación Madrid-Chamartín, tramo Madrid-Chamartín - Madrid Atocha cercanías"
+  "texto": "Vía 10 de la estación Madrid-Chamartín, tramo Madrid-Chamartín - Madrid Atocha cercanías",
+  "lat": 40.4094837,
+  "lng": -3.69318758,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

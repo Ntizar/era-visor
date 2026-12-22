@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "92+898",
   "linea": "240 Sant Vicenç de Calders – L'Hospitalet de Llobregat",
-  "texto": "PK 92+898, señal de entrada E1, sentido L'Hospitalet de Llobregat a Cornellá"
+  "texto": "PK 92+898, señal de entrada E1, sentido L'Hospitalet de Llobregat a Cornellá",
+  "lat": 41.35668652340606,
+  "lng": 2.0739372402666665,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "RENFE Viajeros",

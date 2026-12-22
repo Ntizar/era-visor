@@ -14,7 +14,10 @@
   "provincia": "Lérida",
   "pk": "253+775",
   "linea": "220 Lérida Pirineos – L'Hospitalet de Llobregat",
-  "texto": "Paso a nivel clase C en P.K. 253+775, próximo al apeadero de Sant Guim de Freixenet, tramo Cervera - Manresa, dentro del casco urbano"
+  "texto": "Paso a nivel clase C en P.K. 253+775, próximo al apeadero de Sant Guim de Freixenet, tramo Cervera - Manresa, dentro del casco urbano",
+  "lat": 41.65476707246403,
+  "lng": 1.4187411067985614,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

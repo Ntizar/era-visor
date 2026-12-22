@@ -14,7 +14,10 @@
   "provincia": "Toledo",
   "pk": "36,950",
   "linea": "310 Madrid-Valencia",
-  "texto": "P.K. 36,950, paso a nivel tipo B, entre las estaciones de Santa Cruz de la Zarza y Ocaña, trayecto Ocaña - Santa Cruz de la Zarza"
+  "texto": "P.K. 36,950, paso a nivel tipo B, entre las estaciones de Santa Cruz de la Zarza y Ocaña, trayecto Ocaña - Santa Cruz de la Zarza",
+  "lat": 39.94452831621868,
+  "lng": -3.256421917972665,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

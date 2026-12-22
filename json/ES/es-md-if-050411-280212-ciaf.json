@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "6+707",
   "linea": "246 Mollet Sant Fost - Castellbisbal",
-  "texto": "Cambiador de hilo CH6, situado a continuación de la señal S1/1 (PK 6+580), dentro del túnel de salida de la estación de Rubí, lado Mollet Sant Fost, vía II banalizada"
+  "texto": "Cambiador de hilo CH6, situado a continuación de la señal S1/1 (PK 6+580), dentro del túnel de salida de la estación de Rubí, lado Mollet Sant Fost, vía II banalizada",
+  "lat": 41.47539925008547,
+  "lng": 2.034718962905983,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

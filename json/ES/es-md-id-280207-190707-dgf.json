@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "13,550",
   "linea": "Línea 600 Valencia Norte – San Vicente de Calders",
-  "texto": "Estación de Torredembarra, vía I, sentido Tarragona"
+  "texto": "Estación de Torredembarra, vía I, sentido Tarragona",
+  "lat": 39.50602717742574,
+  "lng": -0.3276304639356436,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

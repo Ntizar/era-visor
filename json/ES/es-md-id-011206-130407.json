@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "11,907",
   "linea": "Hortaleza Bifurcación-Pitis",
-  "texto": "Plena vía, tramo Fuencarral Fuentegrande-Pitis, a 493 m del eje del edificio de viajeros de la estación de Pitis"
+  "texto": "Plena vía, tramo Fuencarral Fuentegrande-Pitis, a 493 m del eje del edificio de viajeros de la estación de Pitis",
+  "lat": 40.34071829,
+  "lng": -3.75272987,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

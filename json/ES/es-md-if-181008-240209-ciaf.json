@@ -14,7 +14,10 @@
   "provincia": "Gerona",
   "pk": "247,215",
   "linea": "270 Portbou-Cerbere-Barcelona-Sant Andreu Comtal",
-  "texto": "Paso a nivel clase C en el P.K. 247,215, trayecto Figueres – Portbou"
+  "texto": "Paso a nivel clase C en el P.K. 247,215, trayecto Figueres – Portbou",
+  "lat": 42.26509273,
+  "lng": 2.96897025,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "544+649",
   "linea": "210 Miraflores – Tarragona",
-  "texto": "Plena vía, entre las estaciones de Els Guiamets y Marçá-Falset, una vez pasado el apeadero de Capçanes"
+  "texto": "Plena vía, entre las estaciones de Els Guiamets y Marçá-Falset, una vez pasado el apeadero de Capçanes",
+  "lat": 41.10256188676349,
+  "lng": 0.7838618772738594,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Mercancías",

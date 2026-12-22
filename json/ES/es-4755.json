@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "7+855",
   "linea": "116 Los Cotos – Cercedilla",
-  "texto": "PK 7+855 en plena vía, entre la estación de Puerto de Navacerrada y el apeadero de Collado Albo, sentido Cercedilla"
+  "texto": "PK 7+855 en plena vía, entre la estación de Puerto de Navacerrada y el apeadero de Collado Albo, sentido Cercedilla",
+  "lat": 40.764579152126124,
+  "lng": -4.025053012522522,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

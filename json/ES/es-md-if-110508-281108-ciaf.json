@@ -14,7 +14,10 @@
   "provincia": "Albacete",
   "pk": "202,400",
   "linea": "300 Madrid-Chamartín Valencia–Estación de Nord",
-  "texto": "Entre la señal de avanzada y de entrada a Villarrobledo, vía II, en sentido de la marcha del tren"
+  "texto": "Entre la señal de avanzada y de entrada a Villarrobledo, vía II, en sentido de la marcha del tren",
+  "lat": 39.264674339038464,
+  "lng": -2.6196749921153843,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Soria",
   "pk": "157+696",
   "linea": "200 Madrid-Chamartín a Barcelona Estació França",
-  "texto": "Estación de Torralba, vía 1, tramo Torralba-Medinaceli"
+  "texto": "Estación de Torralba, vía 1, tramo Torralba-Medinaceli",
+  "lat": 41.13594656,
+  "lng": -2.4929322,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Ferrovial Railway",

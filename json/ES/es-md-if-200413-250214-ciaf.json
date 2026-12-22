@@ -14,7 +14,10 @@
   "provincia": "Guipúzcoa",
   "pk": "600+148",
   "linea": "100 Hendaya – Madrid-Chamartín",
-  "texto": "Paso entre andenes (PK 600+148), situado dentro del apeadero de Anoeta, tramo Tolosa - San Sebastián, vía 1"
+  "texto": "Paso entre andenes (PK 600+148), situado dentro del apeadero de Anoeta, tramo Tolosa - San Sebastián, vía 1",
+  "lat": 43.16447061410363,
+  "lng": -2.0715698905284974,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

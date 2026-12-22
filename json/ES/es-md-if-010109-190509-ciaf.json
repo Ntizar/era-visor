@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "643,230",
   "linea": "200 Madrid Chamartín - Barcelona Sants",
-  "texto": "Andén de la vía 1, tramo Sitges - Castelldefels, sentido San Vicente de Calders"
+  "texto": "Andén de la vía 1, tramo Sitges - Castelldefels, sentido San Vicente de Calders",
+  "lat": 41.239293715753426,
+  "lng": 1.8090553367123292,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

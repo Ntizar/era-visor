@@ -14,7 +14,10 @@
   "provincia": "Vizcaya",
   "pk": "631,562",
   "linea": "Santander - Bilbao",
-  "texto": "Paso a nivel nº 0168, tipo C, P.K. 631,562, en el casco urbano de Sodupe, tramo Aranguren-Bilbao"
+  "texto": "Paso a nivel nº 0168, tipo C, P.K. 631,562, en el casco urbano de Sodupe, tramo Aranguren-Bilbao",
+  "lat": 43.20333744,
+  "lng": -3.04850991,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

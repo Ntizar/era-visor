@@ -14,7 +14,10 @@
   "provincia": "Burgos",
   "pk": "371,068",
   "linea": "100 Madrid-Hendaya",
-  "texto": "Paso a nivel de clase C entre las estaciones de Villafría y Burgos, trayecto BEM, en curva de transición con radio 1100 m y pendiente 5,69‰, dentro del núcleo urbano de Burgos"
+  "texto": "Paso a nivel de clase C entre las estaciones de Villafría y Burgos, trayecto BEM, en curva de transición con radio 1100 m y pendiente 5,69‰, dentro del núcleo urbano de Burgos",
+  "lat": 42.3677341708,
+  "lng": -3.697217558,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "ADIF",

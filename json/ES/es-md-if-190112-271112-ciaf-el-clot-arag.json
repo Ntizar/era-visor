@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "109+810",
   "linea": "262 Barcelona Sagrera a Bifurcación Clot",
-  "texto": "Plena vía entre los apeaderos de El Clot Aragó y Bif. Glorias, interior de túnel con curva cerrada e iluminación artificial"
+  "texto": "Plena vía entre los apeaderos de El Clot Aragó y Bif. Glorias, interior de túnel con curva cerrada e iluminación artificial",
+  "lat": 37.04343836,
+  "lng": -4.5968305,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

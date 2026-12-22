@@ -14,7 +14,10 @@
   "provincia": "Alicante",
   "pk": "375,740",
   "linea": "300 Madrid - Chamartín - Valencia – Estación Nord. Trayecto Almansa – La Encina",
-  "texto": "Vía 1, a la salida de la estación de La Encina, lado Almansa, a la altura de la Señal M-2"
+  "texto": "Vía 1, a la salida de la estación de La Encina, lado Almansa, a la altura de la Señal M-2",
+  "lat": 38.768765809956044,
+  "lng": -0.9564476128241758,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

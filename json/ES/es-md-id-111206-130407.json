@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "636,000",
   "linea": "Madrid-Barcelona",
-  "texto": "Estación de Vilanova i La Geltrú, vía general 2, paso sin parada, sentido Sitges"
+  "texto": "Estación de Vilanova i La Geltrú, vía general 2, paso sin parada, sentido Sitges",
+  "lat": 41.21993496,
+  "lng": 1.73090962,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

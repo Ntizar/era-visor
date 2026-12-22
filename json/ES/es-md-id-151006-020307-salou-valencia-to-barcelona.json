@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "262,561",
   "linea": "Valencia-Tarragona",
-  "texto": "Paso a nivel de clase C en la intersección con el camino de Marcel, municipio de Salou"
+  "texto": "Paso a nivel de clase C en la intersección con el camino de Marcel, municipio de Salou",
+  "lat": 41.18057872,
+  "lng": 1.23871407,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

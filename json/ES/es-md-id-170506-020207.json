@@ -14,7 +14,10 @@
   "provincia": "Murcia",
   "pk": "0,385",
   "linea": "Línea 322 Murcia Cargas-Águilas",
-  "texto": "Plena vía entre el apeadero de Lorca San Diego y la estación de Lorca Sutullena, casco urbano de Lorca, trazado recto en terraplén de 5 m"
+  "texto": "Plena vía entre el apeadero de Lorca San Diego y la estación de Lorca Sutullena, casco urbano de Lorca, trazado recto en terraplén de 5 m",
+  "lat": 37.96951901,
+  "lng": -1.19493687,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Pontevedra",
   "pk": "166+601",
   "linea": "810 Vigo – Monforte de Lemos",
-  "texto": "Señal de salida 1S/I, PK 166+601, tramo Guillarei aguja 141,6 – Redondela, sentido Vigo"
+  "texto": "Señal de salida 1S/I, PK 166+601, tramo Guillarei aguja 141,6 – Redondela, sentido Vigo",
+  "lat": 42.28628432,
+  "lng": -8.61942505,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

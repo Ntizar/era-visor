@@ -14,7 +14,10 @@
   "provincia": "Málaga",
   "pk": "124/573",
   "linea": "030 Bifurcación Málaga A.V. – Málaga María Zambrano",
-  "texto": "PK 124/573, vía I, a la salida norte del túnel de Álora, término municipal de Álora"
+  "texto": "PK 124/573, vía I, a la salida norte del túnel de Álora, término municipal de Álora",
+  "lat": 36.80335135694504,
+  "lng": -4.6659909961260775,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

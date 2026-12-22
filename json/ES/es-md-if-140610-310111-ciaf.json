@@ -14,7 +14,10 @@
   "provincia": "A Coruña",
   "pk": "43+559",
   "linea": "11 Ferrol – Gijón",
-  "texto": "PK 43+559, entre las estaciones de Ponte Mera y Santa María de Mera, en el trayecto entre Cerdido y Ortigueira, curva a la derecha según sentido de marcha, radio 141 m"
+  "texto": "PK 43+559, entre las estaciones de Ponte Mera y Santa María de Mera, en el trayecto entre Cerdido y Ortigueira, curva a la derecha según sentido de marcha, radio 141 m",
+  "lat": 43.64794811,
+  "lng": -7.91150686,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "0+571",
   "linea": "622 Aguja Clasif. PK 272,0 – Tarragona Clasificación",
-  "texto": "PK 0+571, vía EV entre Aguja Clasificación km 272 y Tarragona Clasificación, sentido a señal 4-O/B"
+  "texto": "PK 0+571, vía EV entre Aguja Clasificación km 272 y Tarragona Clasificación, sentido a señal 4-O/B",
+  "lat": 41.3062436,
+  "lng": 1.1950401,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Transfesa Rail",

@@ -14,7 +14,10 @@
   "provincia": "Málaga",
   "pk": "8,870",
   "linea": "436 Fuengirola-Málaga",
-  "texto": "Plena vía, entre los apeaderos de Aeropuerto y San Julián, en curva y terraplén, vallado por ambos lados"
+  "texto": "Plena vía, entre los apeaderos de Aeropuerto y San Julián, en curva y terraplén, vallado por ambos lados",
+  "lat": 36.650524655103446,
+  "lng": -4.483023307103448,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "621+052",
   "linea": "050 Madrid Puerta de Atocha a Límite Adif TP-Ferro",
-  "texto": "Señal de salida S BSN M3, vía 3, tramo Barcelona Sants–Bif. Can Tunis"
+  "texto": "Señal de salida S BSN M3, vía 3, tramo Barcelona Sants–Bif. Can Tunis",
+  "lat": 41.37913491,
+  "lng": 2.13983351,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "RENFE Viajeros",

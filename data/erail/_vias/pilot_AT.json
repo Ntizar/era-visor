@@ -1,0 +1,197 @@
+{
+ "cc": "AT",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 116,
+  "objetivo": 64,
+  "resuelto_via_pk_osm_baja": 3,
+  "sin_geo:sin_pk": 30,
+  "resuelto_extremos_bloque_baja": 4,
+  "sin_geo:sin_extremos": 4,
+  "resuelto_via_pk_osm_media": 6,
+  "sin_geo:extremos_fuera_de_gacetilla": 7,
+  "otros_metodos:poblacion_osm": 2,
+  "resuelto_estacion_osm_alta": 2,
+  "resuelto_via_pk_aprox_baja": 4,
+  "resuelto_via_pk_osm_alta": 3,
+  "sin_geo:ancla_inconsistente": 1
+ },
+ "resueltos": [
+  {
+   "id": "at-0043",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 48.32742,
+   "lng": 16.06479,
+   "nota": "pk 38.1164 km en la línea 11001 Tulln an der Donau–St. Pölten Hbf (38.1 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "at-1106",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 48.18354,
+   "lng": 15.158,
+   "nota": "pk 99.646 km no encaja en el tramo Pöchlarn–Ybbs an der Donau (10.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "at-1354",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 47.29928,
+   "lng": 16.02562,
+   "nota": "pk 56.756 km en la línea Wiener Neustadt Hbf–Fehring (133.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "at-2745",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 48.03188,
+   "lng": 15.14776,
+   "nota": "pk 25.694 km no encaja en el tramo Bf Scheibbs–Bf Purgstall (6.5 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "at-5425",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 48.26569,
+   "lng": 14.32061,
+   "nota": "accidente dentro de la estación Linz Vbf (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "at-5571",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 47.05881,
+   "lng": 15.1243,
+   "nota": "pk 3.296 km en la línea Graz Hbf–Köflach (25.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.48 km"
+  },
+  {
+   "id": "at-583",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 48.15167,
+   "lng": 11.45662,
+   "nota": "pk 7.76 km en la línea ÖBB 10105 Innsbruck Hbf–Lindau Hbf (158.1 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "at-md-20120731-eub-2011-12-28",
+   "metodo": "via_pk_aprox",
+   "confianza": "baja",
+   "lat": 48.07833,
+   "lng": 15.16627,
+   "nota": "pk 15.547 km en la línea Pöchlarn–Kienberg-Gaming (30.4 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+  },
+  {
+   "id": "at-md-20120827-eub-2012-06-04-beinahe-zusammenprall-z-8424-mit-pkw",
+   "metodo": "via_pk_aprox",
+   "confianza": "baja",
+   "lat": 47.06471,
+   "lng": 15.18067,
+   "nota": "pk 7.415 km en la línea GKB 1 Graz Hbf–Köflach (25.3 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+  },
+  {
+   "id": "at-md-20130121-zk-h-tteldorf-penzing-eub-795-334-3-0-final",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 48.19731,
+   "lng": 16.26126,
+   "nota": "pk 3.32286 km en la línea el Bf Wien Hütteldorf–el Bf Wien Penzing (3.3 km de vía); dirección B (segundo extremo); ancla Wien Hütteldorf a 0.0 km; pk recortado al extremo; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "at-md-20141215-ve-ab-hasslacher-795-363-eub-1-0-final-k",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 46.82008,
+   "lng": 13.35178,
+   "nota": "pk 0.7 km en la línea Kleblach-Lind–Markt Sachsenburg (6.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "at-md-20150506-795-365-zk-waldstein-eub-final",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 47.21859,
+   "lng": 15.27106,
+   "nota": "pk 5.6 km en la línea Bf Peggau-Deutschfeistritz–Bf Übelbach (8.2 km de vía); dirección A (primer extremo); ancla Waldstein a 1.4 km; proyección a la vía a 0.07 km"
+  },
+  {
+   "id": "at-md-20160328-ze-29266-wiener-neustadt-795-370-eub-final",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 47.81107,
+   "lng": 16.23365,
+   "nota": "accidente dentro de la estación Wiener Neustadt Hauptbahnhof (el pk 48.661 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "at-md-at-10189-interim-statement-795-403-zb-1-0",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 48.08239,
+   "lng": 15.48686,
+   "nota": "pk 20.28 km no encaja en el tramo Hofstetten-Grünau–Rabenstein a.d. Pielach (4.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "at-md-at-5769-795-396-ub-2-0",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 47.05881,
+   "lng": 15.1243,
+   "nota": "pk 3.296 km en la línea Graz Hbf–Köflach (25.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.48 km"
+  },
+  {
+   "id": "at-md-eub-040712",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 47.80773,
+   "lng": 16.21567,
+   "nota": "pk 26.618 km en la línea 16301 Wiener Neustadt Hbf–Puchberg am Schneeberg (29.9 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "at-md-eub-2012-05-09-zp-z6621-m-kleinmotorrad-zw-wilhelmsburg-a-d-",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 48.27095,
+   "lng": 12.28093,
+   "nota": "pk 65.909 km en la línea Bf Leobersdorf–Sankt Pölten Hbf (450.1 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "at-md-eub-2012-07-31-zp-z-6229-zw-langenlois-u-hadersdorf-a-k",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 48.44906,
+   "lng": 15.74515,
+   "nota": "pk 2.753 km en la línea ÖBB 17401 Sigmundsherberg–Hadersdorf am Kamp (65.8 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "at-md-eub-2012-09-16-ze-z7392-wetzleinsdorf",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 48.5011,
+   "lng": 16.37854,
+   "nota": "pk 22.91 km no encaja en el tramo Wetzleinsdorf–Ernstbrunn (5.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "at-md-eub-2012-09-21-zp-z7862-pkw-eisenstadt-sch-tzen-a-g-21092012",
+   "metodo": "via_pk_aprox",
+   "confianza": "baja",
+   "lat": 47.93392,
+   "lng": 16.67356,
+   "nota": "pk 12.399 km en la línea Wulkaprodersdorf–Desvío Bruck an der Leitha (33.5 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+  },
+  {
+   "id": "at-md-eub-20120706-ze-zp-z6802-m-traktor-hofstetten-gr-nau",
+   "metodo": "via_pk_aprox",
+   "confianza": "baja",
+   "lat": 47.93176,
+   "lng": 15.41838,
+   "nota": "pk 18.475 km en la línea St. Pölten Hbf–Mariazell (52.8 km de vía); dirección B supuesta (segundo extremo); sin ancla"
+  },
+  {
+   "id": "at-md-untersuchungsbericht-22-05-2015",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 48.02455,
+   "lng": 15.15009,
+   "nota": "pk 20.931 km en la línea Pöchlarn–Kienberg/Gaming (30.4 km de vía); dirección A (primer extremo); ancla Scheibbs a 2.7 km; proyección a la vía a 0.34 km"
+  }
+ ]
+}

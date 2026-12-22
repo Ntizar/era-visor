@@ -14,7 +14,10 @@
   "provincia": "Alicante",
   "pk": "20+094",
   "linea": "336 El Reguerón – Alacant Terminal",
-  "texto": "Señal E1 (PK 20+094) y señal R1 (PK 20+346), tramo S. Isidro-Albater – Sant Gabriel, vía única, sentido Alicante"
+  "texto": "Señal E1 (PK 20+094) y señal R1 (PK 20+346), tramo S. Isidro-Albater – Sant Gabriel, vía única, sentido Alicante",
+  "lat": 38.273177899152174,
+  "lng": -0.688688175076087,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

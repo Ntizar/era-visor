@@ -14,7 +14,10 @@
   "provincia": "León",
   "pk": "45+104",
   "linea": "130 Gijón-Cercanías a Venta de Baños",
-  "texto": "Plena vía, tramo La Robla - Busdongo, entre las estaciones de Santa Lucía y Villamanín, en curva de transición hacia la izquierda, sentido de la marcha del tren"
+  "texto": "Plena vía, tramo La Robla - Busdongo, entre las estaciones de Santa Lucía y Villamanín, en curva de transición hacia la izquierda, sentido de la marcha del tren",
+  "lat": 42.932970258885106,
+  "lng": -5.6561660826950355,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

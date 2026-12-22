@@ -14,7 +14,10 @@
   "provincia": "La Coruña",
   "pk": "430,433",
   "linea": "Zamora-La Coruña (Línea 822)",
-  "texto": "Estación de Meirama, entre los cambios de entrada nº 2 y 4 lado Zamora, trayecto Vigo – La Coruña"
+  "texto": "Estación de Meirama, entre los cambios de entrada nº 2 y 4 lado Zamora, trayecto Vigo – La Coruña",
+  "lat": 43.29583247793333,
+  "lng": -8.442390955333332,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Administrador de Infraestructuras Ferroviarias (Adif)",

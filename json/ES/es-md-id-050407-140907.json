@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "37,492",
   "linea": "222 Barcelona-Ripoll",
-  "texto": "Paso a nivel peatonal de clase C, PK 37+492, vía I, sentido L'Hospitalet de Llogregat–Ribes de Freser"
+  "texto": "Paso a nivel peatonal de clase C, PK 37+492, vía I, sentido L'Hospitalet de Llogregat–Ribes de Freser",
+  "lat": 41.68375847285161,
+  "lng": 2.2886860416,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "ADIF",

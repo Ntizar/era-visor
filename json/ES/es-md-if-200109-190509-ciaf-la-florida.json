@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "15,057",
   "linea": "61 Gijón - Laviana",
-  "texto": "A la salida de la estación de La Florida, trayecto El Berrón - Gijón, vía única general"
+  "texto": "A la salida de la estación de La Florida, trayecto El Berrón - Gijón, vía única general",
+  "lat": 43.27076226,
+  "lng": -5.8111025,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "FEVE"

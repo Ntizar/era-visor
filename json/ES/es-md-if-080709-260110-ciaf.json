@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "551+254",
   "linea": "24 Santander - Bilbao",
-  "texto": "Paso a nivel nº 23, clase C, tramo Santander - Basurto, municipio de Ribamontán al Monte, entre las estaciones de Orejo y Hoz de Anero"
+  "texto": "Paso a nivel nº 23, clase C, tramo Santander - Basurto, municipio de Ribamontán al Monte, entre las estaciones de Orejo y Hoz de Anero",
+  "lat": 43.40950309,
+  "lng": -3.70709332,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "FEVE"

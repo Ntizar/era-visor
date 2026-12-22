@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "12+379",
   "linea": "10 Madrid-Puerta de Atocha a Sevilla-Santa Justa",
-  "texto": "Señal de entrada E022, PK 12+379, tramo Km 2,8 - Gavilanes Aguja Km 13,400"
+  "texto": "Señal de entrada E022, PK 12+379, tramo Km 2,8 - Gavilanes Aguja Km 13,400",
+  "lat": 40.31742524413962,
+  "lng": -3.6490396114301884,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

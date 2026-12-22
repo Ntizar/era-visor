@@ -14,7 +14,10 @@
   "provincia": "León",
   "pk": "157,671",
   "linea": "800 León - La Coruña SD",
-  "texto": "Paso a nivel de clase C en la entrada de la estación de Veguellina de Orbigo, vía 1"
+  "texto": "Paso a nivel de clase C en la entrada de la estación de Veguellina de Orbigo, vía 1",
+  "lat": 42.4233559270358,
+  "lng": -5.905043495126491,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "ADIF",

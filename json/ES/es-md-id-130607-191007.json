@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "93/250",
   "linea": "Madrid - Barcelona vía Caspe",
-  "texto": "Plena vía, próximo al apeadero de Vilaseca, pk 93/250, tramo vallado aunque con puntos de acceso"
+  "texto": "Plena vía, próximo al apeadero de Vilaseca, pk 93/250, tramo vallado aunque con puntos de acceso",
+  "lat": 36.7667867,
+  "lng": -6.05520884,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "378,130",
   "linea": "21 Oviedo Santander",
-  "texto": "Plena vía, en curva hacia la izquierda (radio 120 m), entre el apeadero de Ozanes y la estación de Soto Dueñas, sentido Arriondas–Soto Dueñas, tramo trayecto Arriondas – Soto Dueñas"
+  "texto": "Plena vía, en curva hacia la izquierda (radio 120 m), entre el apeadero de Ozanes y la estación de Soto Dueñas, sentido Arriondas–Soto Dueñas, tramo trayecto Arriondas – Soto Dueñas",
+  "lat": 42.85552386,
+  "lng": -5.68130972,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

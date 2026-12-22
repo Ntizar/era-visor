@@ -14,7 +14,10 @@
   "provincia": "A Coruña",
   "pk": "37/600",
   "linea": "Betanzos – Infesta a Ferrol",
-  "texto": "Plena vía, sobre un puente (Ponte do Couto) entre las estaciones de Neda y Ferrol"
+  "texto": "Plena vía, sobre un puente (Ponte do Couto) entre las estaciones de Neda y Ferrol",
+  "lat": 43.49634871,
+  "lng": -8.17560779,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

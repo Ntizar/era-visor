@@ -14,7 +14,10 @@
   "provincia": "Zamora",
   "pk": "68+042",
   "linea": "820 Zamora-Medina del Campo",
-  "texto": "Estación de Monte la Reina, en sentido Zamora, vía 1 (vía principal), PK 68+042"
+  "texto": "Estación de Monte la Reina, en sentido Zamora, vía 1 (vía principal), PK 68+042",
+  "lat": 41.50649551785047,
+  "lng": -5.484301134448598,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

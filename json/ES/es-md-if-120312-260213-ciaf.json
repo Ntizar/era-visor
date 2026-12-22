@@ -14,7 +14,10 @@
   "provincia": "Ciudad Real",
   "pk": "188+690",
   "linea": "300 Madrid Chamartín – Valencia Estació del Nord",
-  "texto": "Estación de Socuéllamos, tramo Alcázar de San Juan - Socuéllamos, vía 2, lado Río Záncara, altura del cambio nº 8"
+  "texto": "Estación de Socuéllamos, tramo Alcázar de San Juan - Socuéllamos, vía 2, lado Río Záncara, altura del cambio nº 8",
+  "lat": 39.27850679535468,
+  "lng": -2.7755062200197043,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

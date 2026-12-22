@@ -14,7 +14,10 @@
   "provincia": "Guipúzcoa",
   "pk": "581+060",
   "linea": "Línea 100 Madrid-Hendaya",
-  "texto": "Paso entarimado entre andenes de la estación de Beasaín, vía I, sentido de la kilometración"
+  "texto": "Paso entarimado entre andenes de la estación de Beasaín, vía I, sentido de la kilometración",
+  "lat": 43.048579694675155,
+  "lng": -2.21899393555414,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

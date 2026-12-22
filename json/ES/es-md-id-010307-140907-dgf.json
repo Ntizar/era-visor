@@ -14,7 +14,10 @@
   "provincia": "Córdoba",
   "pk": "5/350",
   "linea": "Línea 430 Bifurcación Córdoba El Higuerón a Málaga",
-  "texto": "Plena vía, entre las estaciones de Valchillón y Córdoba El Higuerón, a la salida de una curva de 179 metros de transición, radio 972 metros"
+  "texto": "Plena vía, entre las estaciones de Valchillón y Córdoba El Higuerón, a la salida de una curva de 179 metros de transición, radio 972 metros",
+  "lat": 37.852245124375,
+  "lng": -4.8240487492187505,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

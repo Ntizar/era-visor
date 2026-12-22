@@ -14,7 +14,10 @@
   "provincia": "Huesca",
   "pk": "52+950",
   "linea": "200 Madrid Chamartín a Barcelona Estación de Francia",
-  "texto": "Vía 4 de la estación de Tardienta, tramo Bifurcación Canfranc – Tardienta - Sariñena"
+  "texto": "Vía 4 de la estación de Tardienta, tramo Bifurcación Canfranc – Tardienta - Sariñena",
+  "lat": 41.97556498,
+  "lng": -0.53854626,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "CONTINENTAL RAIL",

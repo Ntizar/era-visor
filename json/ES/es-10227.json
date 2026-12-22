@@ -14,7 +14,10 @@
   "provincia": "León",
   "pk": "1+501",
   "linea": "Línea 130 entre León y Asturias",
-  "texto": "Bifurcación Galicia, desvío D2 sobre la vía II, término municipal de San Andrés de Rabanedo, León"
+  "texto": "Bifurcación Galicia, desvío D2 sobre la vía II, término municipal de San Andrés de Rabanedo, León",
+  "lat": 42.598038962114146,
+  "lng": -5.5995544138293285,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "RENFE VIAJEROS",

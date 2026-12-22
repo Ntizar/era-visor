@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "7+612",
   "linea": "L/920, Móstoles – El Soto Parla",
-  "texto": "Estación subterránea de Aluche, vía 2, tramo Cuatro Vientos - Madrid Atocha cercanías"
+  "texto": "Estación subterránea de Aluche, vía 2, tramo Cuatro Vientos - Madrid Atocha cercanías",
+  "lat": 40.49382435,
+  "lng": -3.74797396,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe-Operadora",

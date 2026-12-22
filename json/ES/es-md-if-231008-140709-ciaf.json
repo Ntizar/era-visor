@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "38,748",
   "linea": "100 Madrid - Hendaya",
-  "texto": "P.K. 38,748, vía 2, tramo Villalba de Guadarrama – El Escorial, sentido hacia Madrid"
+  "texto": "P.K. 38,748, vía 2, tramo Villalba de Guadarrama – El Escorial, sentido hacia Madrid",
+  "lat": 40.62559197246452,
+  "lng": -4.015090596283871,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "COMSA Rail Transport",

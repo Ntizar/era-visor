@@ -14,7 +14,10 @@
   "provincia": "Álava",
   "pk": "194+047",
   "linea": "700 Intermodal Abando Indalecio Prieto a Casetas, tramo Miranda de Ebro - Artomaña",
-  "texto": "Entrada de la estación de Lezama (lado Madrid), a la altura del desvío nº 1, en curva de transición a derechas (radio 292 m), pendiente 15,57 ‰"
+  "texto": "Entrada de la estación de Lezama (lado Madrid), a la altura del desvío nº 1, en curva de transición a derechas (radio 292 m), pendiente 15,57 ‰",
+  "lat": 43.02440693460036,
+  "lng": -2.9820087451488333,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Activa Rail",

@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "675+220",
   "linea": "200 Barcelona Sants – Madrid Chamartín",
-  "texto": "PK 675+220, vía II, entre las estaciones de Bellvitge-Aguja 674+835 y Barcelona Sants, término municipal de L'Hospitalet de Llobregat, en curva a la derecha de radio 333 m"
+  "texto": "PK 675+220, vía II, entre las estaciones de Bellvitge-Aguja 674+835 y Barcelona Sants, término municipal de L'Hospitalet de Llobregat, en curva a la derecha de radio 333 m",
+  "lat": 41.36619164619355,
+  "lng": 2.1169708127741935,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

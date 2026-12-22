@@ -14,7 +14,10 @@
   "provincia": "Álava",
   "pk": "230+862",
   "linea": "700 Intermodal Abando Indalecio Prieto-Casetas",
-  "texto": "P.K. 230+862, tramo Areta-Arrigorriaga, municipio de Aracaldo, entre las estaciones de Ugao-Miraballes y Llodio"
+  "texto": "P.K. 230+862, tramo Areta-Arrigorriaga, municipio de Aracaldo, entre las estaciones de Ugao-Miraballes y Llodio",
+  "lat": 43.1449981,
+  "lng": -2.94347071,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

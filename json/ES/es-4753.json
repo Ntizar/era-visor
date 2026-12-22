@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "684+991",
   "linea": "200 Madrid Chamartín – Barcelona Estació de França",
-  "texto": "Vía 3 de estacionamiento, curva a derecha de radio 220 m, zona de andenes exterior de la marquesina, tramo Bif. Clot – Barcelona Estació de França"
+  "texto": "Vía 3 de estacionamiento, curva a derecha de radio 220 m, zona de andenes exterior de la marquesina, tramo Bif. Clot – Barcelona Estació de França",
+  "lat": 41.384376222526924,
+  "lng": 2.189663434707692,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

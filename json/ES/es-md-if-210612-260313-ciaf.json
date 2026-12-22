@@ -14,7 +14,10 @@
   "provincia": "Zaragoza",
   "pk": "276+705",
   "linea": "52 Cambiador de Plasencia de Jalón – Bifurcación Cambiador de Plasencia de Jalón",
-  "texto": "Cambiador de ancho de Plasencia de Jalón, PK 276+705, sentido Madrid-Pamplona"
+  "texto": "Cambiador de ancho de Plasencia de Jalón, PK 276+705, sentido Madrid-Pamplona",
+  "lat": 41.69633147,
+  "lng": -1.22812208,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

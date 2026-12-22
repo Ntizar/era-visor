@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "489+795",
   "linea": "1021 Oviedo – Santander",
-  "texto": "Paso a nivel nº 68, clase A, «La recta de Casar», entre las estaciones de Casar de Periedo y Virgen de la Peña, sentido Este-Oeste"
+  "texto": "Paso a nivel nº 68, clase A, «La recta de Casar», entre las estaciones de Casar de Periedo y Virgen de la Peña, sentido Este-Oeste",
+  "lat": 38.1989472,
+  "lng": -0.81858453,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

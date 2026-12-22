@@ -14,7 +14,10 @@
   "provincia": "Málaga",
   "pk": "14,250",
   "linea": "426 Granada-Fuente de Piedra",
-  "texto": "P.K. 14,250, en plena vía, trayecto Antequera – Bif. Las Maravillas"
+  "texto": "P.K. 14,250, en plena vía, trayecto Antequera – Bif. Las Maravillas",
+  "lat": 40.35760866,
+  "lng": -3.67444857,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

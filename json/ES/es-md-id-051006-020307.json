@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "28,570",
   "linea": "Barcelona Sants-Sant Vicent de Calders",
-  "texto": "Paso entarimado entre andenes situado en el extremo del andén principal dirección Sant Vicent de Calders, vía 1"
+  "texto": "Paso entarimado entre andenes situado en el extremo del andén principal dirección Sant Vicent de Calders, vía 1",
+  "lat": 41.21680588,
+  "lng": 1.53601482,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

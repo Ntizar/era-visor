@@ -14,7 +14,10 @@
   "provincia": "Badajoz",
   "pk": "24+420",
   "linea": "510 Aljucén - Cáceres",
-  "texto": "Paso a nivel provisional por obras entre las estaciones de Aldea del Cano y Aljucén, tramo Carmonita - Aljucén, término municipal de Carmonita"
+  "texto": "Paso a nivel provisional por obras entre las estaciones de Aldea del Cano y Aljucén, tramo Carmonita - Aljucén, término municipal de Carmonita",
+  "lat": 38.72446987,
+  "lng": -6.39072686,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

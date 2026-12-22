@@ -14,7 +14,10 @@
   "provincia": "Castellón",
   "pk": "62,363",
   "linea": "Línea 600 Valencia-Tarragona",
-  "texto": "Paso a nivel clase C en casco urbano, intersección del Camino de Jedre con la línea, PK 62,363"
+  "texto": "Paso a nivel clase C en casco urbano, intersección del Camino de Jedre con la línea, PK 62,363",
+  "lat": 39.902366377175845,
+  "lng": -0.10216183177372883,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "ADIF",

@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "457+381",
   "linea": "770 Valdecilla - La Marga a Oviedo",
-  "texto": "Plena vía, curva a la izquierda de radio aprox. 110 m, cerca del paso inferior de la carretera CA-181, sentido Oviedo-Unquera"
+  "texto": "Plena vía, curva a la izquierda de radio aprox. 110 m, cerca del paso inferior de la carretera CA-181, sentido Oviedo-Unquera",
+  "lat": 43.370312088927875,
+  "lng": -4.480203352357377,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

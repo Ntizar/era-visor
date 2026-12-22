@@ -14,7 +14,10 @@
   "provincia": "Zaragoza",
   "pk": "214,220",
   "linea": "200 Madrid-Barcelona",
-  "texto": "Paso a nivel tipo A en el trayecto Ariza – Alhama de Aragón, sentido ascendente de la kilometración"
+  "texto": "Paso a nivel tipo A en el trayecto Ariza – Alhama de Aragón, sentido ascendente de la kilometración",
+  "lat": 41.2961878732141,
+  "lng": -1.9675598602821158,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora-Mercancías",

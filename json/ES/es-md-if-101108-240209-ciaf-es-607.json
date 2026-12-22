@@ -14,7 +14,10 @@
   "provincia": "Lugo",
   "pk": "2,455",
   "linea": "810 Vigo - Monforte de Lemos",
-  "texto": "Paso a nivel clase C en el P.K. 2,455, entre las estaciones de Monforte de Lemos y Canabal, en la población de Monforte de Lemos, carretera de Monforte a Neiras"
+  "texto": "Paso a nivel clase C en el P.K. 2,455, entre las estaciones de Monforte de Lemos y Canabal, en la población de Monforte de Lemos, carretera de Monforte a Neiras",
+  "lat": 42.51204623995035,
+  "lng": -7.520432731904256,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

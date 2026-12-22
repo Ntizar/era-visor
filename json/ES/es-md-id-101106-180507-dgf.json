@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "231,500",
   "linea": "Línea 270 Barcelona-Portbou",
-  "texto": "Trayecto Flaça-San Miquel de Fluviá, proximidades del apeadero de Camallera, vía impar dirección Portbou"
+  "texto": "Trayecto Flaça-San Miquel de Fluviá, proximidades del apeadero de Camallera, vía impar dirección Portbou",
+  "lat": 42.12177560105555,
+  "lng": 2.9652453635000002,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

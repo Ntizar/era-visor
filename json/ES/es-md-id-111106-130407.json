@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "10,450",
   "linea": "Línea 246 Castellbisball-Mollet Sant Fost",
-  "texto": "Plena vía, a la salida del túnel de Rubí, trayecto Rubí–Cerdanyola Universidad, sentido de la marcha margen derecha, vía I"
+  "texto": "Plena vía, a la salida del túnel de Rubí, trayecto Rubí–Cerdanyola Universidad, sentido de la marcha margen derecha, vía I",
+  "lat": 41.48535916196581,
+  "lng": 2.0901151202564106,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

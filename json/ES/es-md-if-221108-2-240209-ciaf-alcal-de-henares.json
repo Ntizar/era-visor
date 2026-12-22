@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "32,800",
   "linea": "200 Madrid-Barcelona",
-  "texto": "Vía G1, a la salida de la estación de Alcalá de Henares, entre los cambios de salida y la señal E8, entre las vías G1 y G2. Trayecto Bifurcación Base Aérea – Alcalá de Henares."
+  "texto": "Vía G1, a la salida de la estación de Alcalá de Henares, entre los cambios de salida y la señal E8, entre las vías G1 y G2. Trayecto Bifurcación Base Aérea – Alcalá de Henares.",
+  "lat": 40.483952816666665,
+  "lng": -3.3821584566666667,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

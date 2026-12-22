@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "25+379",
   "linea": "240 Sant Vicenç de Calders – L'Hospitalet de Llobregat",
-  "texto": "Señal de salida S2/1B, PK 25+379, tramo Sant Vicenç de Calders – L'Arboç, municipio de El Vendrell"
+  "texto": "Señal de salida S2/1B, PK 25+379, tramo Sant Vicenç de Calders – L'Arboç, municipio de El Vendrell",
+  "lat": 41.19065286134838,
+  "lng": 1.5337823675290323,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

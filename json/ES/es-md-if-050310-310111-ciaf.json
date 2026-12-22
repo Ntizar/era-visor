@@ -14,7 +14,10 @@
   "provincia": "Palencia",
   "pk": "278+952",
   "linea": "100 Madrid Chamartín – Hendaya",
-  "texto": "Estación de Dueñas, tramo Cubillas de Santa Marta a Venta de Baños, vía 1, sentido Venta de Baños"
+  "texto": "Estación de Dueñas, tramo Cubillas de Santa Marta a Venta de Baños, vía 1, sentido Venta de Baños",
+  "lat": 41.8758948853617,
+  "lng": -4.540395140042553,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "519+295",
   "linea": "770 RAM Santander – Oviedo",
-  "texto": "Plena vía en el tramo Mogro – Bezana, entre los apeaderos de Boo (PK 518+166) y Mortera (PK 520+655), ante la señal intermedia B5192 (PK 519+252)"
+  "texto": "Plena vía en el tramo Mogro – Bezana, entre los apeaderos de Boo (PK 518+166) y Mortera (PK 520+655), ante la señal intermedia B5192 (PK 519+252)",
+  "lat": 43.43244970481928,
+  "lng": -3.9318432511325305,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

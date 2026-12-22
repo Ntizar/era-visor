@@ -14,7 +14,10 @@
   "provincia": "Ávila",
   "pk": "83,700",
   "linea": "100 Madrid - Hendaya",
-  "texto": "Paso entre andenes de la estación, tramo Santa María de la Alameda – Herradón Cañada, vía 1, sentido Madrid"
+  "texto": "Paso entre andenes de la estación, tramo Santa María de la Alameda – Herradón Cañada, vía 1, sentido Madrid",
+  "lat": 40.58797353403846,
+  "lng": -4.351164275384615,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

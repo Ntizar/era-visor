@@ -14,7 +14,10 @@
   "provincia": "Guadalajara",
   "pk": "139,840",
   "linea": "Madrid-Barcelona",
-  "texto": "Paso entarimado para carretillas al final del andén de vía I de la estación de Sigüenza"
+  "texto": "Paso entarimado para carretillas al final del andén de vía I de la estación de Sigüenza",
+  "lat": 41.02506599,
+  "lng": -2.46650778,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

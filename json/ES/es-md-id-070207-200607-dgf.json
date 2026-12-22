@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "9,670",
   "linea": "300 Madrid Atocha-Valencia Nord",
-  "texto": "Plena vía, entre el apeadero de San Cristóbal de los Ángeles y la estación de San Cristóbal Industrial, vía G3, sentido sur"
+  "texto": "Plena vía, entre el apeadero de San Cristóbal de los Ángeles y la estación de San Cristóbal Industrial, vía G3, sentido sur",
+  "lat": 40.33262325482759,
+  "lng": -3.694158768275862,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

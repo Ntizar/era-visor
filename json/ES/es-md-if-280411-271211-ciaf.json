@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "110+000",
   "linea": "262 Barcelona Sagrera – Bifurcación Clot",
-  "texto": "Interior de túnel en curva pronunciada a la derecha, entre las señales 1095 y 1103, sentido impar"
+  "texto": "Interior de túnel en curva pronunciada a la derecha, entre las señales 1095 y 1103, sentido impar",
+  "lat": 37.04343836,
+  "lng": -4.5968305,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

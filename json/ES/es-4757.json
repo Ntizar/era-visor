@@ -14,7 +14,10 @@
   "provincia": "A Coruña",
   "pk": "366+849",
   "linea": "822 Zamora-A Coruña",
-  "texto": "Topera de la vía 2, tramo Vedra–Rivadulla a bifurcación A Grandeira p.k. 85.0"
+  "texto": "Topera de la vía 2, tramo Vedra–Rivadulla a bifurcación A Grandeira p.k. 85.0",
+  "lat": 42.82839237061759,
+  "lng": -8.480090154078392,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Mercancías",

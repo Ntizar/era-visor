@@ -14,7 +14,10 @@
   "provincia": "Valencia",
   "pk": "4/465",
   "linea": "Línea 310 Aranjuez - Valencia",
-  "texto": "Paso a nivel situado en el PK 4/465 entre las estaciones de El Rebollar y Utiel, tramo de vía recto y llano, vía única sin electrificar"
+  "texto": "Paso a nivel situado en el PK 4/465 entre las estaciones de El Rebollar y Utiel, tramo de vía recto y llano, vía única sin electrificar",
+  "lat": 39.54310050327391,
+  "lng": -1.166176228973913,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

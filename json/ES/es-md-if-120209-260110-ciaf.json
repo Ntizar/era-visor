@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "351+200",
   "linea": "224 Cerdanyola Universitat – Cerdanyola del Vallés",
-  "texto": "Estación de Cerdanyola del Vallés, PK 351+200, a la salida de la estación, tramo Cerdanyola Universitat - Cerdanyola Vallés"
+  "texto": "Estación de Cerdanyola del Vallés, PK 351+200, a la salida de la estación, tramo Cerdanyola Universitat - Cerdanyola Vallés",
+  "lat": 41.4926046,
+  "lng": 2.14766031,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Valencia",
   "pk": "89+850",
   "linea": "300 Madrid Chamartín – Valencia Estació del Nord",
-  "texto": "PK 89+850, tramo Xátiva - Silla, entre las estaciones de Algemesí y Benifaió, municipio de Benifaió"
+  "texto": "PK 89+850, tramo Xátiva - Silla, entre las estaciones de Algemesí y Benifaió, municipio de Benifaió",
+  "lat": 39.27931643803758,
+  "lng": -0.4303546384133612,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

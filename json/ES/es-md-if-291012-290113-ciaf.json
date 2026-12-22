@@ -14,7 +14,10 @@
   "provincia": "Ciudad Real",
   "pk": "257+758",
   "linea": "522 Manzanares - Ciudad Real",
-  "texto": "Paso a nivel clase A, tramo Almagro - Ciudad Real, término municipal de Miguelturra"
+  "texto": "Paso a nivel clase A, tramo Almagro - Ciudad Real, término municipal de Miguelturra",
+  "lat": 38.96724227107772,
+  "lng": -3.8773295300829016,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

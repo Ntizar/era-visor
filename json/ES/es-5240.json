@@ -14,7 +14,10 @@
   "provincia": "Álava",
   "pk": "477+265",
   "linea": "Hendaya-Madrid Chamartín (línea 100), trayecto Nanclares-Manzanos",
-  "texto": "Plena vía, p.k. 477+265, entre las estaciones de Nanclares y Manzanos"
+  "texto": "Plena vía, p.k. 477+265, entre las estaciones de Nanclares y Manzanos",
+  "lat": 42.794301148286245,
+  "lng": -2.8243868908754646,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

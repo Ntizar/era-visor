@@ -14,7 +14,10 @@
   "provincia": "Guipúzcoa",
   "pk": "615,644",
   "linea": "Línea 100 Madrid-Hendaya",
-  "texto": "Plena vía, entre el apeadero de Hernani Centro y la estación de Hernani, tramo en curva de transición, a unos 100 m de la señal E1 de entrada a la estación de Hernani, B.A.D. en vía doble"
+  "texto": "Plena vía, entre el apeadero de Hernani Centro y la estación de Hernani, tramo en curva de transición, a unos 100 m de la señal E1 de entrada a la estación de Hernani, B.A.D. en vía doble",
+  "lat": 43.270794750787566,
+  "lng": -1.9689040103626947,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

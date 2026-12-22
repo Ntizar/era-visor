@@ -14,7 +14,10 @@
   "provincia": "Burgos",
   "pk": "437+301",
   "linea": "100 Madrid Chamartín - Hendaya",
-  "texto": "Apartadero de Pancorbo, lado Madrid, aguja nº 5, PK 437+301, tramo Briviesca - Pancorbo"
+  "texto": "Apartadero de Pancorbo, lado Madrid, aguja nº 5, PK 437+301, tramo Briviesca - Pancorbo",
+  "lat": 42.62320843716124,
+  "lng": -3.1273992203030834,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

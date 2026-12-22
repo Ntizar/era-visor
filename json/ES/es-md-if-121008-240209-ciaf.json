@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "0,287",
   "linea": "11 Ferrol-Gijón",
-  "texto": "Playa de vías, vía 3, tramo recto entre desvíos A2 y A8, trayecto Pravia-Avilés"
+  "texto": "Playa de vías, vía 3, tramo recto entre desvíos A2 y A8, trayecto Pravia-Avilés",
+  "lat": 43.50491947,
+  "lng": -5.78195573,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

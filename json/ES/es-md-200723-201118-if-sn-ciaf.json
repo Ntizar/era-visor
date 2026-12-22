@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "321+017",
   "linea": "Línea 220 de Lleida Pirineus a L'Hospitalet de Llobregat",
-  "texto": "Vía 2, entre las estaciones de Vacarisses (p.k. 319+611) y Vacarisses-Torreblanca (p.k. 322+300), en trinchera bajo paso superior de la carretera autonómica C-58"
+  "texto": "Vía 2, entre las estaciones de Vacarisses (p.k. 319+611) y Vacarisses-Torreblanca (p.k. 322+300), en trinchera bajo paso superior de la carretera autonómica C-58",
+  "lat": 41.601072459921994,
+  "lng": 1.8946330240497926,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

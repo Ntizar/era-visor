@@ -14,7 +14,10 @@
   "provincia": "Palencia",
   "pk": "46/200",
   "linea": "Venta de Baños - Gijón (Línea 130, tramo Paredes de Nava – Sahagún)",
-  "texto": "PK 46/200, salida del escape de entrada lado Sahagún de la estación de Villada, paso de vía general 2 a vía general 1 por el escape 2/4"
+  "texto": "PK 46/200, salida del escape de entrada lado Sahagún de la estación de Villada, paso de vía general 2 a vía general 1 por el escape 2/4",
+  "lat": 42.246150107999995,
+  "lng": -4.972303122,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe",

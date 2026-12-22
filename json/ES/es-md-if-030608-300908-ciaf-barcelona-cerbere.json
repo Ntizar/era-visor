@@ -14,7 +14,10 @@
   "provincia": "Gerona",
   "pk": "247,215",
   "linea": "270 Barcelona-Cerbere",
-  "texto": "Paso a nivel tipo C en la estación de Figueres, PK 247,215, sentido de circulación del tren 15810 entrando en vía 2"
+  "texto": "Paso a nivel tipo C en la estación de Figueres, PK 247,215, sentido de circulación del tren 15810 entrando en vía 2",
+  "lat": 42.26509273,
+  "lng": 2.96897025,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

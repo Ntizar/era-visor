@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "451+557",
   "linea": "RAM 770 Santander – Oviedo",
-  "texto": "Plena vía, PK 451+557, entre la estación de Unquera (Cantabria) y el apeadero de Colombres (Asturias), municipio de Ribadedeva, sentido Oviedo–Unquera"
+  "texto": "Plena vía, PK 451+557, entre la estación de Unquera (Cantabria) y el apeadero de Colombres (Asturias), municipio de Ribadedeva, sentido Oviedo–Unquera",
+  "lat": 43.38413818743429,
+  "lng": -4.543689416432653,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Mercancías",

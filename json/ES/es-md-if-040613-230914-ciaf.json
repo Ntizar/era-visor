@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "64+600",
   "linea": "240 Sant Vicent de Calders – L'Hospitalet de Llobregat",
-  "texto": "Plena vía entre las estaciones de Sant Sadurní d'Anoia y Martorell, entorno de la señal intermedia 642 (PK 64+073), sentido Martorell"
+  "texto": "Plena vía entre las estaciones de Sant Sadurní d'Anoia y Martorell, entorno de la señal intermedia 642 (PK 64+073), sentido Martorell",
+  "lat": 41.4372202546602,
+  "lng": 1.8442954,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

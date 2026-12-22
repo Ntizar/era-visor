@@ -14,7 +14,10 @@
   "provincia": "Toledo",
   "pk": "101,270",
   "linea": "300 Madrid Chamartín - Valencia Nord",
-  "texto": "PK 101,270, vía I (impar), sentido Madrid, tramo Castillejo Añover - Villacañas (trayecto Tembleque-El Romeral)"
+  "texto": "PK 101,270, vía I (impar), sentido Madrid, tramo Castillejo Añover - Villacañas (trayecto Tembleque-El Romeral)",
+  "lat": 39.735802706114285,
+  "lng": -3.5063643661857142,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Continental Rail",

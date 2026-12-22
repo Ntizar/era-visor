@@ -14,7 +14,10 @@
   "provincia": "Sevilla",
   "pk": "24,900",
   "linea": "440 Majarabique Estación-Huelva Término",
-  "texto": "P.K. 24,900, plena vía, tramo Aznalcázar Pilas – Villanueva del Ariscal, vía única"
+  "texto": "P.K. 24,900, plena vía, tramo Aznalcázar Pilas – Villanueva del Ariscal, vía única",
+  "lat": 37.375427546842104,
+  "lng": -6.1954711760087715,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

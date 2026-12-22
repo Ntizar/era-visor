@@ -14,7 +14,10 @@
   "provincia": "Álava",
   "pk": "183+815",
   "linea": "700 Intermodal Abando Indalecio Prieto a Casetas",
-  "texto": "PK 183+815, entre las estaciones de Izarra e Inoso-Oiardo, municipio de Urcabustaiz"
+  "texto": "PK 183+815, entre las estaciones de Izarra e Inoso-Oiardo, municipio de Urcabustaiz",
+  "lat": 42.998308149272894,
+  "lng": -2.9280491750089768,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Low Cost Rail",

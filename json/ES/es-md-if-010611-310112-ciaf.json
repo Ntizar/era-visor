@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "27+510",
   "linea": "11 Ferrol – Gijón, tramo 12 Aboño – Avilés",
-  "texto": "Vía 3A (vía de apartado) de la estación de Trasona, municipio de Corvera de Asturias (Parroquia de Trasona), trayecto Avilés apeadero – Regueral"
+  "texto": "Vía 3A (vía de apartado) de la estación de Trasona, municipio de Corvera de Asturias (Parroquia de Trasona), trayecto Avilés apeadero – Regueral",
+  "lat": 43.55187303,
+  "lng": -5.87436728,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

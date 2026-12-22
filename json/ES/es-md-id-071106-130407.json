@@ -14,7 +14,10 @@
   "provincia": "Teruel",
   "pk": "131,700",
   "linea": "Caminreal-Sagunto",
-  "texto": "Entre la señal de entrada y los desvíos de entrada de la estación de Teruel, PK 131,700, entorno urbano"
+  "texto": "Entre la señal de entrada y los desvíos de entrada de la estación de Teruel, PK 131,700, entorno urbano",
+  "lat": 41.52717502,
+  "lng": 2.43687729,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

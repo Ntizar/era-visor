@@ -14,7 +14,10 @@
   "provincia": "Girona",
   "pk": "241+083",
   "linea": "270 Bifurcación Sagrera a Cerbere",
-  "texto": "Desvío nº 5, PK 241+083, tramo Girona - Vilamalla, sentido ascendente"
+  "texto": "Desvío nº 5, PK 241+083, tramo Girona - Vilamalla, sentido ascendente",
+  "lat": 42.210341118069444,
+  "lng": 2.979579887221111,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

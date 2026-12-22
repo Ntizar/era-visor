@@ -14,7 +14,10 @@
   "provincia": "Jaén",
   "pk": "137,803",
   "linea": "402 Espeluy Aguja Km. 340.1 - Jaén",
-  "texto": "Paso a nivel clase A en P.K. 137,803, entre los apeaderos de Villargordo y Grañena, tramo Mengíbar-Artichuela Jaén, sentido Jaén"
+  "texto": "Paso a nivel clase A en P.K. 137,803, entre los apeaderos de Villargordo y Grañena, tramo Mengíbar-Artichuela Jaén, sentido Jaén",
+  "lat": 37.81528671669062,
+  "lng": -3.77744099924375,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

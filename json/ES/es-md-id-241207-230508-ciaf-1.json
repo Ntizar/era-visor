@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "5,200",
   "linea": "930 Madrid-San Fernando de Henares",
-  "texto": "P.K. 5,200; cerca del apeadero de El Pozo, entre las estaciones de Vallecas Industrial y El Pozo, vía impar, sentido Vallecas Industrial-Madrid"
+  "texto": "P.K. 5,200; cerca del apeadero de El Pozo, entre las estaciones de Vallecas Industrial y El Pozo, vía impar, sentido Vallecas Industrial-Madrid",
+  "lat": 40.376257012941174,
+  "lng": -3.656882491764706,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

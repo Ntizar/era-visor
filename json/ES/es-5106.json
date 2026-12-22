@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "635+888",
   "linea": "Madrid Chamartín – Barcelona Estación de Francia (línea 200)",
-  "texto": "Estación de Vilanova i la Geltrú, vía general (vía I), sentido impar, entrada por vía 2, rebase de la señal de salida S1/2"
+  "texto": "Estación de Vilanova i la Geltrú, vía general (vía I), sentido impar, entrada por vía 2, rebase de la señal de salida S1/2",
+  "lat": 41.21993496,
+  "lng": 1.73090962,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "RENFE VIAJEROS",

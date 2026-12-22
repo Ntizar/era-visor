@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "49+700",
   "linea": "61 Gijón - Laviana",
-  "texto": "Estación de Laviana, vía 1, sentido Gijón. La composición derivó por vía general más de 12,8 km hasta el PK 36+915 entre Sama y La Felguera."
+  "texto": "Estación de Laviana, vía 1, sentido Gijón. La composición derivó por vía general más de 12,8 km hasta el PK 36+915 entre Sama y La Felguera.",
+  "lat": 39.699627,
+  "lng": -6.45311121,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve",

@@ -14,7 +14,10 @@
   "provincia": "A Coruña",
   "pk": "85,0",
   "linea": "Madrid–Ferrol",
-  "texto": "Curva de Angrois, línea 082 Bifurcación Coto da Torre - Bifurcación A Grandeira, pk 85,0"
+  "texto": "Curva de Angrois, línea 082 Bifurcación Coto da Torre - Bifurcación A Grandeira, pk 85,0",
+  "lat": 42.85768368,
+  "lng": -8.53312749,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

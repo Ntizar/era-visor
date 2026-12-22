@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "59+505",
   "linea": "130 Gijón Sanz Crespo-Venta de Baños",
-  "texto": "Plena vía, túnel nº15 (Canto del Estillero), trayecto entre las estaciones de Busdongo y Pajares"
+  "texto": "Plena vía, túnel nº15 (Canto del Estillero), trayecto entre las estaciones de Busdongo y Pajares",
+  "lat": 43.019680980879386,
+  "lng": -5.768924170916861,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

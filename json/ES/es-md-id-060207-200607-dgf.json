@@ -14,7 +14,10 @@
   "provincia": "Valencia",
   "pk": "106,066",
   "linea": "La Encina - Valencia",
-  "texto": "Plena vía, en la señal de entrada E-1 de la estación de Catarroja, entre Massanassa y Catarroja, sobre el puente del Barranco de Chiva"
+  "texto": "Plena vía, en la señal de entrada E-1 de la estación de Catarroja, entre Massanassa y Catarroja, sobre el puente del Barranco de Chiva",
+  "lat": 39.41334552,
+  "lng": -0.39370046,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

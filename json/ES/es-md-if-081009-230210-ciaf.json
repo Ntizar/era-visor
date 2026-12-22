@@ -14,7 +14,10 @@
   "provincia": "Lugo",
   "pk": "0+851",
   "linea": "810 Vigo – Monforte de Lemos",
-  "texto": "Paso a nivel clase C en intersección con la carretera de A Gudiña a Lalín, municipio de Monforte de Lemos, entre las estaciones de Canabal y Monforte de Lemos, tramo Monforte de Lemos - Orense"
+  "texto": "Paso a nivel clase C en intersección con la carretera de A Gudiña a Lalín, municipio de Monforte de Lemos, entre las estaciones de Canabal y Monforte de Lemos, tramo Monforte de Lemos - Orense",
+  "lat": 42.52256481123227,
+  "lng": -7.505545460130142,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

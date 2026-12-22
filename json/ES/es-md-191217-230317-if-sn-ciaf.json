@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "0+000",
   "linea": "200 Madrid Chamartín – Barcelona Estación de Francia",
-  "texto": "Estación de Madrid Chamartín, vía 10, entre señal S1/10A y señal S1/10, a 47 m de la travesía T72"
+  "texto": "Estación de Madrid Chamartín, vía 10, entre señal S1/10A y señal S1/10, a 47 m de la travesía T72",
+  "lat": 40.47428106,
+  "lng": -3.68171902,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "RENFE VIAJEROS",

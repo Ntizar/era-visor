@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "134+932",
   "linea": "270 Bifurcación Sagrera - Cerbere",
-  "texto": "Vía 7, señal de salida S2/7-9, sentido hacia Barcelona, tramo Montornès Butano – Granollers Centre"
+  "texto": "Vía 7, señal de salida S2/7-9, sentido hacia Barcelona, tramo Montornès Butano – Granollers Centre",
+  "lat": 41.59483256605714,
+  "lng": 2.2908313996571428,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

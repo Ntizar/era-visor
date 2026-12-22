@@ -14,7 +14,10 @@
   "provincia": "Pontevedra",
   "pk": "175,050",
   "linea": "810 Vigo – Monforte de Lemos",
-  "texto": "PK 175,050, tramo Chapela Aguja - Vigo, vía única, zona semiurbana"
+  "texto": "PK 175,050, tramo Chapela Aguja - Vigo, vía única, zona semiurbana",
+  "lat": 42.28628432,
+  "lng": -8.61942505,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

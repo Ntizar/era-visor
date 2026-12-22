@@ -14,7 +14,10 @@
   "provincia": "Huesca",
   "pk": "99+367",
   "linea": "204 Bifurcación Huesca Cambiador - Canfranc, tramo Jaca - Ayerbe",
-  "texto": "Paso a nivel particular en el trayecto entre Jaca y Sabiñánigo, municipio de Jaca"
+  "texto": "Paso a nivel particular en el trayecto entre Jaca y Sabiñánigo, municipio de Jaca",
+  "lat": 42.52340836586021,
+  "lng": -0.3809051376147887,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

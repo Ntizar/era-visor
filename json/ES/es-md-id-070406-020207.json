@@ -14,7 +14,10 @@
   "provincia": "Alicante",
   "pk": "395,415",
   "linea": "Madrid-Alicante",
-  "texto": "Entrada de la estación de Villena, a unos 230 metros del paso a nivel, tramo Caudete-Villena, sentido de marcha del tren LD 15196"
+  "texto": "Entrada de la estación de Villena, a unos 230 metros del paso a nivel, tramo Caudete-Villena, sentido de marcha del tren LD 15196",
+  "lat": 42.9816581,
+  "lng": -5.79405835,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "535,45",
   "linea": "210 Miraflores – Sant Vicenç de Calders",
-  "texto": "Entre las estaciones de Els Guiamets y Mora La Nova, en el municipio de Tivissa, CV 5352, túnel de Darmós"
+  "texto": "Entre las estaciones de Els Guiamets y Mora La Nova, en el municipio de Tivissa, CV 5352, túnel de Darmós",
+  "lat": 41.10479578659751,
+  "lng": 0.7024898375933614,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Mercancías",

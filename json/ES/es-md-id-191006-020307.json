@@ -14,7 +14,10 @@
   "provincia": "Burgos",
   "pk": "420,623",
   "linea": "100 Madrid-Hendaya",
-  "texto": "Paso a nivel de clase B en el trayecto Briviesca-Calzada de Bureba, vía doble electrificada, bloqueo automático banalizado"
+  "texto": "Paso a nivel de clase B en el trayecto Briviesca-Calzada de Bureba, vía doble electrificada, bloqueo automático banalizado",
+  "lat": 42.57461359537533,
+  "lng": -3.3021414176361237,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "ADIF",

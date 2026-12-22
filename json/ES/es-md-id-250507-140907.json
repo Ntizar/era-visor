@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "244,350",
   "linea": "Valencia – San Vicente de Calders",
-  "texto": "Paso vicioso en plena vía, entre Montroig del Camp y L'Hospitalet de L'Infant, en recta a la salida de una curva"
+  "texto": "Paso vicioso en plena vía, entre Montroig del Camp y L'Hospitalet de L'Infant, en recta a la salida de una curva",
+  "lat": 41.08818963,
+  "lng": 1.06760995,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "ADIF",

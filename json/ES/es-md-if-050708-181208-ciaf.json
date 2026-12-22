@@ -14,7 +14,10 @@
   "provincia": "Valladolid",
   "pk": "206,300",
   "linea": "100 Madrid-Hendaya",
-  "texto": "Estación de Medina del Campo, vía 4, entrada en pendiente de 5 milésimas y alineación curva a izquierdas"
+  "texto": "Estación de Medina del Campo, vía 4, entrada en pendiente de 5 milésimas y alineación curva a izquierdas",
+  "lat": 41.31735236,
+  "lng": -4.91007411,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

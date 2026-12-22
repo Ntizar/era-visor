@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "656,750",
   "linea": "200 Madrid-Barcelona",
-  "texto": "Plena vía, vía nº 1, trayecto Castelldefels-Garraf, próximo al apeadero de Castelldefels Playa, a la salida de una curva"
+  "texto": "Plena vía, vía nº 1, trayecto Castelldefels-Garraf, próximo al apeadero de Castelldefels Playa, a la salida de una curva",
+  "lat": 41.268040741442306,
+  "lng": 1.9638771393589745,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Sevilla",
   "pk": "94+716",
   "linea": "422 Bif. Utrera-Puente de Piedra",
-  "texto": "P.K. 94+716, a la altura del cambio nº 6 de la estación de Pedrera, lado Sevilla, vía 1"
+  "texto": "P.K. 94+716, a la altura del cambio nº 6 de la estación de Pedrera, lado Sevilla, vía 1",
+  "lat": 37.21903151277647,
+  "lng": -4.880863913423529,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

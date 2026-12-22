@@ -14,7 +14,10 @@
   "provincia": "Pontevedra",
   "pk": "165,160",
   "linea": "810 Monforte de Lemos-Vigo",
-  "texto": "Plena vía, entre las estaciones de Louredo Valos y Redondela, trayecto Guillarei-Redondela"
+  "texto": "Plena vía, entre las estaciones de Louredo Valos y Redondela, trayecto Guillarei-Redondela",
+  "lat": 42.28196707101587,
+  "lng": -8.613707896460317,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif"

@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "148/000",
   "linea": "270 Barcelona-Cerbere",
-  "texto": "P.K. 148+000 entre las señales de entrada y salida de la estación de Llinars del Vallés, Paso a Nivel tipo C (Camino Rural de Can Moix), vía 2"
+  "texto": "P.K. 148+000 entre las señales de entrada y salida de la estación de Llinars del Vallés, Paso a Nivel tipo C (Camino Rural de Can Moix), vía 2",
+  "lat": 41.64428171853211,
+  "lng": 2.415786751559633,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

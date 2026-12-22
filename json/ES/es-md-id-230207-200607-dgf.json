@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "0,619",
   "linea": "920 Móstoles El Soto-Parla",
-  "texto": "Pk 0,619 de la línea 920, playa de vías de la estación de Madrid-Atocha, entrada de la vía 8, sentido Méndez Álvaro-Madrid Atocha"
+  "texto": "Pk 0,619 de la línea 920, playa de vías de la estación de Madrid-Atocha, entrada de la vía 8, sentido Méndez Álvaro-Madrid Atocha",
+  "lat": 40.39335852941,
+  "lng": -3.67693582613,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

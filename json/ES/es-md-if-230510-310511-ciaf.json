@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "5+114",
   "linea": "910 Madrid-Atocha Cercanías - Pinar de las Rozas",
-  "texto": "PK 5+114, tramo Príncipe Pío – Pozuelo, vía doble electrificada con BAB y CTC, sentido hacia Príncipe Pío"
+  "texto": "PK 5+114, tramo Príncipe Pío – Pozuelo, vía doble electrificada con BAB y CTC, sentido hacia Príncipe Pío",
+  "lat": 40.44806168376296,
+  "lng": -3.768576713387654,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

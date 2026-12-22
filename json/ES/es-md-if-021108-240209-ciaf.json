@@ -14,7 +14,10 @@
   "provincia": "Gerona",
   "pk": "170,925",
   "linea": "270 Portbou-Cerbere-Barcelona-Sant Andreu Comtal",
-  "texto": "Paso enmaderado del apeadero de Hostalric, vía 1, a la salida de una curva por el lado de Barcelona, trayecto Riells y Viabrea - Maçanet-Massanes"
+  "texto": "Paso enmaderado del apeadero de Hostalric, vía 1, a la salida de una curva por el lado de Barcelona, trayecto Riells y Viabrea - Maçanet-Massanes",
+  "lat": 41.74621194104478,
+  "lng": 2.626188554029851,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

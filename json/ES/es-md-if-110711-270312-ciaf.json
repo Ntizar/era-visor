@@ -14,7 +14,10 @@
   "provincia": "Huesca",
   "pk": "11+758",
   "linea": "204 Bif. Canfranc - Canfranc",
-  "texto": "Interior del túnel nº 6 «el Caracol», entre los apeaderos de Villanúa y Castiello, sentido Jaca–Canfranc, curva de radio 300 m con centro a la derecha"
+  "texto": "Interior del túnel nº 6 «el Caracol», entre los apeaderos de Villanúa y Castiello, sentido Jaca–Canfranc, curva de radio 300 m con centro a la derecha",
+  "lat": 42.65602929923077,
+  "lng": -0.5473721958591093,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

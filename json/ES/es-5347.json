@@ -14,7 +14,10 @@
   "provincia": "Ciudad Real",
   "pk": "225+965",
   "linea": "010 Madrid Puerta de Atocha – Sevilla Santa Justa",
-  "texto": "PBA de Brazatortas, desvío 514, cruzamiento, PK 225+965"
+  "texto": "PBA de Brazatortas, desvío 514, cruzamiento, PK 225+965",
+  "lat": 38.66972348212781,
+  "lng": -4.270509638435233,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

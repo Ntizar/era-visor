@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "9,600",
   "linea": "Línea 300 Madrid Atocha-Valencia Nord",
-  "texto": "Plena vía a 130 m de la señal E2 de entrada a la estación de San Cristóbal Industrial, tramo de cuádruple vía protegido por vallado perimetral, con paso peatonal elevado próximo"
+  "texto": "Plena vía a 130 m de la señal E2 de entrada a la estación de San Cristóbal Industrial, tramo de cuádruple vía protegido por vallado perimetral, con paso peatonal elevado próximo",
+  "lat": 40.332730702068964,
+  "lng": -3.6930654493103447,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

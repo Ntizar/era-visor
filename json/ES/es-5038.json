@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "518+063",
   "linea": "210 Miraflores – Tarragona",
-  "texto": "Pk 518+063, a la altura de la señal de salida S1/1, sentido Flix, vía 1 (general)"
+  "texto": "Pk 518+063, a la altura de la señal de salida S1/1, sentido Flix, vía 1 (general)",
+  "lat": 41.18657169324873,
+  "lng": 0.5693621652588833,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "TRANSFESA RAIL",

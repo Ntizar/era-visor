@@ -14,7 +14,10 @@
   "provincia": "Pontevedra",
   "pk": "10,320",
   "linea": "Redondela-Santiago de Compostela",
-  "texto": "Plena vía, entre las estaciones de Arcade y Figueirido, trayecto Arcade-Pontevedra, sentido de marcha del tren 2422"
+  "texto": "Plena vía, entre las estaciones de Arcade y Figueirido, trayecto Arcade-Pontevedra, sentido de marcha del tren 2422",
+  "lat": 42.24037177,
+  "lng": -8.71144244,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

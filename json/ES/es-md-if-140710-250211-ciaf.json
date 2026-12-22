@@ -14,7 +14,10 @@
   "provincia": "Lugo",
   "pk": "148+845",
   "linea": "11 Ferrol–Gijón, tramo 10 Ferrol–Pravia",
-  "texto": "P.K. 148+845, a la salida del túnel nº 31, en curva a la derecha según sentido de marcha, entre las estaciones de Ribadeo y Vegadeo, municipio de Ribadeo"
+  "texto": "P.K. 148+845, a la salida del túnel nº 31, en curva a la derecha según sentido de marcha, entre las estaciones de Ribadeo y Vegadeo, municipio de Ribadeo",
+  "lat": 37.13578973,
+  "lng": -4.22076217,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

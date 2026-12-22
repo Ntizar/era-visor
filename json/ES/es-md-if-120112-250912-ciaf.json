@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "5+265",
   "linea": "12 Oviedo – San Esteban, tramo 71 Oviedo-Trubia",
-  "texto": "Estación de San Claudio, entre la señal de retroceso R2 y la aguja A2, lado Oviedo"
+  "texto": "Estación de San Claudio, entre la señal de retroceso R2 y la aguja A2, lado Oviedo",
+  "lat": 43.51193826,
+  "lng": -5.72304087,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

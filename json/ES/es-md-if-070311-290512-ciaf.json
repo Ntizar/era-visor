@@ -14,7 +14,10 @@
   "provincia": "Girona",
   "pk": "224+794",
   "linea": "270 Barcelona San Andrés Condal - Cerbere",
-  "texto": "Entrada de la estación de Flaçà (lado Cerbere), a la altura de la señal avanzada E'2, vía II, tramo Girona - Vilamalla"
+  "texto": "Entrada de la estación de Flaçà (lado Cerbere), a la altura de la señal avanzada E'2, vía II, tramo Girona - Vilamalla",
+  "lat": 42.05695590065667,
+  "lng": 2.9629995374566667,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

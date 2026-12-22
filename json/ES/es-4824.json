@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "10+797",
   "linea": "930 Madrid Atocha Cercanías - San Fernando de Henares",
-  "texto": "Señal de salida B107-3, tramo Vicálvaro-Vallecas Ind., vía 3"
+  "texto": "Señal de salida B107-3, tramo Vicálvaro-Vallecas Ind., vía 3",
+  "lat": 40.39838615730769,
+  "lng": -3.600045608,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Continental Rail",

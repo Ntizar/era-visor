@@ -14,7 +14,10 @@
   "provincia": "Valencia",
   "pk": "81,494",
   "linea": "300 Madrid Chamartín – Valencia Estació del Nord, tramo Xátiva–Silla",
-  "texto": "Paso a nivel peatonal provisional tipo F en P.K. 81,494 de la estación de Algemesí, utilizado como paso entre andenes"
+  "texto": "Paso a nivel peatonal provisional tipo F en P.K. 81,494 de la estación de Algemesí, utilizado como paso entre andenes",
+  "lat": 39.20317953239415,
+  "lng": -0.4401787931565762,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

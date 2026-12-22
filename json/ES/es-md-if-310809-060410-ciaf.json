@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "10+200",
   "linea": "300 Madrid Chamartín – Valencia Estación del Nord, tramo Villaverde Bajo – San Cristóbal Industrial",
-  "texto": "P.K. 10+200, vía 1 de la estación de San Cristóbal Industrial, sentido San Cristóbal de los Ángeles – San Cristóbal Industrial"
+  "texto": "P.K. 10+200, vía 1 de la estación de San Cristóbal Industrial, sentido San Cristóbal de los Ángeles – San Cristóbal Industrial",
+  "lat": 40.33179066,
+  "lng": -3.69871014,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

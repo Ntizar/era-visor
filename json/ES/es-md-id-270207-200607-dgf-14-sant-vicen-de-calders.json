@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "618,000",
   "linea": "Madrid-Barcelona",
-  "texto": "Paso entre andenes al final del andén lado Tarragona, vía I, pk 618,000"
+  "texto": "Paso entre andenes al final del andén lado Tarragona, vía I, pk 618,000",
+  "lat": 41.36287189,
+  "lng": 2.11638884,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

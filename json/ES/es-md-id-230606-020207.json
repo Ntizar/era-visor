@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "92,700",
   "linea": "Tarragona-Barcelona-Francia",
-  "texto": "Plena vía, vía II, a la altura de las agujas de salida de la estación de Cornellá, dirección Barcelona, tramo curvo a lo largo del núcleo urbano de Cornellá"
+  "texto": "Plena vía, vía II, a la altura de las agujas de salida de la estación de Cornellá, dirección Barcelona, tramo curvo a lo largo del núcleo urbano de Cornellá",
+  "lat": 36.77576524,
+  "lng": -6.05046161,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

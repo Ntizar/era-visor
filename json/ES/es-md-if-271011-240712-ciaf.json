@@ -14,7 +14,10 @@
   "provincia": "Cantabria",
   "pk": "540+075",
   "linea": "24 Santander - Bilbao",
-  "texto": "Estación de Astillero, PK 540+075, sentido Santander-Bilbao, tras rebasar la señal S1/1L (PK 540+782) en indicación de parada, talonando la aguja A2"
+  "texto": "Estación de Astillero, PK 540+075, sentido Santander-Bilbao, tras rebasar la señal S1/1L (PK 540+782) en indicación de parada, talonando la aguja A2",
+  "lat": 43.40507951,
+  "lng": -3.82338277,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Feve"

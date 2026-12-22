@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "632,800",
   "linea": "Línea 200 Madrid–Barcelona",
-  "texto": "Paso vicioso entre Vilanova La Geltrú y Cunit, vía I banalizada, a la salida de curva de radio 2.500 m"
+  "texto": "Paso vicioso entre Vilanova La Geltrú y Cunit, vía I banalizada, a la salida de curva de radio 2.500 m",
+  "lat": 41.208197978,
+  "lng": 1.7027232199999995,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "ADIF",

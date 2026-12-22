@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "102+700",
   "linea": "Barcelona Sagrera - Bif. Clot",
-  "texto": "P.K. 102+700, PB Barcelona Marina (Bif. Clot), tramo Barna-Clot-Aragó Barna-Sagrera, vía doble con BAD y CTC, alineación en curva cerrada dentro de un túnel"
+  "texto": "P.K. 102+700, PB Barcelona Marina (Bif. Clot), tramo Barna-Clot-Aragó Barna-Sagrera, vía doble con BAD y CTC, alineación en curva cerrada dentro de un túnel",
+  "lat": 36.69622808,
+  "lng": -6.11973826,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Renfe Operadora",

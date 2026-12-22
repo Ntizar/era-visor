@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "18+920",
   "linea": "200 Madrid Chamartín – Barcelona Estación de Francia",
-  "texto": "Plena vía, tramo Valls – Roda de Bará, entre las estaciones de Salomó y Valls, municipio de Salomó"
+  "texto": "Plena vía, tramo Valls – Roda de Bará, entre las estaciones de Salomó y Valls, municipio de Salomó",
+  "lat": 41.22761146863717,
+  "lng": 1.3707794408495575,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif"

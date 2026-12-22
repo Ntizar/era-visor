@@ -14,7 +14,10 @@
   "provincia": "Navarra",
   "pk": "165+409",
   "linea": "710, de Altsasu a Castejón de Ebro",
-  "texto": "Plena vía, entre Biurrún-Campanas y Noaín, municipio de Noain"
+  "texto": "Plena vía, entre Biurrún-Campanas y Noaín, municipio de Noain",
+  "lat": 42.624221506616664,
+  "lng": -1.6367066257166665,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "RENFE MERCANCÍAS",

@@ -14,7 +14,10 @@
   "provincia": "Salamanca",
   "pk": "104,857",
   "linea": "122 Salamanca – Ávila",
-  "texto": "PK 104,857, trayecto Peñaranda de Bracamonte – Salamanca, entre las estaciones de Babilafuente y Salamanca, vía única"
+  "texto": "PK 104,857, trayecto Peñaranda de Bracamonte – Salamanca, entre las estaciones de Babilafuente y Salamanca, vía única",
+  "lat": 40.97719584515831,
+  "lng": -5.5996883927851115,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

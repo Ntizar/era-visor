@@ -14,7 +14,10 @@
   "provincia": "Pontevedra",
   "pk": "17+896",
   "linea": "824 Redondela de Galicia a Santiago de Compostela",
-  "texto": "Cambio nº 6 del trayecto entre Bif. Arcade y Pontevedra, municipio de Soutomaior"
+  "texto": "Cambio nº 6 del trayecto entre Bif. Arcade y Pontevedra, municipio de Soutomaior",
+  "lat": 42.33946187,
+  "lng": -8.61042967,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Comsa Rail Transport",

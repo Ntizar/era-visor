@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "13+100",
   "linea": "300 Madrid-Valencia",
-  "texto": "Plena vía, a unos 80 m de la señal de entrada de la estación de Getafe Industrial, entre las estaciones de San Cristóbal Industrial y Getafe Industrial"
+  "texto": "Plena vía, a unos 80 m de la señal de entrada de la estación de Getafe Industrial, entre las estaciones de San Cristóbal Industrial y Getafe Industrial",
+  "lat": 40.31764595196262,
+  "lng": -3.709557977196262,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

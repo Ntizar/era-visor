@@ -14,7 +14,10 @@
   "provincia": "Castellón",
   "pk": "48,748",
   "linea": "600 Valencia Estación del Nord - San Vicente de Calders",
-  "texto": "Cambios de salida de la estación de Moncófar, lado Tarragona, vía 2, tramo Sagunt - Vila-Real"
+  "texto": "Cambios de salida de la estación de Moncófar, lado Tarragona, vía 2, tramo Sagunt - Vila-Real",
+  "lat": 39.79287923779661,
+  "lng": -0.18184550627796614,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

@@ -14,7 +14,10 @@
   "provincia": "Castellón",
   "pk": "62+902",
   "linea": "600 Valencia – San Vicente de Calders",
-  "texto": "Paso a nivel clase C al final de la estación de Vila-real (lado San Vicente de Calders), tramo Vila-real – Castellón de la Plana, vía 2, sentido ascendente"
+  "texto": "Paso a nivel clase C al final de la estación de Vila-real (lado San Vicente de Calders), tramo Vila-real – Castellón de la Plana, vía 2, sentido ascendente",
+  "lat": 39.90639986778305,
+  "lng": -0.10232131195677965,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

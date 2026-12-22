@@ -14,7 +14,10 @@
   "provincia": "Tarragona",
   "pk": "624,800",
   "linea": "200 Madrid-Chamartín – Barcelona-Sants",
-  "texto": "Paso enmaderado del apeadero de Segur de Calafell, trayecto San Vicente de Calders - Cunit, vía 2 entre el carril derecho y el andén"
+  "texto": "Paso enmaderado del apeadero de Segur de Calafell, trayecto San Vicente de Calders - Cunit, vía 2 entre el carril derecho y el andén",
+  "lat": 41.19273172222222,
+  "lng": 1.6099074135555551,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

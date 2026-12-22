@@ -14,7 +14,10 @@
   "provincia": "Burgos",
   "pk": "422+950",
   "linea": "100 Hendaya a Madrid-Chamartín",
-  "texto": "PK 422+950, tramo Briviesca–Pancorbo, vía II, entre las estaciones de Calzada de Bureba y Briviesca, municipio de Fuentebureba"
+  "texto": "PK 422+950, tramo Briviesca–Pancorbo, vía II, entre las estaciones de Calzada de Bureba y Briviesca, municipio de Fuentebureba",
+  "lat": 42.59611350154185,
+  "lng": -3.2907898658370045,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

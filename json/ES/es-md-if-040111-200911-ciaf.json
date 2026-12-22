@@ -14,7 +14,10 @@
   "provincia": "Zaragoza",
   "pk": "305+740",
   "linea": "060 Cambiador de Zaragoza Delicias - Bifurcación Cambiador de Zaragoza Delicias",
-  "texto": "Cambiador de ancho de Zaragoza Delicias, PK 305+740, tramo Ricla-La Almunia Cambiador-Ag. Km 308+6"
+  "texto": "Cambiador de ancho de Zaragoza Delicias, PK 305+740, tramo Ricla-La Almunia Cambiador-Ag. Km 308+6",
+  "lat": 41.66883892,
+  "lng": -0.92945469,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

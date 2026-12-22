@@ -14,7 +14,10 @@
   "provincia": "Valencia",
   "pk": "2+000",
   "linea": "600 Valencia – Estació del Nord a Sant Vicenç de Calders",
-  "texto": "Tramo Valencia AG A.V. – Valencia-Font de Sant Lluis, a la entrada de la estación, PK 2+000, señal E2B"
+  "texto": "Tramo Valencia AG A.V. – Valencia-Font de Sant Lluis, a la entrada de la estación, PK 2+000, señal E2B",
+  "lat": 39.448538382,
+  "lng": -0.38271832,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

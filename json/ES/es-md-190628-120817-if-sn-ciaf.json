@@ -14,7 +14,10 @@
   "provincia": "Zamora",
   "pk": "106+871",
   "linea": "822 Zamora - A Coruña",
-  "texto": "Estación en mando local, entrada por señales avanzada E'1 y de entrada E1, aguja 17 orientada indebidamente a vía desviada; tren detenido en vía 5 a la altura del edificio de viajeros"
+  "texto": "Estación en mando local, entrada por señales avanzada E'1 y de entrada E1, aguja 17 orientada indebidamente a vía desviada; tren detenido en vía 5 a la altura del edificio de viajeros",
+  "lat": 42.04540691,
+  "lng": -6.62688047,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "ADIF",

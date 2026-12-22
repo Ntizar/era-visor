@@ -14,7 +14,10 @@
   "provincia": "Asturias",
   "pk": "19/338",
   "linea": "Soto de Rey a El Entrego",
-  "texto": "Paso a Nivel Clase C al final del Apeadero de Ciaño, lado El Entrego, trayecto Sama–El Entrego, sentido Soto de Rey a El Entrego, zona urbana, municipio de Langreo"
+  "texto": "Paso a Nivel Clase C al final del Apeadero de Ciaño, lado El Entrego, trayecto Sama–El Entrego, sentido Soto de Rey a El Entrego, zona urbana, municipio de Langreo",
+  "lat": 43.25197399,
+  "lng": -5.78101013,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",

@@ -14,7 +14,10 @@
   "provincia": "Huesca",
   "pk": "390+500",
   "linea": "050 Madrid – Puerta de Atocha a Límite Adif TP-Ferro",
-  "texto": "Plena vía en el trayecto Ballobar – Peñalba, tramo Valfarta – Vallmanya, municipio de Ballobar"
+  "texto": "Plena vía en el trayecto Ballobar – Peñalba, tramo Valfarta – Vallmanya, municipio de Ballobar",
+  "lat": 41.53268464410148,
+  "lng": 0.04177004904862575,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Viajeros",

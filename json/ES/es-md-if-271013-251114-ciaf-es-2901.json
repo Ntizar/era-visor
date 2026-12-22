@@ -14,7 +14,10 @@
   "provincia": "Vizcaya",
   "pk": "2+057",
   "linea": "790 RAM La Asunción Universidad – Aranguren",
-  "texto": "Estación de Zalla, vía 2, señal S2/2 (PK 2+185), sentido Bilbao"
+  "texto": "Estación de Zalla, vía 2, señal S2/2 (PK 2+185), sentido Bilbao",
+  "lat": 43.20444529025,
+  "lng": -3.1705617591875,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Renfe Operadora",

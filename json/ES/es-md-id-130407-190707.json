@@ -14,7 +14,10 @@
   "provincia": "Madrid",
   "pk": "18,200",
   "linea": "Línea 100 Madrid-Chamartín-Hendaya",
-  "texto": "Apeadero de El Tejar, vía II, entre las estaciones de Pinar de Las Rozas y Pitis, tramo en curva, B.A.B. con C.T.C."
+  "texto": "Apeadero de El Tejar, vía II, entre las estaciones de Pinar de Las Rozas y Pitis, tramo en curva, B.A.B. con C.T.C.",
+  "lat": 40.510585773076926,
+  "lng": -3.8543362007692306,
+  "metodo_geo": "via_pk"
  },
  "entidades": [
   "Adif",

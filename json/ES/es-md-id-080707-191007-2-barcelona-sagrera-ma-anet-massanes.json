@@ -14,7 +14,10 @@
   "provincia": "Barcelona",
   "pk": "37/325",
   "linea": "Barcelona-Sagrera a Maçanet-Massanes",
-  "texto": "Plena vía, una vez rebasada la señal de entrada de la estación de Arenys de Mar, vía 1, tramo en recta sin vallado"
+  "texto": "Plena vía, una vez rebasada la señal de entrada de la estación de Arenys de Mar, vía 1, tramo en recta sin vallado",
+  "lat": 41.68456055,
+  "lng": 2.28861854,
+  "metodo_geo": "via_pkteorico"
  },
  "entidades": [
   "Adif",
