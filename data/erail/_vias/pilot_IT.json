@@ -1,0 +1,48 @@
+{
+ "cc": "IT",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "otros_metodos:lugar_texto": 12,
+  "objetivo": 27,
+  "sin_geo:sin_pk": 15,
+  "ya_resueltos_antes": 55,
+  "resuelto_via_pk_osm_media": 3,
+  "sin_geo:extremos_fuera_de_gacetilla": 3,
+  "sin_geo:sin_extremos": 5,
+  "resuelto_extremos_bloque_baja": 1
+ },
+ "resueltos": [
+  {
+   "id": "it-3170",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 45.55071,
+   "lng": 10.00972,
+   "nota": "pk 16.279 km en la línea Lecco–Brescia (128.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "it-5551",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 39.37767,
+   "lng": 16.20171,
+   "nota": "pk 5.71 km en la línea Paola–Castiglione Cosentino (21.6 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "it-md-it-06-12-2017-relazione-indagine-pm-santomarco-05-10-18",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 39.37767,
+   "lng": 16.20171,
+   "nota": "pk 5.71 km en la línea Paola–Castiglione Cosentino (21.6 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "it-md-report-080511",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 37.18706,
+   "lng": 14.6283,
+   "nota": "pk 326.645 km no encaja en el tramo Lentini Ramal–Gela (70.1 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  }
+ ]
+}

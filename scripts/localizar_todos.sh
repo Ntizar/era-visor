@@ -3,7 +3,7 @@
 # comprime la geometría (el disco de la VM está al 96 %). Reanudable: salta países ya hechos.
 set -u
 cd ~/Projects/era-visor
-ORDEN="DE PL HU BG AT DK GB NO HR RS SK SI NL BE CH FR IT FI SE LT LV EE IE LU PT RO EL HU"
+ORDEN="SE LT LV EE IE LU PT RO EL RS"
 for cc in $ORDEN; do
   [ -f "data/erail/_vias/pilot_${cc}.json" ] && continue
   echo "=== $cc $(date +%H:%M) ==="

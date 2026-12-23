@@ -1,0 +1,13 @@
+{
+ "cc": "FR",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 62,
+  "objetivo": 42,
+  "sin_geo:sin_pk": 39,
+  "otros_metodos:lugar_texto": 14,
+  "sin_geo:extremos_fuera_de_gacetilla": 1,
+  "sin_geo:sin_extremos": 2
+ },
+ "resueltos": []
+}

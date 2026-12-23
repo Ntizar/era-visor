@@ -1,0 +1,24 @@
+{
+ "cc": "BE",
+ "fuente_vias": "overpass_railway_rail_parcial",
+ "stats": {
+  "otros_metodos:lugar_texto": 15,
+  "ya_resueltos_antes": 75,
+  "objetivo": 21,
+  "sin_geo:sin_pk": 17,
+  "sin_geo:extremos_fuera_de_gacetilla": 1,
+  "resuelto_via_pk_osm_media": 1,
+  "sin_geo:sin_extremos": 1,
+  "sin_geo:pk_fuera_de_rango": 1
+ },
+ "resueltos": [
+  {
+   "id": "be-md-be-10718-verslag-verrebroek",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 51.2527,
+   "lng": 4.20521,
+   "nota": "pk 0.336 km en la línea L 211/2, Y Haandorp–Y Aven Ackers (0.7 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  }
+ ]
+}
