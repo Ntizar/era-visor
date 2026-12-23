@@ -21,7 +21,7 @@ El asistente es el que conversa; el MCP le da datos reales y citables (cada caso
 
 ### Opción A — remoto, sin instalar nada (recomendada para compañeros)
 
-URL del servidor MCP: **`https://era-visor-mcp.<cuenta>.workers.dev/mcp`** (Streamable HTTP, solo lectura, sin clave). Se publica con `wrangler deploy` desde `mcp-http/` (ver «Mantenimiento»).
+El Worker (`mcp-http/worker.js`) está programado y probado en local; falta publicarlo (requiere un token de Cloudflare con permiso *Workers Scripts: Edit*). Una vez publicado, la URL será `https://era-visor-mcp.<cuenta>.workers.dev/mcp` (Streamable HTTP, solo lectura, sin clave). Hasta entonces, usa la opción B.
 
 - **Claude Desktop / Claude web**: Conectores → «Añadir conector personalizado» → pegar la URL.
 - **ChatGPT**: Ajustes → Conectores → Crear → pegar la URL como «Servidor MCP» (sin autenticación).
