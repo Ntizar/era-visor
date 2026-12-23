@@ -1,0 +1,10 @@
+{
+ "cc": "EL",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "objetivo": 3,
+  "sin_geo:extremos_fuera_de_gacetilla": 1,
+  "sin_geo:sin_pk": 2
+ },
+ "resueltos": []
+}

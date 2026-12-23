@@ -1,0 +1,22 @@
+{
+ "cc": "PT",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 39,
+  "otros_metodos:lugar_texto": 10,
+  "objetivo": 8,
+  "resuelto_extremos_bloque_baja": 1,
+  "sin_geo:sin_pk": 2,
+  "sin_geo:sin_extremos": 5
+ },
+ "resueltos": [
+  {
+   "id": "pt-226",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 39.63457,
+   "lng": -7.6943,
+   "nota": "pk 62.542 km no encaja en el tramo Fratel–Rodão (5.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  }
+ ]
+}

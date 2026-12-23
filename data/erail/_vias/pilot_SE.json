@@ -1,0 +1,40 @@
+{
+ "cc": "SE",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "objetivo": 15,
+  "sin_geo:pk_fuera_de_rango": 2,
+  "otros_metodos:lugar_texto": 34,
+  "sin_geo:sin_pk": 7,
+  "resuelto_extremos_bloque_baja": 3,
+  "ya_resueltos_antes": 39,
+  "sin_geo:sin_extremos": 2,
+  "sin_geo:extremos_fuera_de_gacetilla": 1
+ },
+ "resueltos": [
+  {
+   "id": "se-10437",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 61.68461,
+   "lng": 17.09517,
+   "nota": "pk 254.52 km no encaja en el tramo Iggesund–Hudiksvall (8.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "se-md-rj2013-01-webbversion-011111",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 64.60637,
+   "lng": 16.65702,
+   "nota": "pk 169.5 km no encaja en el tramo Hoting–Storuman (117.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "se-md-se-10437-interim-statement-shk-2024-09-statusrapport-iggesun",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 61.68461,
+   "lng": 17.09517,
+   "nota": "pk 254.52 km no encaja en el tramo Iggesund–Hudiksvall (8.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  }
+ ]
+}

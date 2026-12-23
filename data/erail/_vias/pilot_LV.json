@@ -1,0 +1,21 @@
+{
+ "cc": "LV",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 13,
+  "objetivo": 11,
+  "resuelto_via_pk_osm_media": 1,
+  "otros_metodos:lugar_texto": 2,
+  "sin_geo:sin_pk": 10
+ },
+ "resueltos": [
+  {
+   "id": "lv-10709",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 56.88288,
+   "lng": 24.07199,
+   "nota": "pk 5.7 km en la línea ferroviario Olaine–Torņakalns (19.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  }
+ ]
+}

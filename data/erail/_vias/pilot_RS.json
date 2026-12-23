@@ -1,0 +1,12 @@
+{
+ "cc": "RS",
+ "fuente_vias": "overpass_railway_rail_parcial",
+ "stats": {
+  "objetivo": 31,
+  "sin_geo:extremos_fuera_de_gacetilla": 8,
+  "otros_metodos:lugar_texto": 25,
+  "sin_geo:sin_pk": 21,
+  "sin_geo:sin_extremos": 2
+ },
+ "resueltos": []
+}

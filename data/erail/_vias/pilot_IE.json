@@ -1,0 +1,23 @@
+{
+ "cc": "IE",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "otros_metodos:lugar_texto": 13,
+  "objetivo": 18,
+  "resuelto_extremos_bloque_baja": 1,
+  "ya_resueltos_antes": 20,
+  "sin_geo:sin_extremos": 2,
+  "sin_geo:sin_pk": 14,
+  "sin_geo:extremos_fuera_de_gacetilla": 1
+ },
+ "resueltos": [
+  {
+   "id": "ie-10375",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 53.17403,
+   "lng": -6.8584,
+   "nota": "pk 46.47 km no encaja en el tramo Newbridge–Kildare (7.1 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  }
+ ]
+}

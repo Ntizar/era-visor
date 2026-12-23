@@ -1,0 +1,11 @@
+{
+ "cc": "LT",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 2,
+  "otros_metodos:lugar_texto": 1,
+  "objetivo": 3,
+  "sin_geo:sin_pk": 3
+ },
+ "resueltos": []
+}
