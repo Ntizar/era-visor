@@ -1062,6 +1062,26 @@ def publicar():
         "n": len(ligeros), "con_coordenadas": con, "con_md_es": sum(1 for r in ligeros if r.get("md_es")),
         "metodos_geo": dict(met), "registros": ligeros}, ensure_ascii=False, indent=0), encoding="utf-8")
     (DB / "erail-detalle.json").write_text(json.dumps(detalle, ensure_ascii=False), encoding="utf-8")
+    # mcp.json: versión fina para el MCP remoto (Cloudflare Worker) — solo campos normalizados
+    mcp = []
+    for r in ligeros:
+        d = detalle.get(r["id"]) or {}
+        mcp.append({
+            "id": r["id"], "pais": r.get("pais"), "anio": r.get("anio"), "fecha": r.get("fecha"),
+            "titulo": (r.get("titulo") or "")[:160], "tipo": r.get("tipo"), "tipo_informe": r.get("tipo_informe"),
+            "estacion": r.get("estacion"), "lat": r.get("lat"), "lng": r.get("lng"),
+            "fallecidos": r.get("fallecidos") or 0, "heridos_graves": r.get("heridos_graves") or 0,
+            "n_recomendaciones": r.get("n_recomendaciones") or 0,
+            "causa": d.get("causa_directa_codigo"), "sistemicas": d.get("causas_sistemicas_codigos") or [],
+            "leccion": (d.get("leccion_aprendida") or "")[:300] or None,
+            "resumen": (d.get("resumen") or (d.get("informe_es") or {}).get("resumen") or "")[:500],
+            "recomendaciones": [{"tema": x.get("tema"), "destinatario": x.get("destinatario"), "resumen": (x.get("resumen") or "")[:200]}
+                                for x in (d.get("recomendaciones_etiquetadas") or [])[:6]],
+            "url": r.get("url_pdf") or r.get("url") or "", "md_es": r.get("md_es"),
+        })
+    (DB / "mcp.json").write_text(json.dumps({"generado": datetime.now().isoformat(timespec="seconds"),
+                                             "n": len(mcp), "registros": mcp}, ensure_ascii=False),
+                                 encoding="utf-8")
     print(f"publicados {len(ligeros)} · con coordenadas {con} ({con / len(ligeros):.1%})")
     for k, v in met.most_common():
         print(f"  {k:18s} {v}")

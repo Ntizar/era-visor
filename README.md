@@ -426,12 +426,20 @@ interpolar los puntos kilométricos sobre la vía (los pk ya están en el JSON d
 auditoría de los puntos `duda` contra el informe. Un informe croata quedó sin estructurar (el
 proveedor del modelo lo bloquea por contenido).
 
+## Habla con los datos (MCP para compañeros)
+
+Servidor MCP con **12 herramientas** para preguntar en lenguaje natural *por qué* ocurren los accidentes, qué se recomienda y comparar países: causas normalizadas (5.595 informes), lecciones aprendidas y 12.500 recomendaciones etiquetadas por tema y destinatario.
+
+- **Remoto, sin instalar nada** (Claude, ChatGPT, Cursor…): URL y pasos en [`docs/MCP-COMPAÑEROS.md`](docs/MCP-COMPAÑEROS.md).
+- **Local**: `python3 scripts/mcp-era-visor.py --test` → `claude mcp add era-visor -- python3 scripts/mcp-era-visor.py`.
+- Código: `mcp-http/worker.js` (Cloudflare Worker, Streamable HTTP) y `scripts/mcp-era-visor.py` (stdio), sobre `data/db/mcp.json` generado por `publicar`.
+
 ## MCP de consultas (`scripts/mcp-era-visor.py`)
 
 Cualquier agente (Claude Code, Cursor, Hermes) puede preguntar a la base sin bajar los JSON:
 
 ```shell
-python scripts/mcp-era-visor.py --test        # autochequeo del protocolo y de las 6 herramientas
+python scripts/mcp-era-visor.py --test        # autochequeo del protocolo y de las 12 herramientas
 claude mcp add era-visor -- python scripts/mcp-era-visor.py
 ```
 
@@ -444,6 +452,11 @@ claude mcp add era-visor -- python scripts/mcp-era-visor.py
 | `informe` | Ficha completa por id: datos, coordenadas, resumen en castellano, causas y recomendaciones |
 | `cercanos` | Investigaciones a menos de X km de un punto (lat, lng) |
 
+| `por_que_ocurren` | Causas directas (n, %, fallecidos), sistémicas y lecciones más repetidas de un conjunto (país/años/tipo) |
+| `incidentes_similares` | Casos reales con la misma causa, por gravedad, con lección y recomendaciones |
+| `lecciones_aprendidas` | Lecciones que más se repiten, con países e informe de ejemplo |
+| `recomendaciones_por_tema` | Mejoras por tema y destinatario, países que las emiten y ejemplos |
+| `comparar_paises` | Tabla países × causa (o sistémica o tema) con % dentro de cada país |
 ## Referencias
 
 - `docs/analisis-inicial.md` — análisis de exploración de la fuente (eRAIL, web ERA, conteos por
