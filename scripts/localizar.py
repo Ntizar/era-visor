@@ -43,7 +43,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "scripts"))
-from erail_europa import BBOX, Gacetilla, norm  # gacetilla y bboxes reutilizados
+from erail_europa import BBOX, Gacetilla, norm, _TR_CIR  # gacetilla y bboxes reutilizados
 
 DIR_VIAS = RAIZ / "data" / "erail" / "_vias"
 DIR_JSON = RAIZ / "json"
@@ -485,6 +485,20 @@ def variantes_nombre(nombre):
     return outs
 
 
+# --- transliteración búlgara (cirílico → latín, sistema oficial) para gacetillas en cirílico ---
+_TR_BG = _TR_CIR
+
+
+_IDX_FON = {}
+
+
+def clave_fon(s):
+    """Clave fonética tolerante: translitera, quita h/y/w/j y unifica ts/tc → c (Шивачево ↔ Shivatchevo)."""
+    t = (s or "").lower().translate(_TR_BG)
+    t = re.sub(r"[tc]c", "c", t).replace("ts", "c")
+    return re.sub(r"[^a-z0-9]", "", t.replace("h", "").replace("y", "").replace("w", "").replace("j", ""))
+
+
 def indexar_gacetilla(gaz):
     """Índice propio: nombre expandido + clave 'limpia' sin descriptivos + clave sin paréntesis.
 
@@ -513,6 +527,12 @@ def indexar_gacetilla(gaz):
             if clave not in claves:
                 idx.setdefault(clave, []).append(e)
                 claves.add(clave)
+    fon = {}
+    for _toks, e in gaz.por_tokens:
+        k = clave_fon(re.sub(r"^(?:гара|ж\.?п\.?|спр| спирка)\s*", "", e["nombre"], flags=re.I))
+        if len(k) >= 4:
+            fon.setdefault(k, []).append(e)
+    _IDX_FON[id(idx)] = fon
     return idx
 
 
@@ -602,6 +622,11 @@ def buscar_estacion(gaz, idx, nombre, texto=None):
         e = _buscar_una(gaz, idx, v, texto)
         if e:
             return e
+    k = clave_fon(limpiar_nombre(nombre))
+    if len(k) >= 4:
+        c = _IDX_FON.get(id(idx), {}).get(k)
+        if c:
+            return c[0] if len(c) == 1 else (elegir_por_cercania(c) or c[0])
     return None
 
 

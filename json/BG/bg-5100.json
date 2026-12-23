@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 42.64595,
+ "lng": 25.22301,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Sahrane»), buscado en OSM por nombre: Сахране (station)",
+ "geo_lugar": "Sahrane"
 }

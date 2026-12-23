@@ -323,7 +323,7 @@ BBOX = {
     "IE": (-10.5, 51.4, -6.0, 55.4), "IT": (6.6, 36.6, 18.5, 47.1), "LT": (21.0, 53.9, 26.8, 56.5),
     "LU": (5.7, 49.4, 6.5, 50.2), "LV": (21.0, 55.7, 28.2, 58.1), "NL": (3.3, 50.7, 7.3, 53.6),
     "NO": (4.6, 57.9, 31.1, 71.2), "PL": (14.1, 49.0, 24.2, 54.9), "PT": (-9.6, 36.9, -6.2, 42.2),
-    "RO": (20.3, 43.6, 29.7, 48.3), "SE": (11.1, 55.3, 24.2, 69.1), "SI": (13.4, 45.4, 16.6, 46.9),
+    "RO": (20.3, 43.6, 29.7, 48.3), "RS": (18.8, 42.2, 22.7, 46.2), "SE": (11.1, 55.3, 24.2, 69.1), "SI": (13.4, 45.4, 16.6, 46.9),
     "SK": (16.8, 47.7, 22.6, 49.6), "XT": (1.0, 50.9, 1.8, 51.3),
 }
 OVERPASS = ["https://overpass.openstreetmap.fr/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
@@ -415,6 +415,17 @@ def estaciones(pais=None):
         time.sleep(3)
 
 
+_TR_CIR = str.maketrans({"а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ж": "zh", "з": "z", "и": "i", "й": "y",
+                         "к": "k", "л": "l", "м": "m", "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t", "у": "u",
+                         "ф": "f", "х": "h", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "sht", "ъ": "a", "ь": "", "ю": "yu",
+                         "я": "ya", "э": "e", "ы": "y"})
+
+
+def translit_cirilico(s):
+    """Búlgaro/ruso cirílico → latín (sistema oficial búlgaro), en minúsculas."""
+    return (s or "").lower().translate(_TR_CIR)
+
+
 class Gacetilla:
     """Estaciones de un país indexadas por nombre normalizado (tokens ordenados)."""
 
@@ -425,6 +436,9 @@ class Gacetilla:
         if p.exists():
             for e in json.loads(p.read_text(encoding="utf-8")):
                 toks = norm(e["nombre"])
+                if not toks and re.search(r"[\u0400-\u04ff]", e["nombre"]):
+                    toks = norm(translit_cirilico(e["nombre"]))  # gacetillas búlgaras: cirílico → latín
+                    e["_latin"] = " ".join(toks).title()
                 if not toks:
                     continue
                 self.por_clave.setdefault(" ".join(toks), []).append(e)

@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 42.8276,
+ "lng": 23.12187,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Petarch»), buscado en OSM por nombre: Петърч (station)",
+ "geo_lugar": "Petarch"
 }

@@ -45,5 +45,10 @@
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
  "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 42.69473,
+ "lng": 27.24632,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Aytos»), buscado en OSM por nombre: Айтос (station)",
+ "geo_lugar": "Aytos"
 }

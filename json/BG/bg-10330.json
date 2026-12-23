@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 43.31165,
+ "lng": 27.16708,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Kaspitchan»), buscado en OSM por nombre: Каспичан (station)",
+ "geo_lugar": "Kaspitchan"
 }

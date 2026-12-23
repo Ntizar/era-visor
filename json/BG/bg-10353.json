@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 43.14222,
+ "lng": 23.7149,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Mezdra Sur»), buscado en OSM por nombre: Мездра (station)",
+ "geo_lugar": "Mezdra Sur"
 }

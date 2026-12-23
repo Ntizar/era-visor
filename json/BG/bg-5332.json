@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 42.70992,
+ "lng": 24.17411,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Pirdop»), buscado en OSM por nombre: Пирдоп (station)",
+ "geo_lugar": "Pirdop"
 }

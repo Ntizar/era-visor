@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 42.12609,
+ "lng": 24.63897,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Todor Kableshkov»), buscado en OSM por nombre: Тодор Каблешков (station)",
+ "geo_lugar": "Todor Kableshkov"
 }

@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 43.03934,
+ "lng": 27.29431,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Boryana»), buscado en OSM por nombre: Боряна (halt)",
+ "geo_lugar": "Boryana"
 }

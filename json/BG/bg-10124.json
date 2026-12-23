@@ -42,5 +42,10 @@
  "url_fuente": "https://www.era.europa.eu/era-folder/bg-investigations",
  "geo_veredicto": "sin_coords",
  "geo_motivo": "Punto por nombre del lugar (poblacion_osm), no contrastado con la red del país",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 42.60127,
+ "lng": 23.03065,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Pernik»), buscado en OSM por nombre: Перник (station)",
+ "geo_lugar": "Pernik"
 }

@@ -3,10 +3,204 @@
  "fuente_vias": "overpass_railway_rail",
  "stats": {
   "objetivo": 56,
-  "sin_geo:sin_pk": 19,
-  "sin_geo:extremos_fuera_de_gacetilla": 34,
+  "resuelto_estacion_osm_alta": 4,
+  "resuelto_extremos_bloque_baja": 11,
+  "sin_geo:sin_pk": 16,
+  "resuelto_via_pk_osm_media": 1,
+  "sin_geo:pk_fuera_de_rango": 3,
   "sin_geo:extremos_degenerados": 1,
-  "sin_geo:sin_extremos": 2
+  "resuelto_via_pk_osm_baja": 1,
+  "resuelto_via_pk_osm_alta": 4,
+  "sin_geo:extremos_fuera_de_gacetilla": 11,
+  "sin_geo:sin_extremos": 1,
+  "sin_geo:ancla_inconsistente": 1,
+  "resuelto_via_pk_aprox_baja": 1,
+  "resuelto_via_pk_aprox_alta": 1
  },
- "resueltos": []
+ "resueltos": [
+  {
+   "id": "bg-10063",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 42.48567,
+   "lng": 26.01615,
+   "nota": "accidente dentro de la estación Нова Загора (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "bg-10064",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 42.70885,
+   "lng": 27.16506,
+   "nota": "pk 254.2 km no encaja en el tramo Chernograd–Aytos (13.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-10089",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 43.678,
+   "lng": 26.31475,
+   "nota": "pk 38.504 km no encaja en el tramo Vetovo–Senovo (11.3 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-10123",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 42.68833,
+   "lng": 25.2551,
+   "nota": "pk 260.302 km no encaja en el tramo Sliven–Pirdop (176.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-10235",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 43.45962,
+   "lng": 23.35827,
+   "nota": "pk 127.123 km en la línea Mezdra–Vidin (179.2 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "bg-10381",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 42.5775,
+   "lng": 24.80167,
+   "nota": "pk 45.561 km en la línea Filipovo–Karlovo (52.0 km de vía); dirección A (primer extremo); ancla Баня a 5.4 km; proyección a la vía a 0.58 km"
+  },
+  {
+   "id": "bg-10472",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 42.7485,
+   "lng": 23.32724,
+   "nota": "pk 0.32 km en la línea estaciones PIP 4 – Iliyantsi, pk 0+320, curva a izquierda con radio de 250 m–pendiente del 4‰ en bajada (6.6 km de vía); dirección A (primer extremo); ancla Илиянци a 0.3 km; proyección a la vía a 0.12 km"
+  },
+  {
+   "id": "bg-10485",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 42.53551,
+   "lng": 25.57531,
+   "nota": "pk 226.9 km no encaja en el tramo Zmeyovo–Tulovo (8.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-10561",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 43.35532,
+   "lng": 24.29854,
+   "nota": "pk 164.769 km no encaja en el tramo estaciones Telish–Gorni Dabnik (9.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-10562",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 42.71492,
+   "lng": 24.29311,
+   "nota": "pk 98.349 km no encaja en el tramo Koprivshtitsa–Anton (8.1 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-2062",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 43.27163,
+   "lng": 26.94376,
+   "nota": "accidente dentro de la estación Шумен (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "bg-3997",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 42.36371,
+   "lng": 25.59954,
+   "nota": "pk 102 km no encaja en el tramo Kaloyanovets–Stara Zagora (12.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-5073",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 42.70885,
+   "lng": 27.16506,
+   "nota": "pk 254 km no encaja en el tramo Aytos–Chernograd (13.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-5161",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 42.75668,
+   "lng": 23.22294,
+   "nota": "pk 14.055 km en la línea Voluyak–Hrabarsko (16.0 km de vía); dirección B (segundo extremo); ancla Волуяк a 1.9 km; proyección a la vía a 0.44 km"
+  },
+  {
+   "id": "bg-5167",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 42.6954,
+   "lng": 27.03062,
+   "nota": "pk 240.53 km no encaja en el tramo Chernograd–Karnobat (10.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-6054",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 42.26191,
+   "lng": 23.93922,
+   "nota": "pk 78.2 km no encaja en el tramo Belovo–Kostenets (16.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-6110",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 43.31165,
+   "lng": 27.16708,
+   "nota": "accidente dentro de la estación Каспичан (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "bg-934",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 43.24364,
+   "lng": 23.50977,
+   "nota": "pk 21.294 km no encaja en el tramo Vratsa–Beli Izvor (11.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "bg-md-bg-10081-30602",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 42.70554,
+   "lng": 23.63221,
+   "nota": "accidente dentro de la estación Столник (el pk 31.776 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "bg-md-bg-10275-final-report-30592-1",
+   "metodo": "via_pk_aprox",
+   "confianza": "baja",
+   "lat": 42.77319,
+   "lng": 23.55865,
+   "nota": "pk 19.041 km en la línea Iliantsi–Ferry de Varna (376.4 km de vía); dirección A (primer extremo); ancla Яна a 5.3 km"
+  },
+  {
+   "id": "bg-md-bg-10523-final-report-46660-eng",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 42.26808,
+   "lng": 25.91961,
+   "nota": "pk 28.197 km en la línea Simeonovgrad–Nova Zagora (53.1 km de vía); dirección A (primer extremo); ancla Раднево a 2.5 km; proyección a la vía a 1.37 km"
+  },
+  {
+   "id": "bg-md-bg-6127-okon-doklad-19205-eng",
+   "metodo": "via_pk_osm",
+   "confianza": "alta",
+   "lat": 42.08715,
+   "lng": 24.82817,
+   "nota": "pk 8.83 km en la línea nº 19 Krumovo–Asenovgrad (10.5 km de vía); dirección B (segundo extremo); ancla Крумово a 1.0 km; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "bg-md-final-report-nib-bg-sprm-kmz-svch",
+   "metodo": "via_pk_aprox",
+   "confianza": "alta",
+   "lat": 42.7389,
+   "lng": 23.472,
+   "nota": "pk 11.949 km en la línea Iliyantsi–Karlovo (121.5 km de vía); dirección A (primer extremo); ancla Кремиковци a 1.8 km"
+  }
+ ]
 }
