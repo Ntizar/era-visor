@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 58.07224,
+ "lng": 11.82405,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Stenungsund»), buscado en OSM por nombre: Stenungsund (station)",
+ "geo_lugar": "Stenungsund"
 }

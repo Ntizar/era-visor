@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.20616,
+ "lng": 6.83274,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Am Hackenbruch»), buscado en OSM por nombre: Am Hackenbruch (stop)",
+ "geo_lugar": "Am Hackenbruch"
 }

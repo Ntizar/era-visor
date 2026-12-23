@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 65.01925,
+ "lng": 13.2624,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Bjørnstad»), buscado en OSM por nombre: Bjørnstad (farm)",
+ "geo_lugar": "Bjørnstad"
 }

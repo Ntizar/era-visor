@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.65585,
+ "lng": 1.42063,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Sant Guim de Freixenet»), buscado en OSM por nombre: Sant Guim de Freixenet (halt)",
+ "geo_lugar": "Sant Guim de Freixenet"
 }

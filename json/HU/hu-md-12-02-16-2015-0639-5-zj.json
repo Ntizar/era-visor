@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.63061,
+ "lng": 18.05081,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Nagyigmánd-Bábolna»), buscado en OSM por nombre: Nagyigmánd-Bábolna (station)",
+ "geo_lugar": "Nagyigmánd-Bábolna"
 }

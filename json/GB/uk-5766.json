@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.09195,
+ "lng": 1.10178,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Dollands Moor»), buscado en OSM por nombre: Dollands Moor Freight Yard (yard)",
+ "geo_lugar": "Dollands Moor"
 }

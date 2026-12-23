@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 49.06483,
+ "lng": 4.04355,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Paso a nivel n.º 2 de Avenay-Val d'Or»), buscado en OSM por nombre: Avenay-Val-d'Or (halt)",
+ "geo_lugar": "Paso a nivel n.º 2 de Avenay-Val d'Or"
 }

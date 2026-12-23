@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 55.65977,
+ "lng": 12.49905,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Vigerslev»), buscado en OSM por nombre: Vigerslev Allé (halt)",
+ "geo_lugar": "Vigerslev"
 }

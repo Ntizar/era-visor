@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 59.31145,
+ "lng": 9.41727,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Valeseter»), buscado en OSM por nombre: Valeseter (locality)",
+ "geo_lugar": "Valeseter"
 }

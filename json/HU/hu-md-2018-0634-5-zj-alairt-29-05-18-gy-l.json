@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.40311,
+ "lng": 19.18746,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Pestszentimre»), buscado en OSM por nombre: Pestszentimre (station)",
+ "geo_lugar": "Pestszentimre"
 }

@@ -41,5 +41,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 57.44317,
+ "lng": 13.59564,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Hestra»), buscado en OSM por nombre: Hestra (station)",
+ "geo_lugar": "Hestra"
 }

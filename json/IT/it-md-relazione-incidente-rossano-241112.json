@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 39.60756,
+ "lng": 16.70735,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Toscano»), buscado en OSM por nombre: Toscano (halt)",
+ "geo_lugar": "Toscano"
 }

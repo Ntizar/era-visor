@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.3408,
+ "lng": 16.58035,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Lukácsháza»), buscado en OSM por nombre: Lukácsháza (halt)",
+ "geo_lugar": "Lukácsháza"
 }

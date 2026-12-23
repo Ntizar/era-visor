@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.18656,
+ "lng": 24.95908,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («puerto de Sörnäinen»), buscado en OSM por nombre: Sörnäinen (station)",
+ "geo_lugar": "puerto de Sörnäinen"
 }

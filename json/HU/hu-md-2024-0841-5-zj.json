@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.13938,
+ "lng": 18.76182,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Pusztaszabolcs»), buscado en OSM por nombre: Pusztaszabolcs (station)",
+ "geo_lugar": "Pusztaszabolcs"
 }

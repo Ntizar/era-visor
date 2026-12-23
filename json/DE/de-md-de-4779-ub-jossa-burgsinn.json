@@ -35,5 +35,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.2328,
+ "lng": 9.60383,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Jossa»), buscado en OSM por nombre: Jossa (station)",
+ "geo_lugar": "Jossa"
 }

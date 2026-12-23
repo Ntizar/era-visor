@@ -35,5 +35,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 59.83704,
+ "lng": 10.84457,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Sørli»), buscado en OSM por nombre: Sørli (farm)",
+ "geo_lugar": "Sørli"
 }

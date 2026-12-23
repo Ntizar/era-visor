@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 45.64979,
+ "lng": 4.83829,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Sibelin»), buscado en OSM por nombre: Sibelin (yard)",
+ "geo_lugar": "Sibelin"
 }

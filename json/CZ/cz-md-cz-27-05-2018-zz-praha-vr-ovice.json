@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.06468,
+ "lng": 14.4469,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Praha-Vršovice seřaďovací nádraží»), buscado en OSM por nombre: Praha-Vršovice (station)",
+ "geo_lugar": "Praha-Vršovice seřaďovací nádraží"
 }

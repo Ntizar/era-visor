@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.39157,
+ "lng": -3.3194,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Porthkerry»), buscado en OSM por nombre: Porthkerry (hamlet)",
+ "geo_lugar": "Porthkerry"
 }

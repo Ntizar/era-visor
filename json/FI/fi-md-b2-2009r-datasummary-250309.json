@@ -31,5 +31,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.56881,
+ "lng": 24.76394,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Herunen»), buscado en OSM por nombre: Herunen (village)",
+ "geo_lugar": "Herunen"
 }

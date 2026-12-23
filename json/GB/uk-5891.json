@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.37931,
+ "lng": -2.39943,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Twerton»), buscado en OSM por nombre: Twerton (suburb)",
+ "geo_lugar": "Twerton"
 }

@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 39.72251,
+ "lng": -3.49698,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Tembleque»), buscado en OSM por nombre: Tembleque (station)",
+ "geo_lugar": "Tembleque"
 }

@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.27037,
+ "lng": 14.3195,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Linz Vbf Ost»), buscado en OSM por nombre: Linz Vbf-Ost Reihungsgr (yard)",
+ "geo_lugar": "Linz Vbf Ost"
 }

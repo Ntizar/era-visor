@@ -41,5 +41,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 53.67169,
+ "lng": -0.33407,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Butterswood»), buscado en OSM por nombre: Butterswood LC (crossing)",
+ "geo_lugar": "Butterswood"
 }

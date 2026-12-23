@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.42522,
+ "lng": 19.04138,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Budafok»), buscado en OSM por nombre: Budafok (stop)",
+ "geo_lugar": "Budafok"
 }

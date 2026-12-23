@@ -34,5 +34,10 @@
  "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
  "geo_veredicto": "sin_coords",
  "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.09955,
+ "lng": 20.80997,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Tiszai pályaudvar»), buscado en OSM por nombre: Tiszai pályaudvar (tram_stop)",
+ "geo_lugar": "Tiszai pályaudvar"
 }

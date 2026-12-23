@@ -31,5 +31,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 61.30623,
+ "lng": 26.84662,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Kinni»), buscado en OSM por nombre: Kinni (site)",
+ "geo_lugar": "Kinni"
 }

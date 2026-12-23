@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 64.54014,
+ "lng": 29.94882,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Vartius»), buscado en OSM por nombre: Vartius (yard)",
+ "geo_lugar": "Vartius"
 }

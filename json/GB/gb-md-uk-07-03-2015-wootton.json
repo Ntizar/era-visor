@@ -41,5 +41,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.71815,
+ "lng": -1.24053,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Wootton Bassett Junction»), buscado en OSM por nombre: Wootton (station)",
+ "geo_lugar": "Wootton Bassett Junction"
 }

@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 66.39968,
+ "lng": 14.69977,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Ørtfjell»), buscado en OSM por nombre: Ørtfjell (service_station)",
+ "geo_lugar": "Ørtfjell"
 }

@@ -42,5 +42,10 @@
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
  "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 53.47807,
+ "lng": -2.24309,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («St Peter's Square»), buscado en OSM por nombre: St Peter's Square (tram_stop)",
+ "geo_lugar": "St Peter's Square"
 }

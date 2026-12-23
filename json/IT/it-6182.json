@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 45.19227,
+ "lng": 9.54646,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Livraga»), buscado en OSM por nombre: Livraga (village)",
+ "geo_lugar": "Livraga"
 }

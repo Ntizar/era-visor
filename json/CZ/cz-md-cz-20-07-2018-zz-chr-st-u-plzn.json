@@ -35,5 +35,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 49.74333,
+ "lng": 13.38826,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Plzeň hlavní nádraží»), buscado en OSM por nombre: Plzeň hlavní nádraží (station)",
+ "geo_lugar": "Plzeň hlavní nádraží"
 }

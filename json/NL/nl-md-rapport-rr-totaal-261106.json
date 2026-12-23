@@ -45,5 +45,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 52.06988,
+ "lng": 4.39299,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Forepark»), buscado en OSM por nombre: Forepark (station)",
+ "geo_lugar": "Forepark"
 }

@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 53.52094,
+ "lng": -6.14311,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Rush and Lusk»), buscado en OSM por nombre: Rush & Lusk (station)",
+ "geo_lugar": "Rush and Lusk"
 }

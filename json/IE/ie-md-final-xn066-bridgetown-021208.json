@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 52.23133,
+ "lng": -6.55279,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Bridgetown»), buscado en OSM por nombre: Bridgetown (village)",
+ "geo_lugar": "Bridgetown"
 }

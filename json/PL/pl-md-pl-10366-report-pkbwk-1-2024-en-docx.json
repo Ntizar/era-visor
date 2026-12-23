@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 53.41331,
+ "lng": 14.5658,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Szczecin Port Centralny SPA»), buscado en OSM por nombre: Szczecin Port Centralny (station)",
+ "geo_lugar": "Szczecin Port Centralny SPA"
 }

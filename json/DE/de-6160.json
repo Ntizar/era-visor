@@ -35,5 +35,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.3439,
+ "lng": 12.47767,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Leipzig-Engelsdorf»), buscado en OSM por nombre: Leipzig-Engelsdorf (stop)",
+ "geo_lugar": "Leipzig-Engelsdorf"
 }

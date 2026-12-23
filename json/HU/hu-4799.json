@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.51072,
+ "lng": 19.05748,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Budapest-Nyugati pályaudvar»), buscado en OSM por nombre: Budapest-Nyugati (station)",
+ "geo_lugar": "Budapest-Nyugati pályaudvar"
 }

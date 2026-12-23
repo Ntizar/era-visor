@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.32197,
+ "lng": 11.66165,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Neufahrn (Ndb.)»), buscado en OSM por nombre: Neufahrn (bei Freising) (stop)",
+ "geo_lugar": "Neufahrn (Ndb.)"
 }

@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 49.98563,
+ "lng": 14.36382,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Praha Radotín»), buscado en OSM por nombre: Praha-Radotín (station)",
+ "geo_lugar": "Praha Radotín"
 }

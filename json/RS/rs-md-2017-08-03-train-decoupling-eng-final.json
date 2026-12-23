@@ -42,5 +42,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 44.82003,
+ "lng": 20.49037,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Pančevački Most»), buscado en OSM por nombre: Панчевачки мост (halt)",
+ "geo_lugar": "Pančevački Most"
 }

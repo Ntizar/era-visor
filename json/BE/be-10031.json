@@ -35,5 +35,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/be-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.83023,
+ "lng": 4.37953,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Germoir»), buscado en OSM por nombre: Germoir - Mouterij (halt)",
+ "geo_lugar": "Germoir"
 }

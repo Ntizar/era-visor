@@ -48,5 +48,10 @@
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
  "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 55.93239,
+ "lng": -3.2752,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Saughton»), buscado en OSM por nombre: Saughton (tram_stop)",
+ "geo_lugar": "Saughton"
 }

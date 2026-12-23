@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.47543,
+ "lng": 19.06956,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Haller / Soroksári út»), buscado en OSM por nombre: Haller utca / Soroksári út (platform)",
+ "geo_lugar": "Haller / Soroksári út"
 }

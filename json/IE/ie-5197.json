@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.90163,
+ "lng": -8.45822,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Kent»), buscado en OSM por nombre: Cork Kent (station)",
+ "geo_lugar": "Kent"
 }

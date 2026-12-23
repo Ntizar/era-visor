@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.76098,
+ "lng": 7.56836,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Müllheim (Baden) – Schliengen»), buscado en OSM por nombre: Schliengen (station)",
+ "geo_lugar": "Müllheim (Baden) – Schliengen"
 }

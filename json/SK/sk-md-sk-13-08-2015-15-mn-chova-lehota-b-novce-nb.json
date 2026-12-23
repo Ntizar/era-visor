@@ -41,5 +41,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.74809,
+ "lng": 18.19752,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Ruskovce»), buscado en OSM por nombre: Ruskovce (station)",
+ "geo_lugar": "Ruskovce"
 }

@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.94278,
+ "lng": 6.95907,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Köln Hbf»), buscado en OSM por nombre: Köln Hauptbahnhof (station)",
+ "geo_lugar": "Köln Hbf"
 }

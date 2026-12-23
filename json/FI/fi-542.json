@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.90774,
+ "lng": 24.66748,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Konttila»), buscado en OSM por nombre: Konttila (village)",
+ "geo_lugar": "Konttila"
 }

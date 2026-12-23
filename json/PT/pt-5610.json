@@ -35,5 +35,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.18645,
+ "lng": -8.69616,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Leixões»), buscado en OSM por nombre: Leixões (neighbourhood)",
+ "geo_lugar": "Leixões"
 }

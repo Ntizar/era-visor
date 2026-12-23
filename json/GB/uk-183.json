@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 55.36376,
+ "lng": -4.50432,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Patna»), buscado en OSM por nombre: Patna (village)",
+ "geo_lugar": "Patna"
 }

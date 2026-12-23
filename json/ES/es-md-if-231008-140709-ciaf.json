@@ -42,5 +42,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 40.62638,
+ "lng": -4.00815,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Villalba de Guadarrama»), buscado en OSM por nombre: Villalba de Guadarrama (station)",
+ "geo_lugar": "Villalba de Guadarrama"
 }

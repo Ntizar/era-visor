@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 61.47445,
+ "lng": 23.33911,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Siuro»), buscado en OSM por nombre: Siuro (site)",
+ "geo_lugar": "Siuro"
 }

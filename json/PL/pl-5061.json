@@ -41,5 +41,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 52.78001,
+ "lng": 18.1807,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Dziarnowo»), buscado en OSM por nombre: Dziarnowo (village)",
+ "geo_lugar": "Dziarnowo"
 }

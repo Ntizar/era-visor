@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 52.47221,
+ "lng": -1.87766,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Bordesley Junction»), buscado en OSM por nombre: Bordesley (station)",
+ "geo_lugar": "Bordesley Junction"
 }

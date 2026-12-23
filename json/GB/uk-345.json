@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 52.79108,
+ "lng": 1.2553,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Bratts Blackhouse No 1»), buscado en OSM por nombre: 1 (stop)",
+ "geo_lugar": "Bratts Blackhouse No 1"
 }

@@ -31,5 +31,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.1721,
+ "lng": 24.94125,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Helsinki»), buscado en OSM por nombre: Helsinki (station)",
+ "geo_lugar": "Helsinki"
 }

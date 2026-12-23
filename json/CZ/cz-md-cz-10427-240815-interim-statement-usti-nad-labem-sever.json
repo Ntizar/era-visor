@@ -31,5 +31,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.65943,
+ "lng": 14.04452,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Ústí nad Labem hlavní nádraží»), buscado en OSM por nombre: Ústí nad Labem hlavní nádraží (station)",
+ "geo_lugar": "Ústí nad Labem hlavní nádraží"
 }

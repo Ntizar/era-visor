@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 55.94538,
+ "lng": 9.95651,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Hovedgård»), buscado en OSM por nombre: Hovedgård (village)",
+ "geo_lugar": "Hovedgård"
 }

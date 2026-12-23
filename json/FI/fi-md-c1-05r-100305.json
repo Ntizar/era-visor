@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.45468,
+ "lng": 21.65162,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Mäntyluoto»), buscado en OSM por nombre: Mäntyluoto (islet)",
+ "geo_lugar": "Mäntyluoto"
 }

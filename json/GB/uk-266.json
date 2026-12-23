@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 58.10309,
+ "lng": -6.415,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Cromore»), buscado en OSM por nombre: Crò Mòr (village)",
+ "geo_lugar": "Cromore"
 }

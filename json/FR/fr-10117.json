@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.132,
+ "lng": 3.91391,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Saint-Hilaire-au-Temple»), buscado en OSM por nombre: Saint-Hilaire (station)",
+ "geo_lugar": "Saint-Hilaire-au-Temple"
 }

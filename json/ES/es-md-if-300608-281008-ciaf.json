@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 42.6908,
+ "lng": -2.94114,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Miranda de Ebro»), buscado en OSM por nombre: Miranda de Ebro (station)",
+ "geo_lugar": "Miranda de Ebro"
 }

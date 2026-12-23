@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 61.26503,
+ "lng": 22.63734,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Kulmala»), buscado en OSM por nombre: Kulmala (isolated_dwelling)",
+ "geo_lugar": "Kulmala"
 }

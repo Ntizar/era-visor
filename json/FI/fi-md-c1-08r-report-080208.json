@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.56051,
+ "lng": 22.29955,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Heikkilä»), buscado en OSM por nombre: Heikkilä (farm)",
+ "geo_lugar": "Heikkilä"
 }

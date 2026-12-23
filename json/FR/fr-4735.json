@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.84483,
+ "lng": 2.37425,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Paris-Gare-de-Lyon»), buscado en OSM por nombre: Paris Gare de Lyon (stop)",
+ "geo_lugar": "Paris-Gare-de-Lyon"
 }

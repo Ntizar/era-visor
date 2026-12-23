@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 53.83386,
+ "lng": -3.05508,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Gynn Square»), buscado en OSM por nombre: Gynn Square (tram_stop)",
+ "geo_lugar": "Gynn Square"
 }

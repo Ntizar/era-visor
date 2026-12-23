@@ -31,5 +31,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/lt-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 54.59437,
+ "lng": 25.21616,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Vaidotai»), buscado en OSM por nombre: Vaidotai (yard)",
+ "geo_lugar": "Vaidotai"
 }

@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.46592,
+ "lng": 19.07747,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Közvágóhíd»), buscado en OSM por nombre: Közvágóhíd (station)",
+ "geo_lugar": "Közvágóhíd"
 }

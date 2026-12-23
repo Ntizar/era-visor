@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.74235,
+ "lng": 15.67043,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Paso a nivel de la carretera L1186 entre Hötzelsdorf-Geras e Irnfritz»), buscado en OSM por nombre: Hötzelsdorf-Geras (station)",
+ "geo_lugar": "Paso a nivel de la carretera L1186 entre Hötzelsdorf-Geras e Irnfritz"
 }

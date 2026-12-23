@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 46.22146,
+ "lng": 18.66293,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Mórágy-Alsónána»), buscado en OSM por nombre: Mórágy-Alsónána (halt)",
+ "geo_lugar": "Mórágy-Alsónána"
 }

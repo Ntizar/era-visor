@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 39.46691,
+ "lng": -0.37719,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Valencia Nord»), buscado en OSM por nombre: València - Estació del Nord (station)",
+ "geo_lugar": "Valencia Nord"
 }

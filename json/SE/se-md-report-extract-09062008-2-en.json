@@ -42,5 +42,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 57.6332,
+ "lng": 13.16168,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Hillared»), buscado en OSM por nombre: Hillared (village)",
+ "geo_lugar": "Hillared"
 }

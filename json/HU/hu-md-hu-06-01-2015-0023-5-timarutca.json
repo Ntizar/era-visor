@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.53439,
+ "lng": 19.04507,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Tímár u.»), buscado en OSM por nombre: Tímár utca (stop)",
+ "geo_lugar": "Tímár u."
 }

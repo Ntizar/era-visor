@@ -35,5 +35,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 53.48984,
+ "lng": 10.20658,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Hamburg-Bergedorf»), buscado en OSM por nombre: Hamburg-Bergedorf (station)",
+ "geo_lugar": "Hamburg-Bergedorf"
 }

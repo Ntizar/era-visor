@@ -31,5 +31,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 63.83466,
+ "lng": 23.13154,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Kokkola Matkaneva»), buscado en OSM por nombre: Kokkola (station)",
+ "geo_lugar": "Kokkola Matkaneva"
 }

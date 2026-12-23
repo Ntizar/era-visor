@@ -1,0 +1,96 @@
+{
+ "cc": "NO",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 111,
+  "objetivo": 57,
+  "sin_geo:sin_pk": 40,
+  "sin_geo:extremos_fuera_de_gacetilla": 4,
+  "sin_geo:sin_extremos": 1,
+  "resuelto_extremos_bloque_baja": 9,
+  "sin_geo:linea_tranvria_metro": 2,
+  "resuelto_estacion_osm_alta": 1
+ },
+ "resueltos": [
+  {
+   "id": "no-2511",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 61.67359,
+   "lng": 9.62138,
+   "nota": "pk 281.5 km no encaja en el tramo Kvam–Sjoa (8.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "no-4728",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 60.5314,
+   "lng": 7.78108,
+   "nota": "pk 285.28 km no encaja en el tramo Tunga–Haugastøl (10.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "no-5955",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 60.4542,
+   "lng": 9.36067,
+   "nota": "pk 157.95 km no encaja en el tramo Bergheim–Flå (13.3 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "no-md-2007-10-dover-dombas-260706",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 62.02668,
+   "lng": 9.19128,
+   "nota": "pk 339.7 km no encaja en el tramo Dovre–Dombås (11.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "no-md-2010-01-stryken-120209",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 60.16552,
+   "lng": 10.72024,
+   "nota": "accidente dentro de la estación Stryken (sin pk utilizable); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "no-md-2010-03-gjovikbanen-150709",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 60.75962,
+   "lng": 10.65402,
+   "nota": "pk 122.48 km no encaja en el tramo Gjøvik–Raufoss (9.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "no-md-2013-02-nykirke-150212",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 59.44067,
+   "lng": 10.3608,
+   "nota": "pk 92.14 km no encaja en el tramo Skoppum–Holmestrand (12.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "no-md-2013-02-nykirke-eng-150212",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 59.44067,
+   "lng": 10.3608,
+   "nota": "pk 92.14 km no encaja en el tramo Skoppum–Holmestrand (12.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "no-md-storekleven-210207",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 60.70154,
+   "lng": 7.18758,
+   "nota": "pk 328.5 km no encaja en el tramo estaciones Myrdal–Hallingskeid (10.3 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "no-md-vestfoldbanen-310805",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 59.25115,
+   "lng": 10.31672,
+   "nota": "pk 124.115 km no encaja en el tramo Sem–Stokke (6.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  }
+ ]
+}

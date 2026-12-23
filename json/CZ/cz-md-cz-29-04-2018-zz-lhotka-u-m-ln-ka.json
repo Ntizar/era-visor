@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.38207,
+ "lng": 14.54178,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Lhotka u Mělníka»), buscado en OSM por nombre: Lhotka u Mělníka (station)",
+ "geo_lugar": "Lhotka u Mělníka"
 }

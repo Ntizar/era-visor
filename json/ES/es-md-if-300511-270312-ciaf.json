@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.34636,
+ "lng": -1.63842,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Calatayud»), buscado en OSM por nombre: Calatayud (station)",
+ "geo_lugar": "Calatayud"
 }

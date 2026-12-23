@@ -46,5 +46,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 52.52624,
+ "lng": -0.93089,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («East Langton»), buscado en OSM por nombre: East Langton (village)",
+ "geo_lugar": "East Langton"
 }

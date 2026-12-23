@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.19365,
+ "lng": 16.37044,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Taubstummengasse»), buscado en OSM por nombre: Taubstummengasse (station)",
+ "geo_lugar": "Taubstummengasse"
 }

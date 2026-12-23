@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 46.25175,
+ "lng": 20.14488,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Dugonics tér»), buscado en OSM por nombre: Dugonics tér (Tisza Lajos körút) (tram_stop)",
+ "geo_lugar": "Dugonics tér"
 }

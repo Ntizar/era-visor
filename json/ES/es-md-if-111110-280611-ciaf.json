@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 39.2842,
+ "lng": -0.42999,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Benifaió»), buscado en OSM por nombre: Benifaió - Almussafes (station)",
+ "geo_lugar": "Benifaió"
 }

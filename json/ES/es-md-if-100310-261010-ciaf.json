@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 42.45757,
+ "lng": -2.44082,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Logroño»), buscado en OSM por nombre: Logroño (station)",
+ "geo_lugar": "Logroño"
 }

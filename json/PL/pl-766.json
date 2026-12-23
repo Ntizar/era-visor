@@ -47,5 +47,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/pl-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.44528,
+ "lng": 17.49528,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Będzin»), buscado en OSM por nombre: Będzin (hamlet)",
+ "geo_lugar": "Będzin"
 }

@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.73608,
+ "lng": 24.78124,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Riihimäki»), buscado en OSM por nombre: Riihimäki (station)",
+ "geo_lugar": "Riihimäki"
 }

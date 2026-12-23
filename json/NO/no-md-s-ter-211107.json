@@ -39,5 +39,10 @@
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
  "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 59.86139,
+ "lng": 10.79862,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Sæter»), buscado en OSM por nombre: Sæter (tram_stop)",
+ "geo_lugar": "Sæter"
 }

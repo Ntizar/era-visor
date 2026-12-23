@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/it-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 45.42909,
+ "lng": 9.25632,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Túnel de San Donato»), buscado en OSM por nombre: San Donato (station)",
+ "geo_lugar": "Túnel de San Donato"
 }

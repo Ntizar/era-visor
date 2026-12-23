@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 53.42049,
+ "lng": -6.71206,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Ferns Lock»), buscado en OSM por nombre: Ferrans Lock (locality)",
+ "geo_lugar": "Ferns Lock"
 }

@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.49923,
+ "lng": 19.08259,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Festetics Gy. u.»), buscado en OSM por nombre: Keleti pályaudvar M (tram_stop)",
+ "geo_lugar": "Festetics Gy. u."
 }

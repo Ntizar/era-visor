@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.54148,
+ "lng": -0.15693,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Primrose Hill»), buscado en OSM por nombre: Primrose Hill (quarter)",
+ "geo_lugar": "Primrose Hill"
 }

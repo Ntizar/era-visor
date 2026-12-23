@@ -42,5 +42,10 @@
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
  "geo_motivo": "Punto por nombre del lugar (estacion_osm), no contrastado con la red del país",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 53.46516,
+ "lng": -2.27801,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Pomona»), buscado en OSM por nombre: Pomona (tram_stop)",
+ "geo_lugar": "Pomona"
 }

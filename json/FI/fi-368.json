@@ -41,5 +41,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/fi-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.91752,
+ "lng": 23.21489,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Korpi»), buscado en OSM por nombre: Korpi (village)",
+ "geo_lugar": "Korpi"
 }

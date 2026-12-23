@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 52.68866,
+ "lng": 13.28869,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Birkenwerder»), buscado en OSM por nombre: Birkenwerder (station)",
+ "geo_lugar": "Birkenwerder"
 }

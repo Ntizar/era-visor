@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 39.53163,
+ "lng": -9.08571,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Famalicão da Nazaré»), buscado en OSM por nombre: Famalicão da Nazaré (halt)",
+ "geo_lugar": "Famalicão da Nazaré"
 }

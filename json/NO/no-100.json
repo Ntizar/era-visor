@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 63.2361,
+ "lng": 10.23563,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Molykkja»), buscado en OSM por nombre: Molykkja (farm)",
+ "geo_lugar": "Molykkja"
 }

@@ -35,5 +35,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 46.00291,
+ "lng": 14.41455,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Vnanje Gorice»), buscado en OSM por nombre: Vnanje Gorice (village)",
+ "geo_lugar": "Vnanje Gorice"
 }

@@ -42,5 +42,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/se-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 63.05621,
+ "lng": 16.77632,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Fångsjöbacken»), buscado en OSM por nombre: Fångsjöbacken (hamlet)",
+ "geo_lugar": "Fångsjöbacken"
 }

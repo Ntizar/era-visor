@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 66.1878,
+ "lng": 13.79195,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Finneidfjord»), buscado en OSM por nombre: Finneidfjord (village)",
+ "geo_lugar": "Finneidfjord"
 }

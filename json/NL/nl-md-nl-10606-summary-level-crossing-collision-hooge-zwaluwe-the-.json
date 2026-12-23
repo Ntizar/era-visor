@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.26653,
+ "lng": 3.41304,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Zanddijk»), buscado en OSM por nombre: Heille (hamlet)",
+ "geo_lugar": "Zanddijk"
 }

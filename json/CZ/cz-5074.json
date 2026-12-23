@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 49.64251,
+ "lng": 17.93887,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («PP Suchdol nad Odrou»), buscado en OSM por nombre: Suchdol nad Odrou (station)",
+ "geo_lugar": "PP Suchdol nad Odrou"
 }

@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 54.35922,
+ "lng": -2.61548,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Grayrigg»), buscado en OSM por nombre: Grayrigg (site)",
+ "geo_lugar": "Grayrigg"
 }

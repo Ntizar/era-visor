@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 43.08701,
+ "lng": -2.31988,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Zumárraga»), buscado en OSM por nombre: Zumarraga (station)",
+ "geo_lugar": "Zumárraga"
 }

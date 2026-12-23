@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 56.15433,
+ "lng": 10.10435,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Brabrand»), buscado en OSM por nombre: Brabrand (site)",
+ "geo_lugar": "Brabrand"
 }

@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 49.05041,
+ "lng": 19.91676,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Východná»), buscado en OSM por nombre: Východná (station)",
+ "geo_lugar": "Východná"
 }

@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 46.14543,
+ "lng": 15.24368,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Marija Gradec»), buscado en OSM por nombre: Marija Gradec (village)",
+ "geo_lugar": "Marija Gradec"
 }

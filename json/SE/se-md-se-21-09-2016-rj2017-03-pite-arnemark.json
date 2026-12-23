@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 65.31347,
+ "lng": 21.49003,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Piteå»), buscado en OSM por nombre: Piteå (town)",
+ "geo_lugar": "Piteå"
 }

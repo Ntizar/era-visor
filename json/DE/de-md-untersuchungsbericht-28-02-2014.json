@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 49.75719,
+ "lng": 11.16992,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Pretzfeld»), buscado en OSM por nombre: Pretzfeld (stop)",
+ "geo_lugar": "Pretzfeld"
 }

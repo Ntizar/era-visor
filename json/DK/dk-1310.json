@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/dk-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 55.39023,
+ "lng": 10.52131,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Marslev»), buscado en OSM por nombre: Marslev (village)",
+ "geo_lugar": "Marslev"
 }

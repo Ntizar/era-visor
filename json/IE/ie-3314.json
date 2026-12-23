@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/ie-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 53.8725,
+ "lng": -9.9275,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Corraun»), buscado en OSM por nombre: An Corrán (hamlet)",
+ "geo_lugar": "Corraun"
 }

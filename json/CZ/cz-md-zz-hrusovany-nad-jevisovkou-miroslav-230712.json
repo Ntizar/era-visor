@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.91217,
+ "lng": 16.36782,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Dolenice»), buscado en OSM por nombre: Dolenice (stop)",
+ "geo_lugar": "Dolenice"
 }

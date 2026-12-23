@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 52.23317,
+ "lng": -8.67049,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Buttevant»), buscado en OSM por nombre: Buttevant (town)",
+ "geo_lugar": "Buttevant"
 }

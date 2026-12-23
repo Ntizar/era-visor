@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.30305,
+ "lng": 2.01035,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Gavá»), buscado en OSM por nombre: Gavà (station)",
+ "geo_lugar": "Gavá"
 }

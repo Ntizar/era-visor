@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/fr-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.9308,
+ "lng": 2.42575,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Le Bourget»), buscado en OSM por nombre: Le Bourget (station)",
+ "geo_lugar": "Le Bourget"
 }

@@ -40,5 +40,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.10983,
+ "lng": 15.10903,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Wieselburg an der Erlauf»), buscado en OSM por nombre: Marbach an der Kleinen Erlauf (village)",
+ "geo_lugar": "Wieselburg an der Erlauf"
 }

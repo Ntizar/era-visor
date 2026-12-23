@@ -45,5 +45,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 54.96851,
+ "lng": -1.61699,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Newcastle Central»), buscado en OSM por nombre: Newcastle Central Station (house)",
+ "geo_lugar": "Newcastle Central"
 }

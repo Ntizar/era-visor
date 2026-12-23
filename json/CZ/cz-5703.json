@@ -33,5 +33,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.07458,
+ "lng": 14.41693,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Karlovo náměstí»), buscado en OSM por nombre: Karlovo náměstí (station)",
+ "geo_lugar": "Karlovo náměstí"
 }

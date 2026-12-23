@@ -43,5 +43,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.26417,
+ "lng": -0.15007,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («túnel de Merstham»), buscado en OSM por nombre: Merstham (station)",
+ "geo_lugar": "túnel de Merstham"
 }

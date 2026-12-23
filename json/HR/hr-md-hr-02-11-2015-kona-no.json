@@ -33,5 +33,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 45.81429,
+ "lng": 15.85933,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Podsused Tvornica»), buscado en OSM por nombre: Podsused Tvornica (yard)",
+ "geo_lugar": "Podsused Tvornica"
 }

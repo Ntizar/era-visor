@@ -42,5 +42,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.54839,
+ "lng": 7.59066,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Basilea SBB»), buscado en OSM por nombre: Bahnhof SBB (tram_stop)",
+ "geo_lugar": "Basilea SBB"
 }

@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 55.3733,
+ "lng": 10.10584,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Bred»), buscado en OSM por nombre: Bred (stop)",
+ "geo_lugar": "Bred"
 }

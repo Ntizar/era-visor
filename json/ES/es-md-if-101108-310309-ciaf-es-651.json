@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 43.28714,
+ "lng": -5.64519,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («El Entrego»), buscado en OSM por nombre: L'Entregu / El Entrego (station)",
+ "geo_lugar": "El Entrego"
 }

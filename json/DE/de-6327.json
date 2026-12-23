@@ -31,5 +31,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/de-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.26276,
+ "lng": 10.95751,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («pk 8,615 línea 5122 tramo Bad Rodach–Coburg»), buscado en OSM por nombre: Coburg (station)",
+ "geo_lugar": "pk 8,615 línea 5122 tramo Bad Rodach–Coburg"
 }

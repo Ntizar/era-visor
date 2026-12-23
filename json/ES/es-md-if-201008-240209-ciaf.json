@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.26407,
+ "lng": -2.17796,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Santa María de Huerta»), buscado en OSM por nombre: Santa María de Huerta (station)",
+ "geo_lugar": "Santa María de Huerta"
 }

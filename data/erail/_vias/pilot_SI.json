@@ -1,0 +1,86 @@
+{
+ "cc": "SI",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 27,
+  "objetivo": 12,
+  "sin_geo:extremos_fuera_de_gacetilla": 2,
+  "resuelto_via_pk_osm_media": 1,
+  "resuelto_extremos_bloque_baja": 8,
+  "sin_geo:sin_pk": 1
+ },
+ "resueltos": [
+  {
+   "id": "si-md-grosuplje-an-final-110309",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 45.67282,
+   "lng": 14.83353,
+   "nota": "pk 3.48 km en la línea Grosuplje–Kočevje (48.5 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "si-md-koncno-porocilo-nesrece-npr-se-bl-1-lekt-oc-060409",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 45.9997,
+   "lng": 15.34843,
+   "nota": "pk 481.84 km no encaja en el tramo Blanca–Sevnica (7.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "si-md-lasko-an-final-150409",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.13924,
+   "lng": 15.21749,
+   "nota": "pk 514.93 km no encaja en el tramo Rimske Toplice–Laško (4.1 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "si-md-si-10872-final-report-med-postajama-ljubljana-vi-marje-in-lj",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.08075,
+   "lng": 14.48264,
+   "nota": "pk 567.774 km no encaja en el tramo Ljubljana Vižmarje–Ljubljana Šiška (5.3 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "si-md-si-10878-final-report-med-postajama-la-ko-in-celje-23-11-201",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.38028,
+   "lng": 15.41362,
+   "nota": "pk 524.125 km no encaja en el tramo Zidani Most–Šentilj d.m., línea principal n.º 30 (75.4 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "si-md-si-10887-final-report-med-postajama-ljubljana-vi-marje-in-lj",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.08075,
+   "lng": 14.48264,
+   "nota": "pk 567.774 km no encaja en el tramo Ljubljana Vižmarje–Ljubljana Šiška (5.3 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "si-md-solkan-an-final-290309",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 46.00665,
+   "lng": 13.62622,
+   "nota": "pk 87.362 km no encaja en el tramo Nova Gorica–Anhovo (11.5 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "si-md-vnanje-gorice-lekt-oc-050909",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 45.99338,
+   "lng": 14.41118,
+   "nota": "pk 575.46 km no encaja en el tramo Brezovica–Preserje (6.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "si-md-vnanje-gorice-raiway-accident-zadnja-100610",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 45.99338,
+   "lng": 14.41118,
+   "nota": "pk 575.46 km no encaja en el tramo Brezovica–Preserje (6.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  }
+ ]
+}

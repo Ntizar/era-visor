@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.19337,
+ "lng": 15.04601,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Nymburk hl. n.»), buscado en OSM por nombre: Nymburk hlavní nádraží (station)",
+ "geo_lugar": "Nymburk hl. n."
 }

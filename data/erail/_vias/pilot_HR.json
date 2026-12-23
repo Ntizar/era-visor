@@ -1,0 +1,81 @@
+{
+ "cc": "HR",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "ya_resueltos_antes": 70,
+  "objetivo": 35,
+  "resuelto_extremos_bloque_baja": 5,
+  "sin_geo:sin_extremos": 7,
+  "sin_geo:sin_pk": 14,
+  "sin_geo:pk_fuera_de_rango": 2,
+  "resuelto_estacion_osm_alta": 1,
+  "resuelto_via_pk_osm_media": 2,
+  "sin_geo:extremos_fuera_de_gacetilla": 4
+ },
+ "resueltos": [
+  {
+   "id": "hr-10082",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 45.04194,
+   "lng": 13.84638,
+   "nota": "pk 103.821 km no encaja en el tramo Kanfanar–Vodnjan (16.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hr-10214",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 45.28956,
+   "lng": 17.0917,
+   "nota": "pk 294.1 km no encaja en el tramo las estaciones Novska–Okučani (19.7 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hr-md-hr-02-06-2018-kona-no-izvje-e-kutina-docx-za-objavu",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 45.47527,
+   "lng": 16.77373,
+   "nota": "accidente dentro de la estación Kutina (el pk 24.767 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "hr-md-hr-10297-web-kona-no-izvje-e-nesre-a-cp-milja-01-08-2022",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 45.37374,
+   "lng": 14.77775,
+   "nota": "pk 634.777 km no encaja en el tramo estaciones Škrljevo–Moravice (38.9 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hr-md-hr-10611-final-report-kona-no-izvje-e-ozbiljna-nesre-a-iskli",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 45.48328,
+   "lng": 15.54045,
+   "nota": "pk 477.75 km no encaja en el tramo Karlovac–Mrzlo Polje (3.8 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hr-md-hr-11-09-2014-labin",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 45.1217,
+   "lng": 15.36265,
+   "nota": "pk 301.294 km en la línea M604 Oštarije–Split Predgrađe (318.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "hr-md-hr-11-11-2014-kona-no",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 45.69872,
+   "lng": 15.78382,
+   "nota": "pk 445.15 km no encaja en el tramo Horvati–Zdenčina (6.2 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "hr-md-labin-11-09-2014-ki-web",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 45.1217,
+   "lng": 15.36265,
+   "nota": "pk 301.294 km en la línea M604 Oštarije–Split Predgrađe (318.0 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  }
+ ]
+}

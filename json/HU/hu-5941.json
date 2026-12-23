@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.4356,
+ "lng": 19.1096,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Török Flóris u.–Nagysándor József u.»), buscado en OSM por nombre: Török Flóris utca (tram_stop)",
+ "geo_lugar": "Török Flóris u.–Nagysándor József u."
 }

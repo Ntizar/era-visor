@@ -35,5 +35,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 49.18921,
+ "lng": 16.60342,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Hybešova»), buscado en OSM por nombre: Hybešova (tram_stop)",
+ "geo_lugar": "Hybešova"
 }

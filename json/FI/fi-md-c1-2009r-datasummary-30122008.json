@@ -31,5 +31,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.49626,
+ "lng": 25.13382,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Korvensuo–Haarajoki»), buscado en OSM por nombre: Haarajoki (station)",
+ "geo_lugar": "Korvensuo–Haarajoki"
 }

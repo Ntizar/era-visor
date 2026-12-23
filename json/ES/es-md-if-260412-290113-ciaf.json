@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.60333,
+ "lng": -0.88998,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Río Huerva»), buscado en OSM por nombre: Rio Huerva (service_station)",
+ "geo_lugar": "Río Huerva"
 }

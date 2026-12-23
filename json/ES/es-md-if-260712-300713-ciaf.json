@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 40.40597,
+ "lng": -3.68877,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Atocha-Cercanías»), buscado en OSM por nombre: Atocha-Cercanías (station)",
+ "geo_lugar": "Atocha-Cercanías"
 }

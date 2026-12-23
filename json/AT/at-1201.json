@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/at-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.26954,
+ "lng": 11.30948,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Martinswand»), buscado en OSM por nombre: Martinswand (service_station)",
+ "geo_lugar": "Martinswand"
 }

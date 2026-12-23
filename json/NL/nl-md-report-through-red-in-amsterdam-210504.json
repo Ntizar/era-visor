@@ -41,5 +41,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 51.2312,
+ "lng": 4.40497,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Ámsterdam Central»), buscado en OSM por nombre: Amsterdam (tram_stop)",
+ "geo_lugar": "Ámsterdam Central"
 }

@@ -1,0 +1,59 @@
+{
+ "cc": "SK",
+ "fuente_vias": "overpass_railway_rail",
+ "stats": {
+  "objetivo": 16,
+  "resuelto_extremos_bloque_baja": 1,
+  "ya_resueltos_antes": 23,
+  "sin_geo:extremos_fuera_de_gacetilla": 2,
+  "sin_geo:ancla_inconsistente": 4,
+  "sin_geo:pk_fuera_de_rango": 4,
+  "sin_geo:sin_pk": 1,
+  "resuelto_estacion_osm_alta": 1,
+  "resuelto_via_pk_osm_baja": 1,
+  "resuelto_via_pk_aprox_baja": 1,
+  "resuelto_via_pk_osm_media": 1
+ },
+ "resueltos": [
+  {
+   "id": "sk-10234",
+   "metodo": "extremos_bloque",
+   "confianza": "baja",
+   "lat": 49.13337,
+   "lng": 18.72877,
+   "nota": "pk 320.801 km no encaja en el tramo 106 A Kraľovany–Púchov (58.6 km de vía; probable kilometraje absoluto en metros del informe); el texto sitúa el accidente entre ambos extremos → punto medio del tramo"
+  },
+  {
+   "id": "sk-md-final-report-zilina-190712",
+   "metodo": "estacion_osm",
+   "confianza": "alta",
+   "lat": 49.22727,
+   "lng": 18.74693,
+   "nota": "accidente dentro de la estación Žilina (el pk 337.214 km es el de la propia estación); punto = coordenadas de la gacetilla"
+  },
+  {
+   "id": "sk-md-sk-13-08-2015-15-mn-chova-lehota-b-novce-nb",
+   "metodo": "via_pk_osm",
+   "confianza": "baja",
+   "lat": 48.813,
+   "lng": 18.08755,
+   "nota": "pk 19.2764 km en la línea entre estaciones Mníchova Lehota–Bánovce nad Bebravou (19.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; pk recortado al extremo; proyección a la vía a 0.00 km"
+  },
+  {
+   "id": "sk-md-sk-27-08-2014-13-b-novce",
+   "metodo": "via_pk_aprox",
+   "confianza": "baja",
+   "lat": 48.72658,
+   "lng": 18.18366,
+   "nota": "pk 14.796 km en la línea Trenčín–Chynorany (36.0 km de vía); dirección B (segundo extremo); ancla Bánovce nad Bebravou a 5.0 km"
+  },
+  {
+   "id": "sk-md-zlatovce-181012",
+   "metodo": "via_pk_osm",
+   "confianza": "media",
+   "lat": 48.89788,
+   "lng": 18.04138,
+   "nota": "pk 122.464 km en la línea Púchov–Bratislava hl. st (157.3 km de vía); dirección B supuesta (segundo extremo); sin ancla; proyección a la vía a 0.00 km"
+  }
+ ]
+}

@@ -35,5 +35,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/hu-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.41222,
+ "lng": 19.03513,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Budafok-Háros»), buscado en OSM por nombre: Háros (station)",
+ "geo_lugar": "Budafok-Háros"
 }

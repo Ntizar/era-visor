@@ -33,5 +33,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.23854,
+ "lng": 14.31341,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Kralupy nad Vltavou»), buscado en OSM por nombre: Kralupy nad Vltavou (station)",
+ "geo_lugar": "Kralupy nad Vltavou"
 }

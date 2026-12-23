@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 46.31346,
+ "lng": 15.5765,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Poljčane»), buscado en OSM por nombre: Poljčane (station)",
+ "geo_lugar": "Poljčane"
 }

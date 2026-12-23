@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.3632,
+ "lng": 2.08334,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («San Ildefonso»), buscado en OSM por nombre: Sant Ildefons (neighbourhood)",
+ "geo_lugar": "San Ildefonso"
 }

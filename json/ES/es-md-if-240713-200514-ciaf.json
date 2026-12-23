@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 42.86056,
+ "lng": -8.52732,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Angrois»), buscado en OSM por nombre: Angrois (hamlet)",
+ "geo_lugar": "Angrois"
 }

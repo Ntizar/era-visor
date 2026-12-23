@@ -42,5 +42,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 52.3789,
+ "lng": 4.90058,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Ámsterdam Centraal»), buscado en OSM por nombre: Amsterdam Centraal (station)",
+ "geo_lugar": "Ámsterdam Centraal"
 }

@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 53.34115,
+ "lng": -8.07699,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Ballymurray»), buscado en OSM por nombre: Ballymurray (locality)",
+ "geo_lugar": "Ballymurray"
 }

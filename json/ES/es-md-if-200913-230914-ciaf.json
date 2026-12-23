@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.37901,
+ "lng": 2.14,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Barcelona Sants»), buscado en OSM por nombre: Barcelona - Sants (station)",
+ "geo_lugar": "Barcelona Sants"
 }

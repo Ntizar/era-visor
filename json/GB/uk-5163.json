@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 52.98503,
+ "lng": -1.18223,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («David Lane»), buscado en OSM por nombre: David Lane (tram_stop)",
+ "geo_lugar": "David Lane"
 }

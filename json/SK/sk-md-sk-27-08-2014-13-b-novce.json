@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 48.72029,
+ "lng": 18.2513,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Bánovce nad Bebravou – Rybany»), buscado en OSM por nombre: Bánovce nad Bebravou (station)",
+ "geo_lugar": "Bánovce nad Bebravou – Rybany"
 }

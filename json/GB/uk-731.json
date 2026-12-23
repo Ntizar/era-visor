@@ -36,5 +36,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/gb-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 54.87024,
+ "lng": -2.95209,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Cummersdale»), buscado en OSM por nombre: Cummersdale (village)",
+ "geo_lugar": "Cummersdale"
 }

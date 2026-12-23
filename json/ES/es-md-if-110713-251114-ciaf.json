@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.62073,
+ "lng": 0.63304,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Lleida Pirineus»), buscado en OSM por nombre: Lleida-Pirineus (station)",
+ "geo_lugar": "Lleida Pirineus"
 }

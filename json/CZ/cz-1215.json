@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/cz-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 50.57297,
+ "lng": 14.03643,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Prackovice nad Labem»), buscado en OSM por nombre: Prackovice nad Labem (station)",
+ "geo_lugar": "Prackovice nad Labem"
 }

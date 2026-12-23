@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/no-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.83061,
+ "lng": 10.42104,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Heggerusta»), buscado en OSM por nombre: Heggerusta (farm)",
+ "geo_lugar": "Heggerusta"
 }

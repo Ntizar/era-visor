@@ -39,5 +39,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 60.14041,
+ "lng": 23.86838,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Mustio»), buscado en OSM por nombre: Mustio (stop)",
+ "geo_lugar": "Mustio"
 }

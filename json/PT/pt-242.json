@@ -34,5 +34,10 @@
  "url_pdf": null,
  "url_fuente": "https://www.era.europa.eu/era-folder/pt-investigations",
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 40.18636,
+ "lng": -8.58495,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Apeadeiro de Pereira»), buscado en OSM por nombre: Pereira (halt)",
+ "geo_lugar": "Apeadeiro de Pereira"
 }

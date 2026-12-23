@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.60163,
+ "lng": 2.62465,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Sant Pol de Mar»), buscado en OSM por nombre: Sant Pol de Mar (station)",
+ "geo_lugar": "Sant Pol de Mar"
 }

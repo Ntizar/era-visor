@@ -37,5 +37,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 41.38408,
+ "lng": 2.04673,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Sant Feliú de Llobregat»), buscado en OSM por nombre: Sant Feliu de Llobregat (halt)",
+ "geo_lugar": "Sant Feliú de Llobregat"
 }

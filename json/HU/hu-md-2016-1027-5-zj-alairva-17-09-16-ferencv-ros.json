@@ -38,5 +38,10 @@
  "url_pdf": null,
  "url_fuente": null,
  "geo_veredicto": "sin_coords",
- "metodo_geo": "sin_geo"
+ "metodo_geo": "lugar_texto",
+ "lat": 47.45849,
+ "lng": 19.08249,
+ "geo_confianza": "baja",
+ "geo_nota": "Lugar nombrado en el informe («Soroksári út»), buscado en OSM por nombre: Soroksári út (service_station)",
+ "geo_lugar": "Soroksári út"
 }
