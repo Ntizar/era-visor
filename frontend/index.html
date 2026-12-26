@@ -438,6 +438,13 @@
     .kpi-row{grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr))}
 }
 .md-legible p{margin:.35rem 0;line-height:1.55}.md-legible h4{margin:.8rem 0 .3rem;font-size:.95rem}.md-legible ul{margin:.3rem 0 .3rem 1.2rem}
+
+.chart-card {min-width:0}
+.rankingERA {display:grid;gap:10px;font-size:13px;color:var(--texto)}
+.rankingERA>div {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:end}
+.rankingERA span {overflow-wrap:anywhere;line-height:1.28}
+.rankingERA b {font-variant-numeric:tabular-nums;color:#174e94}
+.rankingERA i {grid-column:1/-1;height:6px;border-radius:4px}
 </style>
 </head>
 <body>
@@ -655,48 +662,49 @@
                     <div class="chart-card"><h3>Cómo se ha situado cada punto</h3><canvas id="chMetodoGeo"></canvas></div>
                     <div class="chart-card"><h3>Por tipo de informe</h3><canvas id="chTipoInforme"></canvas></div>
                 </div>
+                <div class="chart-row" id="rowEuropa3">
+                    <div class="chart-card"><h3>Causas normalizadas</h3><div id="chCausasERA"></div></div>
+                    <div class="chart-card"><h3>Mejoras propuestas por tema</h3><div id="chTemas"></div></div>
+                </div>
                 <div class="chart-row">
                     <div class="chart-card">
                         <h3>Por subsistema (schema v2)</h3>
-                        <canvas id="chSubsistema"></canvas>
+                        <div id="chSubsistema"></div>
                     </div>
-                <div class="chart-row" id="rowEuropa3">
-                    <div class="chart-card"><h3>Causas normalizadas</h3><canvas id="chCausas"></canvas></div>
-                    <div class="chart-card"><h3>Mejoras propuestas por tema</h3><canvas id="chTemas"></canvas></div>
-                </div>
+
                     <div class="chart-card">
                         <h3>Sistema de protección del tren</h3>
-                        <canvas id="chATP"></canvas>
+                        <div id="chATP"></div>
                     </div>
                 </div>
                 <div class="chart-row">
                     <div class="chart-card">
                         <h3>Condiciones de explotación</h3>
-                        <canvas id="chExplotacion"></canvas>
+                        <div id="chExplotacion"></div>
                     </div>
                     <div class="chart-card">
                         <h3>Tipo de red</h3>
-                        <canvas id="chRed"></canvas>
+                        <div id="chRed"></div>
                     </div>
                 </div>
                 <div class="chart-row">
                     <div class="chart-card">
                         <h3>Precursores más frecuentes</h3>
-                        <canvas id="chPrecursores"></canvas>
+                        <div id="chPrecursores"></div>
                     </div>
                     <div class="chart-card">
                         <h3>Meteorología presente</h3>
-                        <canvas id="chMeteo"></canvas>
+                        <div id="chMeteo"></div>
                     </div>
                 </div>
                 <div class="chart-row">
                     <div class="chart-card">
-                        <h3>Vía única vs múltiple</h3>
-                        <canvas id="chCirculacion"></canvas>
+                        <h3>Tipo de vía documentado</h3>
+                        <div id="chCirculacion"></div>
                     </div>
                     <div class="chart-card">
                         <h3>Fase del ciclo de vida</h3>
-                        <canvas id="chFase"></canvas>
+                        <div id="chFase"></div>
                     </div>
                 </div>
                 <div class="chart-section-title">Datos profundos (análisis v3)</div>
@@ -707,37 +715,37 @@
                     </div>
                     <div class="chart-card">
                         <h3>Hora del día</h3>
-                        <canvas id="chHora"></canvas>
+                        <div id="chHora"></div>
                     </div>
                 </div>
                 <div class="chart-row">
                     <div class="chart-card">
-                        <h3>Causas directas más frecuentes</h3>
-                        <canvas id="chCausas"></canvas>
+                        <h3>Causas citadas en los informes</h3>
+                        <div id="chCausas"></div>
                     </div>
                     <div class="chart-card">
                         <h3>Factores humanos / precursores</h3>
-                        <canvas id="chFactores"></canvas>
+                        <div id="chFactores"></div>
                     </div>
                 </div>
                 <div class="chart-row">
                     <div class="chart-card">
-                        <h3>Velocidad máxima del tramo</h3>
-                        <canvas id="chVelocidad"></canvas>
+                        <h3>Velocidad máxima con valor único (km/h)</h3>
+                        <div id="chVelocidad"></div>
                     </div>
                     <div class="chart-card">
                         <h3>Entidades implicadas</h3>
-                        <canvas id="chEntidades"></canvas>
+                        <div id="chEntidades"></div>
                     </div>
                 </div>
                 <div class="chart-row">
                     <div class="chart-card">
                         <h3>Top provincias</h3>
-                        <canvas id="chProvincias"></canvas>
+                        <div id="chProvincias"></div>
                     </div>
                     <div class="chart-card">
                         <h3>Distribución por mes</h3>
-                        <canvas id="chMes"></canvas>
+                        <div id="chMes"></div>
                     </div>
                 </div>
             </div>
@@ -799,7 +807,7 @@
 <script src="./vias-datos.js"></script><script src="./ferro.js"></script>
 <script>
 /* bump para refrescar cache de la DB en cada despliegue */
-const VERSION_DATOS = "2026-12-26-2";
+const VERSION_DATOS = "2026-12-26-3";
 const TIPOS_ES = {
     "descarrilamiento": "Descarrilamiento", "arrollamiento": "Arrollamiento", "colision": "Colisión",
     "paso_a_nivel": "Paso a nivel", "incendio": "Incendio", "fallos_senal": "Fallo de señalización", "otro": "Otro"
@@ -1128,6 +1136,8 @@ function pintaDashboard() {
     // no paga el coste de 15 gráficos que nadie está mirando.
     if (!document.getElementById('tab-dashboard').classList.contains('active')) return;
     pintarFerro();
+    pintaChartsV2();
+    pintaChartsRicos();
 
     // sucesos por año + regresión lineal
     const porAnio = {};
@@ -1185,8 +1195,6 @@ function pintaDashboard() {
     });
 
     pintaChartsEuropa();
-    pintaChartsV2();
-    pintaChartsRicos();
 }
 
 /* Gráficos del ámbito Europa: cobertura del mapa, víctimas y calidad del punto. */
@@ -1199,7 +1207,7 @@ const METODO_ES = { estacion_osm: 'Estación en OpenStreetMap (sobre la vía)', 
 const INFORME_ES = { final: 'Final', interino: 'Interino', notificacion: 'Notificación', relacion: 'Relación de sucesos', extracto: 'Extracto', otro: 'Otro' };
 function pintaChartsEuropa() {
     const eu = AMBITO === 'eu';
-    if (eu && !ERAIL_DET && !detallePendiente) detallesERA().then(()=>{if(ERAIL_DET && AMBITO==='eu') pintaDashboard();});
+    if (eu && !ERAIL_DET && !detallePendiente) detallesERA().then(()=>{if(AMBITO==='eu') { if(ERAIL_DET) pintaDashboard(); else for(const id of ['chCausasERA','chTemas']) document.getElementById(id).textContent='Detalles no disponibles. Vuelve a abrir el panel para reintentar.'; }});
     for (const id of ['rowEuropa', 'rowEuropa2', 'rowEuropa3']) document.getElementById(id).style.display = eu ? '' : 'none';
     if (!eu) return;
     const porPais = {};
@@ -1231,7 +1239,7 @@ function pintaChartsEuropa() {
         if (f && f.recomendaciones_tema) for (const [k, v] of Object.entries(f.recomendaciones_tema)) { if (!v) continue; tm[k] = (tm[k] || 0) + v; }
     }
     if (chartCausa) chartCausa.destroy();
-    chartCausa = new Chart(document.getElementById('chCausas'), barras(Object.entries(cs).sort((a, b) => b[1] - a[1]).map(([k, v]) => [CAUSA_ES[k] || k, v]), TONOS[3]));
+    chartCausa = barrasV2('chCausasERA',Object.entries(cs).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[CAUSA_ES[k]||k,v]),TONOS[2]);
     if (chartTema) chartTema.destroy();
     chartTema = new Chart(document.getElementById('chTemas'), barras(Object.entries(tm).sort((a, b) => b[1] - a[1]).map(([k, v]) => [k, v]), TONOS[4]));
 }
@@ -1244,22 +1252,22 @@ function barras(entries, color) {
 const AZULES = TONOS;
 let chartSubsistema, chartATP, chartExplotacion, chartRed, chartPrecursores, chartMeteo, chartCirculacion, chartFase;
 
-function barrasV2(id, entries, color, chartVar, horizontal = true) {
-    if (!entries.length) {
-        document.getElementById(id).closest('.chart-card').style.opacity = 0.45;
-        return;
+function barrasV2(id, entries, color) {
+    const root=document.getElementById(id);
+    root.replaceChildren();
+    root.className='rankingERA';
+    const max=Math.max(0,...entries.map(([,v])=>v));
+    if(!max) {
+        root.textContent=entries.length?'Sin casos contabilizados en la selección':'Sin datos para esta selección';
+    } else for(const [label,value] of entries) {
+        const row=document.createElement('div'), name=document.createElement('span'), n=document.createElement('b'), bar=document.createElement('i');
+        name.textContent=label;
+        n.textContent=value.toLocaleString('es-ES');
+        bar.style.background='linear-gradient(to right,'+color+' '+(100*value/max)+'%,#e8eef6 0)';
+        row.append(name,n,bar);
+        root.append(row);
     }
-    if (chartVar && chartVar.destroy) chartVar.destroy();
-    const cfg = {
-        type: 'bar',
-        data: { labels: entries.map(x => x[0]), datasets: [{ data: entries.map(x => x[1]), backgroundColor: color }] },
-        options: {
-            indexAxis: horizontal ? 'y' : 'x',
-            plugins: { legend: { display: false } },
-            scales: { y: { beginAtZero: true, ticks: { precision: 0 } } }
-        }
-    };
-    return new Chart(document.getElementById(id), cfg);
+    return {destroy(){root.replaceChildren()}};
 }
 
 function pintaChartsV2() {
@@ -1299,8 +1307,7 @@ function pintaChartsV2() {
     if (chartMeteo) chartMeteo.destroy();
     chartMeteo = barrasV2('chMeteo', met, TONOS[0], null, false);
 
-    const circ = contar('circulation_type');
-    const circLbl = circ.map(([k, v]) => [k === 'via_unica' ? 'Vía única' : 'Vía múltiple', v]);
+    const circLbl = contar('via');
     if (chartCirculacion) chartCirculacion.destroy();
     chartCirculacion = barrasV2('chCirculacion', circLbl, TONOS[2], null, false);
 
@@ -1362,16 +1369,9 @@ function contaFactores() {
     return Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, 8);
 }
 function contaVelocidad() {
-    const bins = { '<60 km/h': 0, '60-100': 0, '100-140': 0, '140-200': 0, '200+ km/h': 0 };
-    for (const r of VISTA) {
-        const vm = r.velocidad_maxima || ((r.v3 || {}).infraestructura && (r.v3.infraestructura.velocidad_maxima || '')) || '';
-        // primer número 1-3 dígitos (el campo del LLM a veces trae basura concadenada)
-        const m = /(\d{1,3})\s*(?:km\/h|km|km\/hora)?/i.exec(vm);
-        const n = m ? +m[1] : NaN;
-        if (!n || n > 300 || n < 5) continue;
-        if (n < 60) bins['<60 km/h']++; else if (n < 100) bins['60-100']++; else if (n < 140) bins['100-140']++; else if (n < 200) bins['140-200']++; else bins['200+ km/h']++;
-    }
-    return Object.entries(bins).filter(([, v]) => v > 0);
+    const bins = new Map();
+    for (const {limite} of VISTA) if (limite) bins.set(limite,(bins.get(limite)||0)+1);
+    return [...bins].sort().map(([k,v])=>[k.split(' · ').pop(),v]);
 }
 function contaHora() {
     const c = {};
@@ -1404,7 +1404,6 @@ function pintaConsecCat() {
         cats[t].h += (r.heridos_graves || 0);
     }
     const labels = Object.keys(cats);
-    if (!labels.length) { document.getElementById('chConsecCat').closest('.chart-card').style.opacity = 0.45; return; }
     if (chartConsecCat) chartConsecCat.destroy();
     chartConsecCat = new Chart(document.getElementById('chConsecCat'), {
         type: 'bar',
@@ -1415,7 +1414,7 @@ function pintaConsecCat() {
     });
 }
 function pintaChartsRicos() {
-    pintaConsecCat();
+
     if (chartHora) chartHora.destroy(); chartHora = barrasV2('chHora', contaHora(), TONOS[2], null, false);
     if (chartCausas) chartCausas.destroy(); chartCausas = barrasV2('chCausas', contaCausas(), TONOS[1]);
     if (chartFactores) chartFactores.destroy(); chartFactores = barrasV2('chFactores', contaFactores(), TONOS[3]);
@@ -1423,6 +1422,7 @@ function pintaChartsRicos() {
     if (chartEntidades) chartEntidades.destroy(); chartEntidades = barrasV2('chEntidades', contaEntidades(), TONOS[3]);
     if (chartProvincias) chartProvincias.destroy(); chartProvincias = barrasV2('chProvincias', contaProvincias(), TONOS[0]);
     if (chartMes) chartMes.destroy(); chartMes = barrasV2('chMes', contaMes(), TONOS[2], null, false);
+    pintaConsecCat();
 }
 
 /* ===== TABLA ===== */
@@ -1757,13 +1757,13 @@ const WMO_ES = {
 };
 
 async function cargarDashboard() {
-    if (DASH) return true;
+    if (DASH) { for(const r of TODO) if(DASH[r.id]) Object.assign(r,DASH[r.id]); return true; }
     if (!dashPend) {
         dashPend = fetch('../data/db/dashboard.json?v=' + VERSION_DATOS)
             .then(r => (r.ok ? r.json() : null)).catch(() => null);
     }
     const d = await dashPend;
-    if (!d || !Object.keys(d).length) return false;
+    if (!d || !Object.keys(d).length) { dashPend=null; return false; }
     DASH = d;
     for (const r of TODO) if (DASH[r.id]) Object.assign(r, DASH[r.id]);
     return true;
@@ -1833,6 +1833,7 @@ async function cambiaAmbito(v) {
         }
         ov.classList.add('hidden');
         TODO = ERAIL_EU;
+        if(DASH) await cargarDashboard();
     } else {
         TODO = IDX_ES;
         mapa.setView([40,-3],6);
