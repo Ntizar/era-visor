@@ -41,3 +41,23 @@ assert.equal(read(4).indice.id,es[0].id);
 assert.equal(read(5).resultados.length,2);
 assert.ok(results[6].isError);
 console.log('MCP OK');
+
+const ferro=require('../frontend/ferro.js');
+const all=rows.map(ferro.enrich);
+assert.ok(Object.keys(ferro.summary(all)).length>=70);
+assert.equal(ferro.summary([])['Fallecidos'],null);
+for(const k of Object.keys(ferro.dims)){
+ const groups=ferro.groups(all,k,'gestion');
+ assert.equal(groups.reduce((a,g)=>a+g.informes,0),rows.length);
+ assert.equal(groups.reduce((a,g)=>a+g.velocidad.n,0),all.filter(r=>r.vmax).length);
+}
+const args={pais:'ES',agrupar:'via',cruzar:'bloqueo',dimension:'gestion',valor:'CTC'};
+const query=JSON.stringify({jsonrpc:'2.0',id:10,method:'tools/call',params:{name:'estadisticas',arguments:args}});
+const output=spawnSync(process.execPath,[__dirname+'/server.cjs'],{input:query+'\n',encoding:'utf8'});
+const result=JSON.parse(JSON.parse(output.stdout).result.content[0].text);
+const selected=all.filter(r=>r.pais==='ES' && r.gestion==='CTC');
+assert.ok(selected.length);
+assert.equal(result.total.informes,selected.length);
+assert.deepEqual(result.indicadores,ferro.summary(selected));
+assert.equal(result.n_grupos,ferro.groups(selected,'via','bloqueo').length);
+console.log('Cruces y cobertura OK');

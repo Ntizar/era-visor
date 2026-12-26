@@ -534,6 +534,9 @@
         <label>Explotación</label>
         <select id="filterExplot"><option value="">Todas</option></select>
 
+        <h3>Filtros técnicos</h3>
+<select id="dim1" aria-label="Variable 1"></select><select id="valor1" aria-label="Valor 1"></select>
+<select id="dim2" aria-label="Variable 2"></select><select id="valor2" aria-label="Valor 2"></select>
         <h3>Búsqueda</h3>
         <input type="text" id="filterSearch" placeholder="Título, estación, provincia, precursor…">
 
@@ -557,7 +560,30 @@
         <!-- DASHBOARD TAB -->
         <div class="tab-content" id="tab-dashboard">
             <div class="dashboard-grid">
-                <p id="calidadERA" style="line-height:1.55;margin:8px 0"></p>
+                <section id="ferroPanel">
+<style>
+#ferroPanel{background:white;border:1px solid #d5e0eb;border-radius:12px;padding:16px;margin-bottom:16px;color:#163453;font-size:14px}
+#ferroPanel h2{font-size:19px;margin:0 0 10px}#ferroPanel p{line-height:1.55;margin:9px 0;color:#435873}
+#ferroPanel select,#ferroPanel button{padding:9px;border-radius:6px;border:1px solid #b7c8da;max-width:100%;background:white;color:#184476;font:inherit}
+#ferroPanel button{background:#154c84;color:white;cursor:pointer}
+#ferroPanel .cruce{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#ferroPanel table{width:100%;font-size:13px;border-collapse:collapse;display:table}
+#ferroPanel th,#ferroPanel td{padding:9px;text-align:right;white-space:nowrap;display:table-cell;border-bottom:1px solid #e6ecf2}
+#ferroPanel tr{display:table-row}#ferroPanel thead{display:table-header-group}#ferroPanel tbody{display:table-row-group}
+#ferroPanel td:before{display:none}#ferroPanel th{position:sticky;top:0;background:#163453;color:white;z-index:1}
+#ferroPanel td:first-child,#ferroPanel th:first-child{text-align:left}
+#ferroPanel summary{cursor:pointer;font-weight:600;margin:12px 0}
+#ferroMetricas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:7px}
+#ferroMetricas div{background:#f1f6fb;padding:9px;border-radius:6px}#ferroMetricas b{display:block;font-size:18px}
+</style>
+<h2>Infraestructura y circulación</h2>
+<div class="cruce"><select id="ferroX" aria-label="Agrupar por"></select><span>×</span><select id="ferroY" aria-label="Cruzar con"></select><button id="ferroExcel">Exportar cruce e indicadores</button></div>
+<p id="ferroBase"></p>
+<div style="overflow:auto;max-height:380px"><table><thead><tr><th>Grupo</th><th>Informes</th><th>%</th><th>Fallecidos (n)</th><th>Graves (n)</th><th>Recomend. (n)</th><th>V. máx. media · km/h (n)</th></tr></thead><tbody id="ferroRows"></tbody></table></div>
+<p>Entre paréntesis figura el número de informes con dato. Los porcentajes incluyen los casos sin dato. Las velocidades proceden de máximas únicas declaradas en las fichas CIAF. No describen la velocidad real del tren. Las categorías de gestión y bloqueo recogen menciones en infraestructura y pueden combinar sistemas. Para eRAIL, las menciones del título se muestran por separado.</p>
+<details><summary id="ferroN"></summary><div id="ferroMetricas"></div></details>
+</section>
+<p id="calidadERA" style="line-height:1.55;margin:8px 0"></p>
                 <div class="kpi-row" id="kpiRow">
                     <div class="kpi-card">
                         <div class="value" id="kpiTotal">-</div>
@@ -770,9 +796,10 @@
 </footer>
 
 <script src="./geo-era.js"></script>
+<script src="./vias-datos.js"></script><script src="./ferro.js"></script>
 <script>
 /* bump para refrescar cache de la DB en cada despliegue */
-const VERSION_DATOS = "2026-12-26-1";
+const VERSION_DATOS = "2026-12-26-2";
 const TIPOS_ES = {
     "descarrilamiento": "Descarrilamiento", "arrollamiento": "Arrollamiento", "colision": "Colisión",
     "paso_a_nivel": "Paso a nivel", "incendio": "Incendio", "fallos_senal": "Fallo de señalización", "otro": "Otro"
@@ -965,6 +992,53 @@ function pintarMapa() {
 }
 
 /* ===== FILTROS ===== */
+const ferroEl=id=>document.getElementById(id);
+const ferroNum=n=>n==null?'—':n.toLocaleString('es-ES',{maximumFractionDigits:2});
+for(const id of ['ferroX','ferroY','dim1','dim2']){
+ const el=ferroEl(id);
+ if(id!=='ferroX')el.add(new Option(id==='ferroY'?'Sin cruce':'Sin filtro',''));
+ for(const [k,l] of Object.entries(FerroERA.dims))el.add(new Option(l,k));
+}
+function opcionesFerro(i){
+ const k=ferroEl('dim'+i).value, el=ferroEl('valor'+i);
+ el.replaceChildren(new Option('Todos los valores',''));
+ el.disabled=!k;
+ if(k) for(const v of [...new Set(TODO.map(r=>FerroERA.key(r,k)))].sort((a,b)=>a.localeCompare(b,'es',{numeric:true})))el.add(new Option(v,v));
+}
+for(const i of [1,2]){
+ ferroEl('dim'+i).onchange=()=>{opcionesFerro(i);aplicaFiltros()};
+ ferroEl('valor'+i).onchange=aplicaFiltros;
+}
+function resetFerro(){for(const i of [1,2]){ferroEl('dim'+i).value='';opcionesFerro(i)}}
+resetFerro();
+let ferroExport=[];
+function pintarFerro(){
+ const x=ferroEl('ferroX').value,y=ferroEl('ferroY').value;
+ const gr=FerroERA.groups(VISTA,x,y===x?'':y), stats=FerroERA.summary(VISTA);
+ const ok=VISTA.filter(r=>FerroERA.key(r,x)!==FerroERA.missing&&(!y||FerroERA.key(r,y)!==FerroERA.missing)).length;
+ ferroEl('ferroBase').textContent=ferroNum(ok)+' de '+ferroNum(VISTA.length)+' informes con datos para esta selección · '+gr.length+' grupos';
+ const body=ferroEl('ferroRows');body.replaceChildren();
+ const pair=m=>ferroNum(m.total)+' ('+m.n+')';
+ ferroExport=gr.map(g=>{
+   const tr=body.insertRow(),v=g.velocidad,avg=v.n?v.total/v.n:null;
+   for(const t of [g.grupo,ferroNum(g.informes),ferroNum(g.porcentaje)+' %',pair(g.fallecidos),pair(g.graves),pair(g.recomendaciones),ferroNum(avg)+' ('+v.n+')'])tr.insertCell().textContent=t;
+   tr.cells[1].style.background='linear-gradient(to right,#c6e4ff '+g.porcentaje+'%,transparent 0)';
+   return {Agrupación:FerroERA.dims[x],Cruce:FerroERA.dims[y]||'',Grupo:g.grupo,Informes:g.informes,Porcentaje:g.porcentaje,Fallecidos:g.fallecidos.total,n_fallecidos:g.fallecidos.n,Graves:g.graves.total,n_graves:g.graves.n,Recomendaciones:g.recomendaciones.total,n_recomendaciones:g.recomendaciones.n,Media_maxima_kmh:avg,n_velocidad:v.n};
+ });
+ const box=ferroEl('ferroMetricas');box.replaceChildren();
+ ferroEl('ferroN').textContent='Ver los '+Object.keys(stats).length+' indicadores de la selección';
+ for(const [name,v] of Object.entries(stats)){
+    const card=document.createElement('div'),b=document.createElement('b');b.textContent=ferroNum(v);card.append(name,b);box.append(card);
+ }
+}
+ferroEl('ferroX').onchange=ferroEl('ferroY').onchange=pintarFerro;
+ferroEl('ferroExcel').onclick=()=>{
+ const wb=XLSX.utils.book_new();
+ for(const [name,rows] of [['Cruce',ferroExport],['Indicadores',Object.entries(FerroERA.summary(VISTA)).map(([Indicador,Valor])=>({Indicador,Valor}))],['Informes',VISTA.map(r=>({ID:r.id,...Object.fromEntries(Object.entries(FerroERA.dims).map(([k,l])=>[l,r[k]??null])),Maxima_kmh:r.vmax,Texto_velocidad:r.velocidad_texto,Fuente:r.url_pdf||r.md_es}))]])
+ XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(rows),name);
+ XLSX.writeFile(wb,'ERA-infraestructura.xlsx');
+};
+
 function aplicaFiltros() {
     const pais = document.getElementById('filterPais').value;
     const tipo = document.getElementById('filterType').value;
@@ -983,7 +1057,9 @@ function aplicaFiltros() {
     const q = (document.getElementById('filterSearch').value || '').toLowerCase();
     const q2 = (document.getElementById('tableSearch').value || '').toLowerCase();
 
+    const tecnicos=[1,2].map(i=>[ferroEl('dim'+i).value,ferroEl('valor'+i).value]).filter(([k,v])=>k&&v);
     VISTA = TODO.filter(r => {
+        if(tecnicos.some(([k,v])=>FerroERA.key(r,k)!==v))return false;
         const a = +(r.fecha || '').slice(0, 4);
         if (pais && r.pais !== pais) return false;
         if (tipo && categoriaDe(r.tipo) !== tipo) return false;
@@ -1051,6 +1127,7 @@ function pintaDashboard() {
     // abrirlos (cargarDashboard) y luego con cada filtrado. Así el arranque
     // no paga el coste de 15 gráficos que nadie está mirando.
     if (!document.getElementById('tab-dashboard').classList.contains('active')) return;
+    pintarFerro();
 
     // sucesos por año + regresión lineal
     const porAnio = {};
@@ -1531,6 +1608,8 @@ function pintarFicha(full, r, climaDia) {
             ${r.candidato ? info('Candidato sin validar',r.candidato.join(', ') + ' · ' + r.geo_motivo) : ''}
             ${info('Coordenadas', tienePunto(full) ? `${(+full.lat).toFixed(5)}, ${(+full.lng).toFixed(5)}` : '')}
             ${info('Método geográfico', full.metodo_geo)}
+            ${['via','gestion','bloqueo','energia','tension','radio','enclavamiento','ancho','mencion'].map(k=>info(FerroERA.dims[k],r[k])).join('')}
+            ${info('Velocidad máxima · texto de la ficha',r.velocidad_texto)}
             ${info('Verificación geo', full.geo_veredicto === 'bien' ? 'Verificado contra la red ADIF' : (full.geo_veredicto === 'sin_coords' ? 'Sin coordenadas' : (full.origen === 'erail' ? 'Geocodificado por el nombre del lugar, no auditado' : full.geo_veredicto)))}
             ${info('ID eRAIL', full.erail_id || (full.origen === 'erail' ? full.id : ''))}
             ${info('País', full.pais_nombre)}
@@ -1631,7 +1710,7 @@ function resetFilters() {
     document.getElementById('filterATP').value = '';
     document.getElementById('filterEntidad').value = '';
     document.getElementById('filterRed').value = '';
-    document.getElementById('filterExplot').value = '';
+    document.getElementById('filterExplot').value = ''; resetFerro();
     const rMin = document.getElementById('yearMin'), rMax = document.getElementById('yearMax');
     rMin.value = rMin.min; rMax.value = rMax.max;
     document.getElementById('yearMinVal').value = rMin.min;
@@ -1699,7 +1778,7 @@ async function cargar() {
         ov.innerHTML = '<div style="text-align:center"><p>No se pudo cargar la base de datos.</p><button class="btn-excel" onclick="location.reload()">Reintentar</button></div>';
         return;
     }
-    TODO = Array.isArray(idx) ? idx.map(revisarES) : [];
+    TODO = Array.isArray(idx) ? idx.map(revisarES).map(FerroERA.enrich) : [];
     IDX_ES = TODO;
     configuraFiltros();
     document.getElementById('filterAmbito').onchange = e => cambiaAmbito(e.target.value);
@@ -1725,7 +1804,7 @@ async function cargarErail() {
     if (!resp.ok) throw Error('Índice eRAIL no disponible');
     const idx = await resp.json();
     ERAIL = idx.registros || idx;
-    ERAIL_EU = unirERA(IDX_ES, ERAIL);
+    ERAIL_EU = unirERA(IDX_ES, ERAIL).map(FerroERA.enrich);
 }
 let detallePendiente;
 async function detallesERA() {
@@ -1847,7 +1926,7 @@ function resetFiltrosSinPintar() {
     document.getElementById('filterATP').value = '';
     document.getElementById('filterEntidad').value = '';
     document.getElementById('filterRed').value = '';
-    document.getElementById('filterExplot').value = '';
+    document.getElementById('filterExplot').value = ''; resetFerro();
     const rMin = document.getElementById('yearMin'), rMax = document.getElementById('yearMax');
     rMin.value = AMIN; rMax.value = AMAX;
     document.getElementById('yearFill').style.left = '0%';
@@ -1884,7 +1963,8 @@ scrimFiltros.onclick = () => abrirFiltros(false);
 document.getElementById('drawerClose').onclick = () => abrirFiltros(false);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') abrirFiltros(false); });
 // al cambiar cualquier filtro desde el cajón, se cierra para ver el resultado
-sidebarFiltros.addEventListener('change', () => {
+sidebarFiltros.addEventListener('change', e => {
+    if (/^dim[12]$/.test(e.target.id)) return;
     if (window.matchMedia('(max-width: 899px)').matches) abrirFiltros(false);
 });
 
