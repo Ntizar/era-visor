@@ -509,7 +509,7 @@
         <select id="filterGeo">
             <option value="">Todas</option>
             <option value="mal">⚠ Solo mal ubicados</option>
-            <option value="duda">Solo dudosos</option>
+            <option value="duda">Aproximados o dudosos</option>
             <option value="sin_coords">Solo sin coordenadas</option>
             <option value="bien">Solo verificados</option>
         </select>
@@ -844,6 +844,67 @@ Chart.defaults.plugins.legend.labels.boxHeight = 8;
 Chart.defaults.plugins.legend.labels.padding = 14;
 Chart.defaults.animation.duration = 400;
 
+// Revisión de expedientes CIAF. Se conservan los originales para auditoría.
+// Geometría data/vias-adif.geojson, detalles v3 y ficha Renfe FichaEstacion62103.pdf.
+const referenciasES = {
+    "ES-ES 12.01.2015 160223-150112-IF-CIAF": [
+        41.394587,
+        2.184486,
+        "Bif. Vilanova, extremo de la línea 220 en ADIF. Referencia de enlace, señal sin localizar.",
+        "364+859",
+        "266 Bif. Glorias – Bif. Vilanova"
+    ],
+    "ES-ES 18.11.2014 151124-141118-IF-CIAF": [
+        41.110757,
+        1.216744,
+        "ADIF 622. Interpolación de 571 m desde la aguja sobre el trazado simplificado.",
+        "0+571"
+    ],
+    "ES-ES 22.10.2015 160927151022IFCIAF": [
+        41.603105,
+        -0.884904,
+        "Estación de Río Huerva. Referencia del visor para la misma estación y PK, sin posición de la señal.",
+        "16+973",
+        "214 La Cartuja a Zaragoza CIM"
+    ],
+    "ES-ES 25.01.2016 170331-160125-IF-CIAF": [
+        38.2726,
+        -0.691861,
+        "Estación Elx-Parc, ficha Renfe 62103. El PK corresponde a la señal E1, la estación está en el 20+596.",
+        "20+094"
+    ],
+    "ES-ES IF_260913_281014_CIAF": [
+        41.55233,
+        -4.760316,
+        "ADIF 080. Distancia acumulada desde Chamartín sobre trazado simplificado, sin calibrar. Señal E1, puesto de bloqueo en el 168+800.",
+        "167+867",
+        "080 Madrid Chamartín – Valladolid Campo Grande"
+    ],
+    "ES-IF-060910-290711-CIAF": [
+        39.1539,
+        -6.3384,
+        "Centro de Carmonita (OpenStreetMap). Paso a nivel provisional pendiente de localizar."
+    ],
+    "ES-IF-240608-281108-CIAF": [
+        41.517059,
+        2.418706,
+        "Vértice ADIF 276 del tramo Vilassar–Mataró. Pendiente de confirmar el inicio del viaducto de la Riera d’Argentona."
+    ]
+};
+function revisarES(r) {
+    const ref = referenciasES[r.id];
+    if (ref && ['mal','sin_coords'].includes(r.geo_veredicto)) {
+        const [lat,lng,geo_motivo,pk=r.pk,linea=r.linea] = ref;
+        return {...r,lat,lng,pk,linea,geo_motivo,geo_dist_m:null,metodo_geo:'Referencia aproximada',geo_veredicto:'duda',reubicado:true};
+    }
+    const motivo = {poblacion:'Centro de población',via_pkteorico:'PK teórico sobre la vía',estacion_ign:'Estación IGN',estacion_adif:'Estación ADIF'}[r.metodo_geo];
+    if (motivo && r.geo_veredicto === 'bien')
+        return {...r,geo_veredicto:'duda',geo_motivo:motivo + '. La cercanía a la vía no confirma el punto del suceso.'};
+    return r;
+}
+function tienePunto(r) {
+    return Number.isFinite(r.lat) && Number.isFinite(r.lng) && Math.abs(r.lat)<=90 && Math.abs(r.lng)<=180 && (r.lat!==0 || r.lng!==0);
+}
 let TODO = [];
 let VISTA = [];
 let mapa, cluster, viasEstado = 'pendiente';
@@ -934,7 +995,7 @@ function pintarMapa() {
     cluster.clearLayers();
     let n = 0;
     for (const r of VISTA) {
-        if (r.lat && r.lng) {
+        if (tienePunto(r)) {
             n++;
             L.circleMarker([r.lat, r.lng], {
                 radius: 6 + Math.min(10, (r.fallecidos || 0) * 2),
@@ -947,7 +1008,7 @@ function pintarMapa() {
                 <p><span class="detail-label">${r.fecha || ''} · ${etiquetaPais(r)}</span></p>
                 <p>${r.estacion || r.ubicacion_nombre || ''}</p>
                 ${r.geo_veredicto === 'mal' ? '<p style="color:#dc2626;font-size:0.75rem;margin:0.3rem 0 0">⚠ Ubicación no verificada (a ' + (r.geo_dist_m || '?') + ' m de la vía)</p>' : ''}
-                ${r.geo_veredicto === 'duda' ? '<p style="color:#b45309;font-size:0.75rem;margin:0.3rem 0 0">' + (r.origen === 'erail' ? '? Punto por nombre del lugar (' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo) + ')' : '? Ubicación dudosa') + '</p>' : ''}
+                ${r.geo_veredicto === 'duda' ? '<p style="color:#b45309;font-size:0.75rem;margin:0.3rem 0 0">' + (r.origen === 'erail' ? '? Punto por nombre del lugar (' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo) + ')' : (referenciasES[r.id]?.[2] || 'Ubicación aproximada · ' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || 'sin método'))) + '</p>' : ''}
                 <span class="popup-link" onclick='verDetalle("${r.id}")'>Ver ficha completa</span>
             </div>`).addTo(cluster);
         }
@@ -1014,7 +1075,7 @@ function pintaDashboard() {
     const her = VISTA.reduce((a, r) => a + (r.heridos_graves || 0), 0);
     const herL = VISTA.reduce((a, r) => a + (r.heridos_leves || 0), 0);
     const conVic = VISTA.filter(r => (r.fallecidos || 0) > 0 || (r.heridos_graves || 0) > 0).length;
-    const nLocal = VISTA.filter(r => r.lat && r.lng).length;
+    const nLocal = VISTA.filter(r => tienePunto(r)).length;
     document.getElementById('kpiTotal').textContent = VISTA.length;
     document.getElementById('kpiFallecidos').textContent = fall;
     document.getElementById('kpiHeridos').textContent = her;
@@ -1104,7 +1165,7 @@ function pintaChartsEuropa() {
     for (const id of ['rowEuropa', 'rowEuropa2', 'rowEuropa3']) document.getElementById(id).style.display = eu ? '' : 'none';
     if (!eu) return;
     const porPais = {};
-    for (const r of VISTA) { const p = porPais[r.pais] = porPais[r.pais] || { n: 0, geo: 0, fal: 0, her: 0 }; p.n++; if (r.lat) p.geo++; p.fal += r.fallecidos || 0; p.her += r.heridos_graves || 0; }
+    for (const r of VISTA) { const p = porPais[r.pais] = porPais[r.pais] || { n: 0, geo: 0, fal: 0, her: 0 }; p.n++; if (tienePunto(r)) p.geo++; p.fal += r.fallecidos || 0; p.her += r.heridos_graves || 0; }
     const pp = Object.entries(porPais).sort((a, b) => b[1].n - a[1].n).slice(0, 14);
     const nom = x => NOMBRE_PAIS[x[0]] || x[0];
     const op = { indexAxis: 'y', plugins: { legend: { display: true } }, scales: { x: { beginAtZero: true, stacked: true, ticks: { precision: 0 } }, y: { stacked: true } } };
@@ -1345,7 +1406,7 @@ function pintaTabla() {
             : r.geo_veredicto === 'duda' ? '<span class="geo-warn duda" title="' + (r.geo_motivo || 'ubicación dudosa') + ' · ' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || '') + '">? ubicación</span>' : '';
         const geo = r.geo_veredicto === 'mal' ? `<span class="geo-warn" title="${r.geo_motivo || 'mal geolocalizado'} (${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || ''})">✕</span>`
             : r.geo_veredicto === 'duda' ? `<span class="geo-warn duda" title="${r.geo_motivo || 'ubicación dudosa'} · ${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || ''}">?</span>`
-            : (r.lat && r.lng) ? `<span class="geo-ok" title="${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || 'verificado contra la red'}">✓</span>` : '<span title="sin coordenadas">—</span>';
+            : (tienePunto(r)) ? `<span class="geo-ok" title="${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || 'verificado contra la red'}">✓</span>` : '<span title="sin coordenadas">—</span>';
         const rec = r.n_recomendaciones > 0 ? `<span class="badge badge-rec">${r.n_recomendaciones}</span>` : '<span style="color:var(--texto-suave)">—</span>';
         tr.innerHTML = `<td data-etiqueta="Clave">${r.clave || '—'}</td>
             <td data-etiqueta="Fecha">${r.fecha || '—'}</td>
@@ -1446,6 +1507,10 @@ async function cargarMdEs(r) {
 }
 
 function pintarFicha(full, r, climaDia) {
+    if (r.reubicado || (r.pais === 'ES' && r.origen !== 'erail' && r.geo_veredicto === 'duda')) {
+        full = {...full,...Object.fromEntries(['lat','lng','pk','linea','geo_motivo','geo_veredicto','geo_dist_m','metodo_geo'].map(k=>[k,r[k]]))};
+        if (r.reubicado) climaDia = null;
+    }
     r = r || full;
     const er = full.erail || {};
     document.getElementById('dpTitulo').textContent = tituloIF(full.titulo ? {...full, titulo: full.titulo} : r);
@@ -1479,7 +1544,7 @@ function pintarFicha(full, r, climaDia) {
         : Array.isArray(consRaw) ? `<ul class="detail-list">${consRaw.map(c => `<li>${c}</li>`).join('')}</ul>`
         : `<div class="detail-info-grid">${Object.entries(consRaw).filter(([, v]) => v && typeof v !== 'object').map(([k, v]) => info(pretty(k), v)).join('')}</div>`);
     document.getElementById('dpBody').innerHTML = `
-        ${full.geo_veredicto === 'mal' || full.geo_veredicto === 'duda' ? `<div class="geo-aviso ${full.geo_veredicto === 'mal' ? 'mal' : ''}"><span>${full.geo_veredicto === 'mal' ? '⚠' : '?'}</span><span><b>Ubicación ${full.geo_veredicto === 'mal' ? 'no verificada' : 'dudosa'}.</b> ${full.origen === 'erail' ? 'Punto situado por el nombre del lugar (' + (METODO_GEO_ES[full.metodo_geo] || full.metodo_geo || 'sin coordenadas') + '), no contrastado con el informe ni con la red del país.' : (full.geo_motivo || ('La coordenada marcada está a ' + (full.geo_dist_m || '?') + ' m de la vía ADIF más cercana.'))} Puede que el punto en el mapa no refleje el lugar real del suceso.</span></div>` : ''}
+        ${full.geo_veredicto === 'mal' || full.geo_veredicto === 'duda' ? `<div class="geo-aviso ${full.geo_veredicto === 'mal' ? 'mal' : ''}"><span>${full.geo_veredicto === 'mal' ? '⚠' : '?'}</span><span><b>Ubicación ${full.geo_veredicto === 'mal' ? 'no verificada' : 'aproximada o dudosa'}.</b> ${full.origen === 'erail' ? 'Punto situado por el nombre del lugar (' + (METODO_GEO_ES[full.metodo_geo] || full.metodo_geo || 'sin coordenadas') + '), no contrastado con el informe ni con la red del país.' : (full.geo_motivo || ('La coordenada marcada está a ' + (full.geo_dist_m || '?') + ' m de la vía ADIF más cercana.'))} Puede que el punto en el mapa no refleje el lugar real del suceso.</span></div>` : ''}
         ${full.origen === 'erail' ? `<div class="detail-section"><div class="detail-resumen" style="font-size:0.85rem">Fuente: ${full.url_fuente ? `<a href="${full.url_fuente}" target="_blank">eRAIL · ${full.pais_nombre || ''}</a>` : `ERA · informe en castellano (md-es) · ${full.pais_nombre || ''}`} · Agencia Ferroviaria de la Unión Europea${full.id ? ' · ' + full.id : ''}</div></div>` : ''}
         ${full.resumen ? seccion('Resumen', `<div class="detail-resumen">${full.resumen}</div>`) : ''}
         <div class="detail-section"><h3>Datos del suceso</h3><div class="detail-info-grid">
@@ -1502,7 +1567,7 @@ function pintarFicha(full, r, climaDia) {
             ${info('Tipo de red', full.tipo_red)}
             ${info('Explotación', full.explotacion)}
             ${info('Entidades', (full.entidades || []).join(' · '))}
-            ${info('Coordenadas', full.lat && full.lng ? `${(+full.lat).toFixed(5)}, ${(+full.lng).toFixed(5)}` : '')}
+            ${info('Coordenadas', tienePunto(full) ? `${(+full.lat).toFixed(5)}, ${(+full.lng).toFixed(5)}` : '')}
             ${info('Método geográfico', full.metodo_geo)}
             ${info('Verificación geo', full.geo_veredicto === 'bien' ? 'Verificado contra la red ADIF' : (full.geo_veredicto === 'sin_coords' ? 'Sin coordenadas' : (full.origen === 'erail' ? 'Geocodificado por el nombre del lugar, no auditado' : full.geo_veredicto)))}
             ${info('ID eRAIL', full.erail_id || (full.origen === 'erail' ? full.id : ''))}
@@ -1580,7 +1645,7 @@ function exportarExcel() {
     const ws = XLSX.utils.json_to_sheet(VISTA.map(r => ({
         'Fecha': r.fecha, 'País': r.pais, 'Título': r.titulo, 'Tipo': CATEGORIAS[categoriaDe(r.tipo)],
         'Subtipo': SUBTIPO_ES[r.tipo] || '',
-        'Estación': r.estacion, 'Provincia': r.provincia, 'PK': r.pk, 'Línea': r.linea,
+        'Estación': r.estacion, 'Provincia': r.provincia, 'PK': r.pk, 'Latitud': r.lat, 'Longitud': r.lng, 'Verificación': r.geo_veredicto, 'Referencia geográfica': r.geo_motivo, 'Línea': r.linea,
         'Fallecidos': r.fallecidos || 0, 'Heridos graves': r.heridos_graves || 0,
         'Informe (PDF)': r.url_pdf || '', 'ID eRAIL': r.erail_id || ''
     })));
@@ -1672,7 +1737,7 @@ async function cargar() {
         ov.innerHTML = '<div style="text-align:center"><p>No se pudo cargar la base de datos.</p><button class="btn-excel" onclick="location.reload()">Reintentar</button></div>';
         return;
     }
-    TODO = Array.isArray(idx) ? idx : [];
+    TODO = Array.isArray(idx) ? idx.map(revisarES) : [];
     IDX_ES = TODO;
     configuraFiltros();
     document.getElementById('filterAmbito').onchange = e => cambiaAmbito(e.target.value);
