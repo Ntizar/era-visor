@@ -480,7 +480,7 @@
         <label>Ámbito</label>
         <select id="filterAmbito">
             <option value="es">España · CIAF (auditado)</option>
-            <option value="eu">Europa · eRAIL (29 países)</option>
+            <option value="eu">Europa · eRAIL + CIAF</option>
         </select>
         <label>País</label>
         <select id="filterPais"><option value="">Todos</option></select>
@@ -510,6 +510,7 @@
             <option value="">Todas</option>
             <option value="mal">⚠ Solo mal ubicados</option>
             <option value="duda">Aproximados o dudosos</option>
+            <option value="pendiente">Candidatos por revisar</option>
             <option value="sin_coords">Solo sin coordenadas</option>
             <option value="bien">Solo verificados</option>
         </select>
@@ -556,6 +557,7 @@
         <!-- DASHBOARD TAB -->
         <div class="tab-content" id="tab-dashboard">
             <div class="dashboard-grid">
+                <p id="calidadERA" style="line-height:1.55;margin:8px 0"></p>
                 <div class="kpi-row" id="kpiRow">
                     <div class="kpi-card">
                         <div class="value" id="kpiTotal">-</div>
@@ -767,6 +769,7 @@
     Hecho con ❤️ por David Antizar · Datos: ERA (Agencia de Ferrocarriles de la UE) y organismos nacionales de investigación · El enlace al informe original acompaña a cada ficha
 </footer>
 
+<script src="./geo-era.js"></script>
 <script>
 /* bump para refrescar cache de la DB en cada despliegue */
 const VERSION_DATOS = "2026-12-23-2";
@@ -844,67 +847,6 @@ Chart.defaults.plugins.legend.labels.boxHeight = 8;
 Chart.defaults.plugins.legend.labels.padding = 14;
 Chart.defaults.animation.duration = 400;
 
-// Revisión de expedientes CIAF. Se conservan los originales para auditoría.
-// Geometría data/vias-adif.geojson, detalles v3 y ficha Renfe FichaEstacion62103.pdf.
-const referenciasES = {
-    "ES-ES 12.01.2015 160223-150112-IF-CIAF": [
-        41.394587,
-        2.184486,
-        "Bif. Vilanova, extremo de la línea 220 en ADIF. Referencia de enlace, señal sin localizar.",
-        "364+859",
-        "266 Bif. Glorias – Bif. Vilanova"
-    ],
-    "ES-ES 18.11.2014 151124-141118-IF-CIAF": [
-        41.110757,
-        1.216744,
-        "ADIF 622. Interpolación de 571 m desde la aguja sobre el trazado simplificado.",
-        "0+571"
-    ],
-    "ES-ES 22.10.2015 160927151022IFCIAF": [
-        41.603105,
-        -0.884904,
-        "Estación de Río Huerva. Referencia del visor para la misma estación y PK, sin posición de la señal.",
-        "16+973",
-        "214 La Cartuja a Zaragoza CIM"
-    ],
-    "ES-ES 25.01.2016 170331-160125-IF-CIAF": [
-        38.2726,
-        -0.691861,
-        "Estación Elx-Parc, ficha Renfe 62103. El PK corresponde a la señal E1, la estación está en el 20+596.",
-        "20+094"
-    ],
-    "ES-ES IF_260913_281014_CIAF": [
-        41.55233,
-        -4.760316,
-        "ADIF 080. Distancia acumulada desde Chamartín sobre trazado simplificado, sin calibrar. Señal E1, puesto de bloqueo en el 168+800.",
-        "167+867",
-        "080 Madrid Chamartín – Valladolid Campo Grande"
-    ],
-    "ES-IF-060910-290711-CIAF": [
-        39.1539,
-        -6.3384,
-        "Centro de Carmonita (OpenStreetMap). Paso a nivel provisional pendiente de localizar."
-    ],
-    "ES-IF-240608-281108-CIAF": [
-        41.517059,
-        2.418706,
-        "Vértice ADIF 276 del tramo Vilassar–Mataró. Pendiente de confirmar el inicio del viaducto de la Riera d’Argentona."
-    ]
-};
-function revisarES(r) {
-    const ref = referenciasES[r.id];
-    if (ref && ['mal','sin_coords'].includes(r.geo_veredicto)) {
-        const [lat,lng,geo_motivo,pk=r.pk,linea=r.linea] = ref;
-        return {...r,lat,lng,pk,linea,geo_motivo,geo_dist_m:null,metodo_geo:'Referencia aproximada',geo_veredicto:'duda',reubicado:true};
-    }
-    const motivo = {poblacion:'Centro de población',via_pkteorico:'PK teórico sobre la vía',estacion_ign:'Estación IGN',estacion_adif:'Estación ADIF'}[r.metodo_geo];
-    if (motivo && r.geo_veredicto === 'bien')
-        return {...r,geo_veredicto:'duda',geo_motivo:motivo + '. La cercanía a la vía no confirma el punto del suceso.'};
-    return r;
-}
-function tienePunto(r) {
-    return Number.isFinite(r.lat) && Number.isFinite(r.lng) && Math.abs(r.lat)<=90 && Math.abs(r.lng)<=180 && (r.lat!==0 || r.lng!==0);
-}
 let TODO = [];
 let VISTA = [];
 let mapa, cluster, viasEstado = 'pendiente';
@@ -950,7 +892,7 @@ let ordenTabla = { k: 'fecha', asc: false };
 /* ===== MAPA ===== */
 let capasBase = {};
 function initMapa() {
-    mapa = L.map('map').setView([48, 8], 4);
+    mapa = L.map('map',{preferCanvas:true}).setView([48, 8], 4);
     // Mapa base IGN (CC BY 4.0) — cartografía oficial pública
     capasBase.ignGris = L.tileLayer('https://www.ign.es/wmts/ign-base?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNBase-gris&STYLE=default&TILEMATRIXSET=GoogleMapsCompatible&TILEMATRIX={z}&TILECOL={x}&TILEROW={y}&FORMAT=image/jpeg', {
         maxZoom: 19, attribution: '© IGN — Instituto Geográfico Nacional (CC BY 4.0)'
@@ -991,10 +933,16 @@ function colorPunto(r) {
     return '#3b82f6';
 }
 
+function encuadrarERA() {
+    const puntos = VISTA.filter(tienePunto).map(r=>[r.lat,r.lng]);
+    if (puntos.length) mapa.fitBounds(puntos,{padding:[22,22],maxZoom:13,animate:false});
+}
 function pintarMapa() {
     cluster.clearLayers();
+    const mostrar = document.getElementById('filterGeo').value === 'pendiente';
+    const filasMapa = mostrar ? VISTA.filter(r=>r.candidato).map(r=>({...r,lat:r.candidato[0],lng:r.candidato[1]})) : VISTA;
     let n = 0;
-    for (const r of VISTA) {
+    for (const r of filasMapa) {
         if (tienePunto(r)) {
             n++;
             L.circleMarker([r.lat, r.lng], {
@@ -1002,13 +950,14 @@ function pintarMapa() {
                 color: r.geo_veredicto === 'mal' ? '#dc2626' : '#fff',
                 weight: r.geo_veredicto === 'mal' ? 2 : 1.5,
                 dashArray: r.geo_veredicto === 'mal' ? '3,3' : (r.geo_veredicto === 'duda' ? '5,3' : null),
-                fillColor: colorPunto(r), fillOpacity: 0.85
+                fillColor: mostrar ? "#9333ea" : colorPunto(r), fillOpacity: 0.85
             }).bindPopup(`<div class="popup-content">
                 <h4>${tituloIF(r)}</h4>
                 <p><span class="detail-label">${r.fecha || ''} · ${etiquetaPais(r)}</span></p>
                 <p>${r.estacion || r.ubicacion_nombre || ''}</p>
+                ${mostrar ? "<strong>Candidato sin validar · " + r.geo_motivo + "</strong>" : ""}
                 ${r.geo_veredicto === 'mal' ? '<p style="color:#dc2626;font-size:0.75rem;margin:0.3rem 0 0">⚠ Ubicación no verificada (a ' + (r.geo_dist_m || '?') + ' m de la vía)</p>' : ''}
-                ${r.geo_veredicto === 'duda' ? '<p style="color:#b45309;font-size:0.75rem;margin:0.3rem 0 0">' + (r.origen === 'erail' ? '? Punto por nombre del lugar (' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo) + ')' : (referenciasES[r.id]?.[2] || 'Ubicación aproximada · ' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || 'sin método'))) + '</p>' : ''}
+                ${r.geo_veredicto === 'duda' ? '<p style="color:#b45309;font-size:0.75rem;margin:0.3rem 0 0">' + (r.origen === 'erail' ? 'Referencia aproximada (' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo) + ')' : (referenciasES[r.id]?.[2] || 'Ubicación aproximada · ' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || 'sin método'))) + '</p>' : ''}
                 <span class="popup-link" onclick='verDetalle("${r.id}")'>Ver ficha completa</span>
             </div>`).addTo(cluster);
         }
@@ -1055,6 +1004,9 @@ function aplicaFiltros() {
         return true;
     });
     pinta();
+    if (geo==='pendiente' && VISTA.some(r=>r.candidato)) {
+        mapa.fitBounds(VISTA.filter(r=>r.candidato).map(r=>r.candidato),{padding:[22,22],maxZoom:13});
+    } else if (AMBITO==='eu' || pais) encuadrarERA();
 }
 
 function pinta() {
@@ -1076,6 +1028,8 @@ function pintaDashboard() {
     const herL = VISTA.reduce((a, r) => a + (r.heridos_leves || 0), 0);
     const conVic = VISTA.filter(r => (r.fallecidos || 0) > 0 || (r.heridos_graves || 0) > 0).length;
     const nLocal = VISTA.filter(r => tienePunto(r)).length;
+    if (AMBITO==='eu') document.getElementById('filterCount').textContent =
+        VISTA.length+' informes · '+nLocal+' puntos · '+VISTA.filter(r=>r.candidato).length+' candidatos · '+VISTA.filter(r=>r.geo_veredicto==='sin_coords').length+' sin coordenadas';
     document.getElementById('kpiTotal').textContent = VISTA.length;
     document.getElementById('kpiFallecidos').textContent = fall;
     document.getElementById('kpiHeridos').textContent = her;
@@ -1087,6 +1041,12 @@ function pintaDashboard() {
     document.getElementById('kpiProv').textContent = new Set(VISTA.map(r => r.provincia).filter(Boolean)).size;
     document.getElementById('kpiGeoPct').textContent = VISTA.length ? Math.round(nLocal / VISTA.length * 100) + '%' : '—';
 
+    const cobertura = [['fallecidos','fallecidos','kpiFallecidos'],['heridos_graves','heridos graves','kpiHeridos'],['heridos_leves','heridos leves','kpiHeridosLeves']].map(([k,label,id])=>{
+        const conocidos = VISTA.filter(r=>Number.isFinite(r[k])).length;
+        if (!conocidos) document.getElementById(id).textContent='—';
+        return label+' '+conocidos+'/'+VISTA.length;
+    });
+    document.getElementById('calidadERA').textContent='Informes con datos de víctimas · '+cobertura.join(' · ')+'. Las sumas solo incluyen datos disponibles. La frecuencia de informes depende de la cobertura y del tráfico.';
     // Los gráficos solo se repintan con la pestaña Dashboard abierta: al
     // abrirlos (cargarDashboard) y luego con cada filtrado. Así el arranque
     // no paga el coste de 15 gráficos que nadie está mirando.
@@ -1162,6 +1122,7 @@ const METODO_ES = { estacion_osm: 'Estación en OpenStreetMap (sobre la vía)', 
 const INFORME_ES = { final: 'Final', interino: 'Interino', notificacion: 'Notificación', relacion: 'Relación de sucesos', extracto: 'Extracto', otro: 'Otro' };
 function pintaChartsEuropa() {
     const eu = AMBITO === 'eu';
+    if (eu && !ERAIL_DET && !detallePendiente) detallesERA().then(()=>{if(ERAIL_DET && AMBITO==='eu') pintaDashboard();});
     for (const id of ['rowEuropa', 'rowEuropa2', 'rowEuropa3']) document.getElementById(id).style.display = eu ? '' : 'none';
     if (!eu) return;
     const porPais = {};
@@ -1188,7 +1149,7 @@ function pintaChartsEuropa() {
     chartInf = new Chart(document.getElementById('chTipoInforme'), barras(Object.entries(inf).sort((a, b) => b[1] - a[1]), TONOS[2]));
     const cs = {}, tm = {};
     for (const r of VISTA) {
-        const f = ERAIL_DET[r.id];
+        const f = ERAIL_DET?.[r.id];
         if (f && f.causa_directa_codigo) cs[f.causa_directa_codigo] = (cs[f.causa_directa_codigo] || 0) + 1;
         if (f && f.recomendaciones_tema) for (const [k, v] of Object.entries(f.recomendaciones_tema)) { if (!v) continue; tm[k] = (tm[k] || 0) + v; }
     }
@@ -1401,10 +1362,10 @@ function pintaTabla() {
         tr.onclick = () => verDetalle(r.id);
         const sev = r.fallecidos > 0 ? '<span class="badge badge-mortal">' + r.fallecidos + '</span>'
             : r.heridos_graves > 0 ? '<span class="badge badge-grave">' + r.heridos_graves + '</span>'
-            : '<span class="badge badge-sin">0</span>';
+            : '<span class="badge badge-sin">'+(r.fallecidos==null || r.heridos_graves==null?'—':'0')+'</span>';
         const geoMal = r.geo_veredicto === 'mal' ? '<span class="geo-warn" title="' + (r.geo_motivo || 'mal geolocalizado') + '">⚠ ubicación</span>'
             : r.geo_veredicto === 'duda' ? '<span class="geo-warn duda" title="' + (r.geo_motivo || 'ubicación dudosa') + ' · ' + (METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || '') + '">? ubicación</span>' : '';
-        const geo = r.geo_veredicto === 'mal' ? `<span class="geo-warn" title="${r.geo_motivo || 'mal geolocalizado'} (${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || ''})">✕</span>`
+        const geo = r.candidato ? '<span title="Candidato sin verificar">◌</span>' : r.geo_veredicto === 'mal' ? `<span class="geo-warn" title="${r.geo_motivo || 'mal geolocalizado'} (${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || ''})">✕</span>`
             : r.geo_veredicto === 'duda' ? `<span class="geo-warn duda" title="${r.geo_motivo || 'ubicación dudosa'} · ${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || ''}">?</span>`
             : (tienePunto(r)) ? `<span class="geo-ok" title="${METODO_GEO_ES[r.metodo_geo] || r.metodo_geo || 'verificado contra la red'}">✓</span>` : '<span title="sin coordenadas">—</span>';
         const rec = r.n_recomendaciones > 0 ? `<span class="badge badge-rec">${r.n_recomendaciones}</span>` : '<span style="color:var(--texto-suave)">—</span>';
@@ -1435,8 +1396,8 @@ async function verDetalle(id) {
     if (r.origen === 'erail') {
         // registro eRAIL: el texto está en erail-detalle.json (ya en memoria) y el informe
         // completo en castellano, si existe, en md-es/<PAIS>/<AÑO>/<fichero>.md
-        const d = ERAIL_DET && ERAIL_DET[r.id];
-        pintarFicha({...r, ...(d || {})}, r, null);
+        const d = (await detallesERA())[r.id];
+        pintarFicha({...r, ...(d || {}),lat:r.lat,lng:r.lng,geo_veredicto:r.geo_veredicto,geo_motivo:r.geo_motivo}, r, null);
         cargarMdEs(r);
         return;
     }
@@ -1544,7 +1505,7 @@ function pintarFicha(full, r, climaDia) {
         : Array.isArray(consRaw) ? `<ul class="detail-list">${consRaw.map(c => `<li>${c}</li>`).join('')}</ul>`
         : `<div class="detail-info-grid">${Object.entries(consRaw).filter(([, v]) => v && typeof v !== 'object').map(([k, v]) => info(pretty(k), v)).join('')}</div>`);
     document.getElementById('dpBody').innerHTML = `
-        ${full.geo_veredicto === 'mal' || full.geo_veredicto === 'duda' ? `<div class="geo-aviso ${full.geo_veredicto === 'mal' ? 'mal' : ''}"><span>${full.geo_veredicto === 'mal' ? '⚠' : '?'}</span><span><b>Ubicación ${full.geo_veredicto === 'mal' ? 'no verificada' : 'aproximada o dudosa'}.</b> ${full.origen === 'erail' ? 'Punto situado por el nombre del lugar (' + (METODO_GEO_ES[full.metodo_geo] || full.metodo_geo || 'sin coordenadas') + '), no contrastado con el informe ni con la red del país.' : (full.geo_motivo || ('La coordenada marcada está a ' + (full.geo_dist_m || '?') + ' m de la vía ADIF más cercana.'))} Puede que el punto en el mapa no refleje el lugar real del suceso.</span></div>` : ''}
+        ${full.geo_veredicto === 'mal' || full.geo_veredicto === 'duda' ? `<div class="geo-aviso ${full.geo_veredicto === 'mal' ? 'mal' : ''}"><span>${full.geo_veredicto === 'mal' ? '⚠' : '?'}</span><span><b>Ubicación ${full.geo_veredicto === 'mal' ? 'no verificada' : 'aproximada o dudosa'}.</b> ${full.origen === 'erail' ? 'Referencia aproximada (' + (METODO_GEO_ES[full.metodo_geo] || full.metodo_geo || 'sin coordenadas') + '), no contrastado con el informe ni con la red del país.' : (full.geo_motivo || ('La coordenada marcada está a ' + (full.geo_dist_m || '?') + ' m de la vía ADIF más cercana.'))} Puede que el punto en el mapa no refleje el lugar real del suceso.</span></div>` : ''}
         ${full.origen === 'erail' ? `<div class="detail-section"><div class="detail-resumen" style="font-size:0.85rem">Fuente: ${full.url_fuente ? `<a href="${full.url_fuente}" target="_blank">eRAIL · ${full.pais_nombre || ''}</a>` : `ERA · informe en castellano (md-es) · ${full.pais_nombre || ''}`} · Agencia Ferroviaria de la Unión Europea${full.id ? ' · ' + full.id : ''}</div></div>` : ''}
         ${full.resumen ? seccion('Resumen', `<div class="detail-resumen">${full.resumen}</div>`) : ''}
         <div class="detail-section"><h3>Datos del suceso</h3><div class="detail-info-grid">
@@ -1567,6 +1528,7 @@ function pintarFicha(full, r, climaDia) {
             ${info('Tipo de red', full.tipo_red)}
             ${info('Explotación', full.explotacion)}
             ${info('Entidades', (full.entidades || []).join(' · '))}
+            ${r.candidato ? info('Candidato sin validar',r.candidato.join(', ') + ' · ' + r.geo_motivo) : ''}
             ${info('Coordenadas', tienePunto(full) ? `${(+full.lat).toFixed(5)}, ${(+full.lng).toFixed(5)}` : '')}
             ${info('Método geográfico', full.metodo_geo)}
             ${info('Verificación geo', full.geo_veredicto === 'bien' ? 'Verificado contra la red ADIF' : (full.geo_veredicto === 'sin_coords' ? 'Sin coordenadas' : (full.origen === 'erail' ? 'Geocodificado por el nombre del lugar, no auditado' : full.geo_veredicto)))}
@@ -1646,7 +1608,7 @@ function exportarExcel() {
         'Fecha': r.fecha, 'País': r.pais, 'Título': r.titulo, 'Tipo': CATEGORIAS[categoriaDe(r.tipo)],
         'Subtipo': SUBTIPO_ES[r.tipo] || '',
         'Estación': r.estacion, 'Provincia': r.provincia, 'PK': r.pk, 'Latitud': r.lat, 'Longitud': r.lng, 'Verificación': r.geo_veredicto, 'Referencia geográfica': r.geo_motivo, 'Línea': r.linea,
-        'Fallecidos': r.fallecidos || 0, 'Heridos graves': r.heridos_graves || 0,
+        'Fallecidos': r.fallecidos ?? '', 'Heridos graves': r.heridos_graves ?? '', 'ID':r.id, 'Candidato':r.candidato?.join(', ') || '',
         'Informe (PDF)': r.url_pdf || '', 'ID eRAIL': r.erail_id || ''
     })));
     const wb = XLSX.utils.book_new();
@@ -1656,7 +1618,7 @@ function exportarExcel() {
 
 /* ===== RESET ===== */
 function resetFilters() {
-    if (AMBITO !== 'es') { cambiaAmbito('es'); return; }
+    if (AMBITO === 'eu') { resetFiltrosSinPintar(); configuraFiltros(); aplicaFiltros(); return; }
     document.getElementById('filterPais').value = '';
     document.getElementById('filterType').value = '';
     document.getElementById('filterVictimas').checked = false;
@@ -1742,6 +1704,7 @@ async function cargar() {
     configuraFiltros();
     document.getElementById('filterAmbito').onchange = e => cambiaAmbito(e.target.value);
     aplicaFiltros();
+    if (location.hash === '#europa') await cambiaAmbito('eu');
     document.getElementById('loadingOverlay').classList.add('hidden');
 }
 
@@ -1758,17 +1721,19 @@ function etiquetaPais(r) { return AMBITO === 'eu' ? (NOMBRE_PAIS[r.pais] || r.pa
 
 async function cargarErail() {
     if (ERAIL) return;
-    const [idx, det] = await Promise.all([
-        fetch('../data/db/erail.json?v=' + VERSION_DATOS).then(r => r.json()),
-        fetch('../data/db/erail-detalle.json?v=' + VERSION_DATOS).then(r => r.json())
-    ]);
+    const resp = await fetch('../data/db/erail.json?v=' + VERSION_DATOS);
+    if (!resp.ok) throw Error('Índice eRAIL no disponible');
+    const idx = await resp.json();
     ERAIL = idx.registros || idx;
-    ERAIL_DET = det;
-    // España conserva sus registros auditados; el resto son eRAIL
-    const resto = ERAIL.filter(r => r.pais !== 'ES').map(r => ({...r, origen: 'erail'}));
-    const esAud = IDX_ES.map(r => ({...r, origen: 'es'}));
-    const esSin = ERAIL.filter(r => r.pais === 'ES' && !r.visor_id).map(r => ({...r, origen: 'erail'}));
-    ERAIL_EU = resto.concat(esAud, esSin);
+    ERAIL_EU = unirERA(IDX_ES, ERAIL);
+}
+let detallePendiente;
+async function detallesERA() {
+    if (!detallePendiente) detallePendiente = fetch('../data/db/erail-detalle.json?v=' + VERSION_DATOS)
+        .then(resp => { if (!resp.ok) throw Error(); return resp.json(); })
+        .then(d => ERAIL_DET = d)
+        .catch(() => { detallePendiente = null; return {}; });
+    return detallePendiente;
 }
 let ERAIL_EU = null;
 
@@ -1791,6 +1756,7 @@ async function cambiaAmbito(v) {
         TODO = ERAIL_EU;
     } else {
         TODO = IDX_ES;
+        mapa.setView([40,-3],6);
     }
     resetFiltrosSinPintar();
     configuraFiltros();
